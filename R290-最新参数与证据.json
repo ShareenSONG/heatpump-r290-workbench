@@ -1,6 +1,6 @@
 {
   "schema": "r290-dashboard-v2",
-  "date": "2026-12-09T06:14:27.021Z",
+  "date": "2026-12-09T06:21:12.937Z",
   "state": {
     "overrides": {},
     "rawEdits": {},
@@ -964,13 +964,14 @@
         "status": "source",
         "climate": "平均气候",
         "scope": "热泵采暖",
-        "source": "M01",
+        "source": "M02",
         "pages": [
-          1
+          3,
+          4
         ],
-        "sourceUrl": "https://www.midea.es/wp-content/uploads/2026/05/26FPM_ES_NaturePlus.pdf",
-        "pdf": "PDF/M01_Midea_NaturePlus_2026产品页.pdf",
-        "note": "平均气候，采暖35℃/55℃；按对应型号厂家资料标注，不由SCOP或ηs自动推定等级。 Nature Plus厂家产品页明确低温和中温均A+++；表列单相及三相型号。",
+        "sourceUrl": "https://www.midea.es/wp-content/uploads/2026/04/260416_ErP_M_AER_NATURE-PLUS.pdf",
+        "pdf": "PDF/M02_Midea_NaturePlus_ErP技术册.pdf",
+        "note": "M02厂家ErP技术册第3页中温、第4页低温的Energy efficiency class均为A+++，明确列出本表单相及三相MHC-V...D2(R)N7-B及-B***变体；M01厂家产品页亦交叉印证35℃/55℃双A+++。",
         "warmDual": false,
         "checked": "2026-12-09"
       },
@@ -1034,13 +1035,14 @@
         "status": "source",
         "climate": "平均气候",
         "scope": "热泵采暖",
-        "source": "M01",
+        "source": "M02",
         "pages": [
-          1
+          3,
+          4
         ],
-        "sourceUrl": "https://www.midea.es/wp-content/uploads/2026/05/26FPM_ES_NaturePlus.pdf",
-        "pdf": "PDF/M01_Midea_NaturePlus_2026产品页.pdf",
-        "note": "平均气候，采暖35℃/55℃；按对应型号厂家资料标注，不由SCOP或ηs自动推定等级。 Nature Plus厂家产品页明确低温和中温均A+++；表列单相及三相型号。",
+        "sourceUrl": "https://www.midea.es/wp-content/uploads/2026/04/260416_ErP_M_AER_NATURE-PLUS.pdf",
+        "pdf": "PDF/M02_Midea_NaturePlus_ErP技术册.pdf",
+        "note": "M02厂家ErP技术册第3页中温、第4页低温的Energy efficiency class均为A+++，明确列出本表单相及三相MHC-V...D2(R)N7-B及-B***变体；M01厂家产品页亦交叉印证35℃/55℃双A+++。",
         "warmDual": false,
         "checked": "2026-12-09"
       },
@@ -1104,13 +1106,14 @@
         "status": "source",
         "climate": "平均气候",
         "scope": "热泵采暖",
-        "source": "M01",
+        "source": "M02",
         "pages": [
-          2
+          3,
+          4
         ],
-        "sourceUrl": "https://www.midea.es/wp-content/uploads/2026/05/26FPM_ES_NaturePlus.pdf",
-        "pdf": "PDF/M01_Midea_NaturePlus_2026产品页.pdf",
-        "note": "平均气候，采暖35℃/55℃；按对应型号厂家资料标注，不由SCOP或ηs自动推定等级。 Nature Plus厂家产品页明确低温和中温均A+++；表列单相及三相型号。",
+        "sourceUrl": "https://www.midea.es/wp-content/uploads/2026/04/260416_ErP_M_AER_NATURE-PLUS.pdf",
+        "pdf": "PDF/M02_Midea_NaturePlus_ErP技术册.pdf",
+        "note": "M02厂家ErP技术册第3页中温、第4页低温的Energy efficiency class均为A+++，明确列出本表单相及三相MHC-V...D2(R)N7-B及-B***变体；M01厂家产品页亦交叉印证35℃/55℃双A+++。",
         "warmDual": false,
         "checked": "2026-12-09"
       },
@@ -1174,13 +1177,14 @@
         "status": "source",
         "climate": "平均气候",
         "scope": "热泵采暖",
-        "source": "M01",
+        "source": "M02",
         "pages": [
-          2
+          3,
+          4
         ],
-        "sourceUrl": "https://www.midea.es/wp-content/uploads/2026/05/26FPM_ES_NaturePlus.pdf",
-        "pdf": "PDF/M01_Midea_NaturePlus_2026产品页.pdf",
-        "note": "平均气候，采暖35℃/55℃；按对应型号厂家资料标注，不由SCOP或ηs自动推定等级。 Nature Plus厂家产品页明确低温和中温均A+++；表列单相及三相型号。",
+        "sourceUrl": "https://www.midea.es/wp-content/uploads/2026/04/260416_ErP_M_AER_NATURE-PLUS.pdf",
+        "pdf": "PDF/M02_Midea_NaturePlus_ErP技术册.pdf",
+        "note": "M02厂家ErP技术册第3页中温、第4页低温的Energy efficiency class均为A+++，明确列出本表单相及三相MHC-V...D2(R)N7-B及-B***变体；M01厂家产品页亦交叉印证35℃/55℃双A+++。",
         "warmDual": false,
         "checked": "2026-12-09"
       },
@@ -1244,13 +1248,14 @@
         "status": "source",
         "climate": "平均气候",
         "scope": "热泵采暖",
-        "source": "M01",
+        "source": "M02",
         "pages": [
-          2
+          3,
+          4
         ],
-        "sourceUrl": "https://www.midea.es/wp-content/uploads/2026/05/26FPM_ES_NaturePlus.pdf",
-        "pdf": "PDF/M01_Midea_NaturePlus_2026产品页.pdf",
-        "note": "平均气候，采暖35℃/55℃；按对应型号厂家资料标注，不由SCOP或ηs自动推定等级。 Nature Plus厂家产品页明确低温和中温均A+++；表列单相及三相型号。",
+        "sourceUrl": "https://www.midea.es/wp-content/uploads/2026/04/260416_ErP_M_AER_NATURE-PLUS.pdf",
+        "pdf": "PDF/M02_Midea_NaturePlus_ErP技术册.pdf",
+        "note": "M02厂家ErP技术册第3页中温、第4页低温的Energy efficiency class均为A+++，明确列出本表单相及三相MHC-V...D2(R)N7-B及-B***变体；M01厂家产品页亦交叉印证35℃/55℃双A+++。",
         "warmDual": false,
         "checked": "2026-12-09"
       },
@@ -1317,13 +1322,14 @@
         "status": "source",
         "climate": "平均气候",
         "scope": "热泵采暖",
-        "source": "M01",
+        "source": "M02",
         "pages": [
-          3
+          3,
+          4
         ],
-        "sourceUrl": "https://www.midea.es/wp-content/uploads/2026/05/26FPM_ES_NaturePlus.pdf",
-        "pdf": "PDF/M01_Midea_NaturePlus_2026产品页.pdf",
-        "note": "平均气候，采暖35℃/55℃；按对应型号厂家资料标注，不由SCOP或ηs自动推定等级。 Nature Plus厂家产品页明确低温和中温均A+++；表列单相及三相型号。",
+        "sourceUrl": "https://www.midea.es/wp-content/uploads/2026/04/260416_ErP_M_AER_NATURE-PLUS.pdf",
+        "pdf": "PDF/M02_Midea_NaturePlus_ErP技术册.pdf",
+        "note": "M02厂家ErP技术册第3页中温、第4页低温的Energy efficiency class均为A+++，明确列出本表单相及三相MHC-V...D2(R)N7-B及-B***变体；M01厂家产品页亦交叉印证35℃/55℃双A+++。",
         "warmDual": false,
         "checked": "2026-12-09"
       },
@@ -1390,13 +1396,14 @@
         "status": "source",
         "climate": "平均气候",
         "scope": "热泵采暖",
-        "source": "M01",
+        "source": "M02",
         "pages": [
-          3
+          3,
+          4
         ],
-        "sourceUrl": "https://www.midea.es/wp-content/uploads/2026/05/26FPM_ES_NaturePlus.pdf",
-        "pdf": "PDF/M01_Midea_NaturePlus_2026产品页.pdf",
-        "note": "平均气候，采暖35℃/55℃；按对应型号厂家资料标注，不由SCOP或ηs自动推定等级。 Nature Plus厂家产品页明确低温和中温均A+++；表列单相及三相型号。",
+        "sourceUrl": "https://www.midea.es/wp-content/uploads/2026/04/260416_ErP_M_AER_NATURE-PLUS.pdf",
+        "pdf": "PDF/M02_Midea_NaturePlus_ErP技术册.pdf",
+        "note": "M02厂家ErP技术册第3页中温、第4页低温的Energy efficiency class均为A+++，明确列出本表单相及三相MHC-V...D2(R)N7-B及-B***变体；M01厂家产品页亦交叉印证35℃/55℃双A+++。",
         "warmDual": false,
         "checked": "2026-12-09"
       },
@@ -1460,13 +1467,14 @@
         "status": "source",
         "climate": "平均气候",
         "scope": "热泵采暖",
-        "source": "M01",
+        "source": "M02",
         "pages": [
-          3
+          3,
+          4
         ],
-        "sourceUrl": "https://www.midea.es/wp-content/uploads/2026/05/26FPM_ES_NaturePlus.pdf",
-        "pdf": "PDF/M01_Midea_NaturePlus_2026产品页.pdf",
-        "note": "平均气候，采暖35℃/55℃；按对应型号厂家资料标注，不由SCOP或ηs自动推定等级。 Nature Plus厂家产品页明确低温和中温均A+++；表列单相及三相型号。",
+        "sourceUrl": "https://www.midea.es/wp-content/uploads/2026/04/260416_ErP_M_AER_NATURE-PLUS.pdf",
+        "pdf": "PDF/M02_Midea_NaturePlus_ErP技术册.pdf",
+        "note": "M02厂家ErP技术册第3页中温、第4页低温的Energy efficiency class均为A+++，明确列出本表单相及三相MHC-V...D2(R)N7-B及-B***变体；M01厂家产品页亦交叉印证35℃/55℃双A+++。",
         "warmDual": false,
         "checked": "2026-12-09"
       },
@@ -1530,13 +1538,14 @@
         "status": "source",
         "climate": "平均气候",
         "scope": "热泵采暖",
-        "source": "M01",
+        "source": "M02",
         "pages": [
-          3
+          3,
+          4
         ],
-        "sourceUrl": "https://www.midea.es/wp-content/uploads/2026/05/26FPM_ES_NaturePlus.pdf",
-        "pdf": "PDF/M01_Midea_NaturePlus_2026产品页.pdf",
-        "note": "平均气候，采暖35℃/55℃；按对应型号厂家资料标注，不由SCOP或ηs自动推定等级。 Nature Plus厂家产品页明确低温和中温均A+++；表列单相及三相型号。",
+        "sourceUrl": "https://www.midea.es/wp-content/uploads/2026/04/260416_ErP_M_AER_NATURE-PLUS.pdf",
+        "pdf": "PDF/M02_Midea_NaturePlus_ErP技术册.pdf",
+        "note": "M02厂家ErP技术册第3页中温、第4页低温的Energy efficiency class均为A+++，明确列出本表单相及三相MHC-V...D2(R)N7-B及-B***变体；M01厂家产品页亦交叉印证35℃/55℃双A+++。",
         "warmDual": false,
         "checked": "2026-12-09"
       },
@@ -1600,13 +1609,14 @@
         "status": "source",
         "climate": "平均气候",
         "scope": "热泵采暖",
-        "source": "M01",
+        "source": "M02",
         "pages": [
-          3
+          3,
+          4
         ],
-        "sourceUrl": "https://www.midea.es/wp-content/uploads/2026/05/26FPM_ES_NaturePlus.pdf",
-        "pdf": "PDF/M01_Midea_NaturePlus_2026产品页.pdf",
-        "note": "平均气候，采暖35℃/55℃；按对应型号厂家资料标注，不由SCOP或ηs自动推定等级。 Nature Plus厂家产品页明确低温和中温均A+++；表列单相及三相型号。",
+        "sourceUrl": "https://www.midea.es/wp-content/uploads/2026/04/260416_ErP_M_AER_NATURE-PLUS.pdf",
+        "pdf": "PDF/M02_Midea_NaturePlus_ErP技术册.pdf",
+        "note": "M02厂家ErP技术册第3页中温、第4页低温的Energy efficiency class均为A+++，明确列出本表单相及三相MHC-V...D2(R)N7-B及-B***变体；M01厂家产品页亦交叉印证35℃/55℃双A+++。",
         "warmDual": false,
         "checked": "2026-12-09"
       },
