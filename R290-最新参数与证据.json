@@ -1,6 +1,6 @@
 {
   "schema": "r290-dashboard-v2",
-  "date": "2026-12-09T02:39:34.426Z",
+  "date": "2026-12-09T06:14:27.021Z",
   "state": {
     "overrides": {},
     "rawEdits": {},
@@ -27,6 +27,7 @@
     "tier": "",
     "phase": "",
     "quality": "",
+    "energy": "",
     "query": "",
     "sort": "original",
     "dir": 1,
@@ -58,6 +59,22 @@
       "sourceUrl": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
       "cuaFile": "ComputerUse截图/F05-p1.jpg",
       "pdfFile": "PDF/F05_iGarden_1203最新参数完整存档.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "internal",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "F05",
+        "pages": [
+          1
+        ],
+        "sourceUrl": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
+        "pdf": "PDF/F05_iGarden_1203最新参数完整存档.pdf",
+        "note": "用户12.03内部估算表X7页E28:K29合并单元格：35℃和55℃均A+++。原文件约8%估算误差；公开F01第2页亦标双A+++，当前内部版本不视为认证测试结论。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H003",
       "values": {
         "A": "Fairland",
@@ -168,6 +185,22 @@
       "sourceUrl": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
       "cuaFile": "ComputerUse截图/F05-p1.jpg",
       "pdfFile": "PDF/F05_iGarden_1203最新参数完整存档.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "internal",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "F05",
+        "pages": [
+          1
+        ],
+        "sourceUrl": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
+        "pdf": "PDF/F05_iGarden_1203最新参数完整存档.pdf",
+        "note": "用户12.03内部估算表X7页E28:K29合并单元格：35℃和55℃均A+++。原文件约8%估算误差；公开F01第2页亦标双A+++，当前内部版本不视为认证测试结论。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H004",
       "values": {
         "A": "Fairland",
@@ -282,6 +315,22 @@
       "sourceUrl": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
       "cuaFile": "ComputerUse截图/F05-p1.jpg",
       "pdfFile": "PDF/F05_iGarden_1203最新参数完整存档.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "internal",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "F05",
+        "pages": [
+          1
+        ],
+        "sourceUrl": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
+        "pdf": "PDF/F05_iGarden_1203最新参数完整存档.pdf",
+        "note": "用户12.03内部估算表X7页E28:K29合并单元格：35℃和55℃均A+++。原文件约8%估算误差；公开F01第2页亦标双A+++，当前内部版本不视为认证测试结论。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H005",
       "values": {
         "A": "Fairland",
@@ -394,6 +443,22 @@
       "sourceUrl": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
       "cuaFile": "ComputerUse截图/F05-p1.jpg",
       "pdfFile": "PDF/F05_iGarden_1203最新参数完整存档.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "internal",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "F05",
+        "pages": [
+          1
+        ],
+        "sourceUrl": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
+        "pdf": "PDF/F05_iGarden_1203最新参数完整存档.pdf",
+        "note": "用户12.03内部估算表X7页E28:K29合并单元格：35℃和55℃均A+++。原文件约8%估算误差；公开F01第2页亦标双A+++，当前内部版本不视为认证测试结论。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H006",
       "values": {
         "A": "Fairland",
@@ -506,6 +571,22 @@
       "sourceUrl": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
       "cuaFile": "ComputerUse截图/F05-p1.jpg",
       "pdfFile": "PDF/F05_iGarden_1203最新参数完整存档.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "internal",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "F05",
+        "pages": [
+          1
+        ],
+        "sourceUrl": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
+        "pdf": "PDF/F05_iGarden_1203最新参数完整存档.pdf",
+        "note": "用户12.03内部估算表X7页E28:K29合并单元格：35℃和55℃均A+++。原文件约8%估算误差；公开F01第2页亦标双A+++，当前内部版本不视为认证测试结论。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H007",
       "values": {
         "A": "Fairland",
@@ -620,6 +701,22 @@
       "sourceUrl": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
       "cuaFile": "ComputerUse截图/F05-p1.jpg",
       "pdfFile": "PDF/F05_iGarden_1203最新参数完整存档.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "internal",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "F05",
+        "pages": [
+          1
+        ],
+        "sourceUrl": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
+        "pdf": "PDF/F05_iGarden_1203最新参数完整存档.pdf",
+        "note": "用户12.03内部估算表X7页E28:K29合并单元格：35℃和55℃均A+++。原文件约8%估算误差；公开F01第2页亦标双A+++，当前内部版本不视为认证测试结论。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H008",
       "values": {
         "A": "Fairland",
@@ -734,6 +831,22 @@
       "sourceUrl": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
       "cuaFile": "ComputerUse截图/F05-p1.jpg",
       "pdfFile": "PDF/F05_iGarden_1203最新参数完整存档.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "internal",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "F05",
+        "pages": [
+          1
+        ],
+        "sourceUrl": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
+        "pdf": "PDF/F05_iGarden_1203最新参数完整存档.pdf",
+        "note": "用户12.03内部估算表X7页E28:K29合并单元格：35℃和55℃均A+++。原文件约8%估算误差；公开F01第2页亦标双A+++，当前内部版本不视为认证测试结论。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H009",
       "values": {
         "A": "Fairland",
@@ -845,6 +958,22 @@
       "sourceUrl": "https://www.midea.es/wp-content/uploads/2026/05/26FPM_ES_NaturePlus.pdf",
       "cuaFile": "ComputerUse截图/M01-p1.jpg",
       "pdfFile": "PDF/M01_Midea_NaturePlus_2026产品页.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "M01",
+        "pages": [
+          1
+        ],
+        "sourceUrl": "https://www.midea.es/wp-content/uploads/2026/05/26FPM_ES_NaturePlus.pdf",
+        "pdf": "PDF/M01_Midea_NaturePlus_2026产品页.pdf",
+        "note": "平均气候，采暖35℃/55℃；按对应型号厂家资料标注，不由SCOP或ηs自动推定等级。 Nature Plus厂家产品页明确低温和中温均A+++；表列单相及三相型号。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H010",
       "values": {
         "A": "Midea",
@@ -899,6 +1028,22 @@
       "sourceUrl": "https://www.midea.es/wp-content/uploads/2026/05/26FPM_ES_NaturePlus.pdf",
       "cuaFile": "ComputerUse截图/M01-p1.jpg",
       "pdfFile": "PDF/M01_Midea_NaturePlus_2026产品页.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "M01",
+        "pages": [
+          1
+        ],
+        "sourceUrl": "https://www.midea.es/wp-content/uploads/2026/05/26FPM_ES_NaturePlus.pdf",
+        "pdf": "PDF/M01_Midea_NaturePlus_2026产品页.pdf",
+        "note": "平均气候，采暖35℃/55℃；按对应型号厂家资料标注，不由SCOP或ηs自动推定等级。 Nature Plus厂家产品页明确低温和中温均A+++；表列单相及三相型号。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H011",
       "values": {
         "A": "Midea",
@@ -953,6 +1098,22 @@
       "sourceUrl": "https://www.midea.es/wp-content/uploads/2026/05/26FPM_ES_NaturePlus.pdf",
       "cuaFile": "ComputerUse截图/M01-p2.jpg",
       "pdfFile": "PDF/M01_Midea_NaturePlus_2026产品页.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "M01",
+        "pages": [
+          2
+        ],
+        "sourceUrl": "https://www.midea.es/wp-content/uploads/2026/05/26FPM_ES_NaturePlus.pdf",
+        "pdf": "PDF/M01_Midea_NaturePlus_2026产品页.pdf",
+        "note": "平均气候，采暖35℃/55℃；按对应型号厂家资料标注，不由SCOP或ηs自动推定等级。 Nature Plus厂家产品页明确低温和中温均A+++；表列单相及三相型号。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H012",
       "values": {
         "A": "Midea",
@@ -1007,6 +1168,22 @@
       "sourceUrl": "https://www.midea.es/wp-content/uploads/2026/05/26FPM_ES_NaturePlus.pdf",
       "cuaFile": "ComputerUse截图/M01-p2.jpg",
       "pdfFile": "PDF/M01_Midea_NaturePlus_2026产品页.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "M01",
+        "pages": [
+          2
+        ],
+        "sourceUrl": "https://www.midea.es/wp-content/uploads/2026/05/26FPM_ES_NaturePlus.pdf",
+        "pdf": "PDF/M01_Midea_NaturePlus_2026产品页.pdf",
+        "note": "平均气候，采暖35℃/55℃；按对应型号厂家资料标注，不由SCOP或ηs自动推定等级。 Nature Plus厂家产品页明确低温和中温均A+++；表列单相及三相型号。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H013",
       "values": {
         "A": "Midea",
@@ -1061,6 +1238,22 @@
       "sourceUrl": "https://www.midea.es/wp-content/uploads/2026/05/26FPM_ES_NaturePlus.pdf",
       "cuaFile": "ComputerUse截图/M01-p2.jpg",
       "pdfFile": "PDF/M01_Midea_NaturePlus_2026产品页.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "M01",
+        "pages": [
+          2
+        ],
+        "sourceUrl": "https://www.midea.es/wp-content/uploads/2026/05/26FPM_ES_NaturePlus.pdf",
+        "pdf": "PDF/M01_Midea_NaturePlus_2026产品页.pdf",
+        "note": "平均气候，采暖35℃/55℃；按对应型号厂家资料标注，不由SCOP或ηs自动推定等级。 Nature Plus厂家产品页明确低温和中温均A+++；表列单相及三相型号。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H014",
       "values": {
         "A": "Midea",
@@ -1118,6 +1311,22 @@
       "sourceUrl": "https://www.midea.es/wp-content/uploads/2026/04/260416_ErP_M_AER_NATURE-PLUS.pdf",
       "cuaFile": "ComputerUse截图/M01-p1.jpg",
       "pdfFile": "PDF/M02_Midea_NaturePlus_ErP技术册.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "M01",
+        "pages": [
+          3
+        ],
+        "sourceUrl": "https://www.midea.es/wp-content/uploads/2026/05/26FPM_ES_NaturePlus.pdf",
+        "pdf": "PDF/M01_Midea_NaturePlus_2026产品页.pdf",
+        "note": "平均气候，采暖35℃/55℃；按对应型号厂家资料标注，不由SCOP或ηs自动推定等级。 Nature Plus厂家产品页明确低温和中温均A+++；表列单相及三相型号。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H015",
       "values": {
         "A": "Midea",
@@ -1175,6 +1384,22 @@
       "sourceUrl": "https://www.midea.es/wp-content/uploads/2026/04/260416_ErP_M_AER_NATURE-PLUS.pdf",
       "cuaFile": "ComputerUse截图/M01-p1.jpg",
       "pdfFile": "PDF/M02_Midea_NaturePlus_ErP技术册.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "M01",
+        "pages": [
+          3
+        ],
+        "sourceUrl": "https://www.midea.es/wp-content/uploads/2026/05/26FPM_ES_NaturePlus.pdf",
+        "pdf": "PDF/M01_Midea_NaturePlus_2026产品页.pdf",
+        "note": "平均气候，采暖35℃/55℃；按对应型号厂家资料标注，不由SCOP或ηs自动推定等级。 Nature Plus厂家产品页明确低温和中温均A+++；表列单相及三相型号。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H016",
       "values": {
         "A": "Midea",
@@ -1229,6 +1454,22 @@
       "sourceUrl": "https://www.midea.es/wp-content/uploads/2026/05/26FPM_ES_NaturePlus.pdf",
       "cuaFile": "ComputerUse截图/M01-p2.jpg",
       "pdfFile": "PDF/M01_Midea_NaturePlus_2026产品页.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "M01",
+        "pages": [
+          3
+        ],
+        "sourceUrl": "https://www.midea.es/wp-content/uploads/2026/05/26FPM_ES_NaturePlus.pdf",
+        "pdf": "PDF/M01_Midea_NaturePlus_2026产品页.pdf",
+        "note": "平均气候，采暖35℃/55℃；按对应型号厂家资料标注，不由SCOP或ηs自动推定等级。 Nature Plus厂家产品页明确低温和中温均A+++；表列单相及三相型号。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H017",
       "values": {
         "A": "Midea",
@@ -1283,6 +1524,22 @@
       "sourceUrl": "https://www.midea.es/wp-content/uploads/2026/05/26FPM_ES_NaturePlus.pdf",
       "cuaFile": "ComputerUse截图/M01-p2.jpg",
       "pdfFile": "PDF/M01_Midea_NaturePlus_2026产品页.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "M01",
+        "pages": [
+          3
+        ],
+        "sourceUrl": "https://www.midea.es/wp-content/uploads/2026/05/26FPM_ES_NaturePlus.pdf",
+        "pdf": "PDF/M01_Midea_NaturePlus_2026产品页.pdf",
+        "note": "平均气候，采暖35℃/55℃；按对应型号厂家资料标注，不由SCOP或ηs自动推定等级。 Nature Plus厂家产品页明确低温和中温均A+++；表列单相及三相型号。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H018",
       "values": {
         "A": "Midea",
@@ -1337,6 +1594,22 @@
       "sourceUrl": "https://www.midea.es/wp-content/uploads/2026/05/26FPM_ES_NaturePlus.pdf",
       "cuaFile": "ComputerUse截图/M01-p2.jpg",
       "pdfFile": "PDF/M01_Midea_NaturePlus_2026产品页.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "M01",
+        "pages": [
+          3
+        ],
+        "sourceUrl": "https://www.midea.es/wp-content/uploads/2026/05/26FPM_ES_NaturePlus.pdf",
+        "pdf": "PDF/M01_Midea_NaturePlus_2026产品页.pdf",
+        "note": "平均气候，采暖35℃/55℃；按对应型号厂家资料标注，不由SCOP或ηs自动推定等级。 Nature Plus厂家产品页明确低温和中温均A+++；表列单相及三相型号。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H019",
       "values": {
         "A": "Midea",
@@ -1392,6 +1665,22 @@
       "sourceUrl": "https://www.phnix-e.com/upfiles/202211/16/1668583496_69q.pdf",
       "cuaFile": "ComputerUse截图/P01-p25.jpg",
       "pdfFile": "PDF/P01_PHNIX_旧PASRW系列目录.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "P01",
+        "pages": [
+          25
+        ],
+        "sourceUrl": "https://www.phnix-e.com/upfiles/202211/16/1668583496_69q.pdf",
+        "pdf": "PDF/P01_PHNIX_旧PASRW系列目录.pdf",
+        "note": "2022-2023厂家目录第25页GreenTherm R290标有35℃/55℃双A+++，同页列出本表5款PASRW...PS-D型号。不套用当前不同P系列的新款宣传。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H020",
       "values": {
         "A": "PHNIX ",
@@ -1449,6 +1738,22 @@
       "sourceUrl": "https://www.phnix-e.com/upfiles/202211/16/1668583496_69q.pdf",
       "cuaFile": "ComputerUse截图/P01-p25.jpg",
       "pdfFile": "PDF/P01_PHNIX_旧PASRW系列目录.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "P01",
+        "pages": [
+          25
+        ],
+        "sourceUrl": "https://www.phnix-e.com/upfiles/202211/16/1668583496_69q.pdf",
+        "pdf": "PDF/P01_PHNIX_旧PASRW系列目录.pdf",
+        "note": "2022-2023厂家目录第25页GreenTherm R290标有35℃/55℃双A+++，同页列出本表5款PASRW...PS-D型号。不套用当前不同P系列的新款宣传。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H021",
       "values": {
         "A": "PHNIX ",
@@ -1506,6 +1811,22 @@
       "sourceUrl": "https://www.phnix-e.com/upfiles/202211/16/1668583496_69q.pdf",
       "cuaFile": "ComputerUse截图/P01-p25.jpg",
       "pdfFile": "PDF/P01_PHNIX_旧PASRW系列目录.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "P01",
+        "pages": [
+          25
+        ],
+        "sourceUrl": "https://www.phnix-e.com/upfiles/202211/16/1668583496_69q.pdf",
+        "pdf": "PDF/P01_PHNIX_旧PASRW系列目录.pdf",
+        "note": "2022-2023厂家目录第25页GreenTherm R290标有35℃/55℃双A+++，同页列出本表5款PASRW...PS-D型号。不套用当前不同P系列的新款宣传。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H022",
       "values": {
         "A": "PHNIX ",
@@ -1563,6 +1884,22 @@
       "sourceUrl": "https://www.phnix-e.com/upfiles/202211/16/1668583496_69q.pdf",
       "cuaFile": "ComputerUse截图/P01-p25.jpg",
       "pdfFile": "PDF/P01_PHNIX_旧PASRW系列目录.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "P01",
+        "pages": [
+          25
+        ],
+        "sourceUrl": "https://www.phnix-e.com/upfiles/202211/16/1668583496_69q.pdf",
+        "pdf": "PDF/P01_PHNIX_旧PASRW系列目录.pdf",
+        "note": "2022-2023厂家目录第25页GreenTherm R290标有35℃/55℃双A+++，同页列出本表5款PASRW...PS-D型号。不套用当前不同P系列的新款宣传。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H023",
       "values": {
         "A": "PHNIX ",
@@ -1620,6 +1957,22 @@
       "sourceUrl": "https://www.phnix-e.com/upfiles/202211/16/1668583496_69q.pdf",
       "cuaFile": "ComputerUse截图/P01-p25.jpg",
       "pdfFile": "PDF/P01_PHNIX_旧PASRW系列目录.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "P01",
+        "pages": [
+          25
+        ],
+        "sourceUrl": "https://www.phnix-e.com/upfiles/202211/16/1668583496_69q.pdf",
+        "pdf": "PDF/P01_PHNIX_旧PASRW系列目录.pdf",
+        "note": "2022-2023厂家目录第25页GreenTherm R290标有35℃/55℃双A+++，同页列出本表5款PASRW...PS-D型号。不套用当前不同P系列的新款宣传。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H024",
       "values": {
         "A": "PHNIX ",
@@ -1676,6 +2029,22 @@
       "sourceUrl": "https://haierhvac.eu/sites/haierhvac-eu/files/2026-08/260731_PF_HEATING_Monobloc_R290-ENG.pdf",
       "cuaFile": "ComputerUse截图/H01-p1.jpg",
       "pdfFile": "PDF/H01_Haier_Monobloc_R290_2026参数.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "H01",
+        "pages": [
+          1
+        ],
+        "sourceUrl": "https://haierhvac.eu/sites/haierhvac-eu/files/2026-08/260731_PF_HEATING_Monobloc_R290-ENG.pdf",
+        "pdf": "PDF/H01_Haier_Monobloc_R290_2026参数.pdf",
+        "note": "2026-07-31厂家参数页逐型号明确平均气候35℃和55℃均A+++。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H025",
       "values": {
         "A": "HAIER",
@@ -1730,6 +2099,22 @@
       "sourceUrl": "https://haierhvac.eu/sites/haierhvac-eu/files/2026-08/260731_PF_HEATING_Monobloc_R290-ENG.pdf",
       "cuaFile": "ComputerUse截图/H01-p1.jpg",
       "pdfFile": "PDF/H01_Haier_Monobloc_R290_2026参数.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "H01",
+        "pages": [
+          1
+        ],
+        "sourceUrl": "https://haierhvac.eu/sites/haierhvac-eu/files/2026-08/260731_PF_HEATING_Monobloc_R290-ENG.pdf",
+        "pdf": "PDF/H01_Haier_Monobloc_R290_2026参数.pdf",
+        "note": "2026-07-31厂家参数页逐型号明确平均气候35℃和55℃均A+++。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H026",
       "values": {
         "A": "HAIER",
@@ -1784,6 +2169,22 @@
       "sourceUrl": "https://haierhvac.eu/sites/haierhvac-eu/files/2026-08/260731_PF_HEATING_Monobloc_R290-ENG.pdf",
       "cuaFile": "ComputerUse截图/H01-p1.jpg",
       "pdfFile": "PDF/H01_Haier_Monobloc_R290_2026参数.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "H01",
+        "pages": [
+          1
+        ],
+        "sourceUrl": "https://haierhvac.eu/sites/haierhvac-eu/files/2026-08/260731_PF_HEATING_Monobloc_R290-ENG.pdf",
+        "pdf": "PDF/H01_Haier_Monobloc_R290_2026参数.pdf",
+        "note": "2026-07-31厂家参数页逐型号明确平均气候35℃和55℃均A+++。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H027",
       "values": {
         "A": "HAIER",
@@ -1838,6 +2239,22 @@
       "sourceUrl": "https://haierhvac.eu/sites/haierhvac-eu/files/2026-08/260731_PF_HEATING_Monobloc_R290-ENG.pdf",
       "cuaFile": "ComputerUse截图/H01-p1.jpg",
       "pdfFile": "PDF/H01_Haier_Monobloc_R290_2026参数.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "H01",
+        "pages": [
+          1
+        ],
+        "sourceUrl": "https://haierhvac.eu/sites/haierhvac-eu/files/2026-08/260731_PF_HEATING_Monobloc_R290-ENG.pdf",
+        "pdf": "PDF/H01_Haier_Monobloc_R290_2026参数.pdf",
+        "note": "2026-07-31厂家参数页逐型号明确平均气候35℃和55℃均A+++。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H028",
       "values": {
         "A": "HAIER",
@@ -1892,6 +2309,22 @@
       "sourceUrl": "https://haierhvac.eu/sites/haierhvac-eu/files/2026-08/260731_PF_HEATING_Monobloc_R290-ENG.pdf",
       "cuaFile": "ComputerUse截图/H01-p1.jpg",
       "pdfFile": "PDF/H01_Haier_Monobloc_R290_2026参数.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "H01",
+        "pages": [
+          1
+        ],
+        "sourceUrl": "https://haierhvac.eu/sites/haierhvac-eu/files/2026-08/260731_PF_HEATING_Monobloc_R290-ENG.pdf",
+        "pdf": "PDF/H01_Haier_Monobloc_R290_2026参数.pdf",
+        "note": "2026-07-31厂家参数页逐型号明确平均气候35℃和55℃均A+++。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H029",
       "values": {
         "A": "HAIER",
@@ -1946,6 +2379,22 @@
       "sourceUrl": "https://haierhvac.eu/sites/haierhvac-eu/files/2026-08/260731_PF_HEATING_Monobloc_R290-ENG.pdf",
       "cuaFile": "ComputerUse截图/H01-p2.jpg",
       "pdfFile": "PDF/H01_Haier_Monobloc_R290_2026参数.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "H01",
+        "pages": [
+          2
+        ],
+        "sourceUrl": "https://haierhvac.eu/sites/haierhvac-eu/files/2026-08/260731_PF_HEATING_Monobloc_R290-ENG.pdf",
+        "pdf": "PDF/H01_Haier_Monobloc_R290_2026参数.pdf",
+        "note": "2026-07-31厂家参数页逐型号明确平均气候35℃和55℃均A+++。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H030",
       "values": {
         "A": "HAIER",
@@ -2000,6 +2449,22 @@
       "sourceUrl": "https://haierhvac.eu/sites/haierhvac-eu/files/2026-08/260731_PF_HEATING_Monobloc_R290-ENG.pdf",
       "cuaFile": "ComputerUse截图/H01-p2.jpg",
       "pdfFile": "PDF/H01_Haier_Monobloc_R290_2026参数.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "H01",
+        "pages": [
+          2
+        ],
+        "sourceUrl": "https://haierhvac.eu/sites/haierhvac-eu/files/2026-08/260731_PF_HEATING_Monobloc_R290-ENG.pdf",
+        "pdf": "PDF/H01_Haier_Monobloc_R290_2026参数.pdf",
+        "note": "2026-07-31厂家参数页逐型号明确平均气候35℃和55℃均A+++。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H031",
       "values": {
         "A": "HAIER",
@@ -2054,6 +2519,22 @@
       "sourceUrl": "https://haierhvac.eu/sites/haierhvac-eu/files/2026-08/260731_PF_HEATING_Monobloc_R290-ENG.pdf",
       "cuaFile": "ComputerUse截图/H01-p2.jpg",
       "pdfFile": "PDF/H01_Haier_Monobloc_R290_2026参数.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "H01",
+        "pages": [
+          2
+        ],
+        "sourceUrl": "https://haierhvac.eu/sites/haierhvac-eu/files/2026-08/260731_PF_HEATING_Monobloc_R290-ENG.pdf",
+        "pdf": "PDF/H01_Haier_Monobloc_R290_2026参数.pdf",
+        "note": "2026-07-31厂家参数页逐型号明确平均气候35℃和55℃均A+++。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H032",
       "values": {
         "A": "HAIER",
@@ -2108,6 +2589,22 @@
       "sourceUrl": "https://haierhvac.eu/sites/haierhvac-eu/files/2026-08/260731_PF_HEATING_Monobloc_R290-ENG.pdf",
       "cuaFile": "ComputerUse截图/H01-p2.jpg",
       "pdfFile": "PDF/H01_Haier_Monobloc_R290_2026参数.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "H01",
+        "pages": [
+          2
+        ],
+        "sourceUrl": "https://haierhvac.eu/sites/haierhvac-eu/files/2026-08/260731_PF_HEATING_Monobloc_R290-ENG.pdf",
+        "pdf": "PDF/H01_Haier_Monobloc_R290_2026参数.pdf",
+        "note": "2026-07-31厂家参数页逐型号明确平均气候35℃和55℃均A+++。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H033",
       "values": {
         "A": "HAIER",
@@ -2162,6 +2659,22 @@
       "sourceUrl": "https://haierhvac.eu/sites/haierhvac-eu/files/2026-08/260731_PF_HEATING_Monobloc_R290-ENG.pdf",
       "cuaFile": "ComputerUse截图/H01-p2.jpg",
       "pdfFile": "PDF/H01_Haier_Monobloc_R290_2026参数.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "H01",
+        "pages": [
+          2
+        ],
+        "sourceUrl": "https://haierhvac.eu/sites/haierhvac-eu/files/2026-08/260731_PF_HEATING_Monobloc_R290-ENG.pdf",
+        "pdf": "PDF/H01_Haier_Monobloc_R290_2026参数.pdf",
+        "note": "2026-07-31厂家参数页逐型号明确平均气候35℃和55℃均A+++。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H034",
       "values": {
         "A": "HAIER",
@@ -2216,6 +2729,22 @@
       "sourceUrl": "https://haierhvac.eu/sites/haierhvac-eu/files/2026-08/260731_PF_HEATING_Monobloc_R290-ENG.pdf",
       "cuaFile": "ComputerUse截图/H01-p2.jpg",
       "pdfFile": "PDF/H01_Haier_Monobloc_R290_2026参数.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "H01",
+        "pages": [
+          2
+        ],
+        "sourceUrl": "https://haierhvac.eu/sites/haierhvac-eu/files/2026-08/260731_PF_HEATING_Monobloc_R290-ENG.pdf",
+        "pdf": "PDF/H01_Haier_Monobloc_R290_2026参数.pdf",
+        "note": "2026-07-31厂家参数页逐型号明确平均气候35℃和55℃均A+++。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H035",
       "values": {
         "A": "HAIER",
@@ -2271,6 +2800,22 @@
       "sourceUrl": "https://d7rh5s3nxmpy4.cloudfront.net/CMP1049/files/Ficha_2026_VERSATI_MB_V_ES.pdf",
       "cuaFile": "ComputerUse截图/G01-p2.jpg",
       "pdfFile": "PDF/G01_Gree_VersatiV_MB_2026参数.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "review",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "G01",
+        "pages": [
+          2
+        ],
+        "sourceUrl": "https://d7rh5s3nxmpy4.cloudfront.net/CMP1049/files/Ficha_2026_VERSATI_MB_V_ES.pdf",
+        "pdf": "PDF/G01_Gree_VersatiV_MB_2026参数.pdf",
+        "note": "2026 Versati V MB厂家表中55℃/35℃等级行明确写A+++/A+++；同表部分SCOP/ηs或气候标签存在口径疑点，按厂家原文记录为宣称双A+++，待厂家确认，不标为已核实。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H036",
       "values": {
         "A": "GREE",
@@ -2328,6 +2873,22 @@
       "sourceUrl": "https://d7rh5s3nxmpy4.cloudfront.net/CMP1049/files/Ficha_2026_VERSATI_MB_V_ES.pdf",
       "cuaFile": "ComputerUse截图/G01-p2.jpg",
       "pdfFile": "PDF/G01_Gree_VersatiV_MB_2026参数.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "review",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "G01",
+        "pages": [
+          2
+        ],
+        "sourceUrl": "https://d7rh5s3nxmpy4.cloudfront.net/CMP1049/files/Ficha_2026_VERSATI_MB_V_ES.pdf",
+        "pdf": "PDF/G01_Gree_VersatiV_MB_2026参数.pdf",
+        "note": "2026 Versati V MB厂家表中55℃/35℃等级行明确写A+++/A+++；同表部分SCOP/ηs或气候标签存在口径疑点，按厂家原文记录为宣称双A+++，待厂家确认，不标为已核实。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H037",
       "values": {
         "A": "GREE",
@@ -2385,6 +2946,22 @@
       "sourceUrl": "https://d7rh5s3nxmpy4.cloudfront.net/CMP1049/files/Ficha_2026_VERSATI_MB_V_ES.pdf",
       "cuaFile": "ComputerUse截图/G01-p2.jpg",
       "pdfFile": "PDF/G01_Gree_VersatiV_MB_2026参数.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "review",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "G01",
+        "pages": [
+          2
+        ],
+        "sourceUrl": "https://d7rh5s3nxmpy4.cloudfront.net/CMP1049/files/Ficha_2026_VERSATI_MB_V_ES.pdf",
+        "pdf": "PDF/G01_Gree_VersatiV_MB_2026参数.pdf",
+        "note": "2026 Versati V MB厂家表中55℃/35℃等级行明确写A+++/A+++；同表部分SCOP/ηs或气候标签存在口径疑点，按厂家原文记录为宣称双A+++，待厂家确认，不标为已核实。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H038",
       "values": {
         "A": "GREE",
@@ -2442,6 +3019,22 @@
       "sourceUrl": "https://d7rh5s3nxmpy4.cloudfront.net/CMP1049/files/Ficha_2026_VERSATI_MB_V_ES.pdf",
       "cuaFile": "ComputerUse截图/G01-p3.jpg",
       "pdfFile": "PDF/G01_Gree_VersatiV_MB_2026参数.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "review",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "G01",
+        "pages": [
+          2
+        ],
+        "sourceUrl": "https://d7rh5s3nxmpy4.cloudfront.net/CMP1049/files/Ficha_2026_VERSATI_MB_V_ES.pdf",
+        "pdf": "PDF/G01_Gree_VersatiV_MB_2026参数.pdf",
+        "note": "2026 Versati V MB厂家表中55℃/35℃等级行明确写A+++/A+++；同表部分SCOP/ηs或气候标签存在口径疑点，按厂家原文记录为宣称双A+++，待厂家确认，不标为已核实。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H039",
       "values": {
         "A": "GREE",
@@ -2499,6 +3092,22 @@
       "sourceUrl": "https://d7rh5s3nxmpy4.cloudfront.net/CMP1049/files/Ficha_2026_VERSATI_MB_V_ES.pdf",
       "cuaFile": "ComputerUse截图/G01-p3.jpg",
       "pdfFile": "PDF/G01_Gree_VersatiV_MB_2026参数.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "review",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "G01",
+        "pages": [
+          3
+        ],
+        "sourceUrl": "https://d7rh5s3nxmpy4.cloudfront.net/CMP1049/files/Ficha_2026_VERSATI_MB_V_ES.pdf",
+        "pdf": "PDF/G01_Gree_VersatiV_MB_2026参数.pdf",
+        "note": "2026 Versati V MB厂家表中55℃/35℃等级行明确写A+++/A+++；同表部分SCOP/ηs或气候标签存在口径疑点，按厂家原文记录为宣称双A+++，待厂家确认，不标为已核实。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H040",
       "values": {
         "A": "GREE",
@@ -2556,6 +3165,22 @@
       "sourceUrl": "https://d7rh5s3nxmpy4.cloudfront.net/CMP1049/files/Ficha_2026_VERSATI_MB_V_ES.pdf",
       "cuaFile": "ComputerUse截图/G01-p3.jpg",
       "pdfFile": "PDF/G01_Gree_VersatiV_MB_2026参数.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "review",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "G01",
+        "pages": [
+          3
+        ],
+        "sourceUrl": "https://d7rh5s3nxmpy4.cloudfront.net/CMP1049/files/Ficha_2026_VERSATI_MB_V_ES.pdf",
+        "pdf": "PDF/G01_Gree_VersatiV_MB_2026参数.pdf",
+        "note": "2026 Versati V MB厂家表中55℃/35℃等级行明确写A+++/A+++；同表部分SCOP/ηs或气候标签存在口径疑点，按厂家原文记录为宣称双A+++，待厂家确认，不标为已核实。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H041",
       "values": {
         "A": "GREE",
@@ -2612,6 +3237,22 @@
       "sourceUrl": "https://www.panasonicproclub.com/uploads/UA/catalogues/2026-2027/01%20Aquarea/01%20EU%20INTRO-AQUAREA%20GEN%2026%20LR.pdf",
       "cuaFile": "ComputerUse截图/A01-p71.jpg",
       "pdfFile": "PDF/A01_Panasonic_Aquarea_2026_2027英文目录.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "A01",
+        "pages": [
+          71
+        ],
+        "sourceUrl": "https://www.panasonicproclub.com/uploads/UA/catalogues/2026-2027/01%20Aquarea/01%20EU%20INTRO-AQUAREA%20GEN%2026%20LR.pdf",
+        "pdf": "PDF/A01_Panasonic_Aquarea_2026_2027英文目录.pdf",
+        "note": "平均气候：9/12/16kW为A+++/A++，20/25/30kW为A++/A++。同页暖气候两项均A+++；“暖气候双A+++”单独标注，不能作为平均气候双A+++。",
+        "warmDual": true,
+        "checked": "2026-12-09"
+      },
       "id": "H042",
       "values": {
         "A": "Panasonic",
@@ -2666,6 +3307,22 @@
       "sourceUrl": "https://www.panasonicproclub.com/uploads/UA/catalogues/2026-2027/01%20Aquarea/01%20EU%20INTRO-AQUAREA%20GEN%2026%20LR.pdf",
       "cuaFile": "ComputerUse截图/A01-p71.jpg",
       "pdfFile": "PDF/A01_Panasonic_Aquarea_2026_2027英文目录.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "A01",
+        "pages": [
+          71
+        ],
+        "sourceUrl": "https://www.panasonicproclub.com/uploads/UA/catalogues/2026-2027/01%20Aquarea/01%20EU%20INTRO-AQUAREA%20GEN%2026%20LR.pdf",
+        "pdf": "PDF/A01_Panasonic_Aquarea_2026_2027英文目录.pdf",
+        "note": "平均气候：9/12/16kW为A+++/A++，20/25/30kW为A++/A++。同页暖气候两项均A+++；“暖气候双A+++”单独标注，不能作为平均气候双A+++。",
+        "warmDual": true,
+        "checked": "2026-12-09"
+      },
       "id": "H043",
       "values": {
         "A": "Panasonic",
@@ -2720,6 +3377,22 @@
       "sourceUrl": "https://www.panasonicproclub.com/uploads/UA/catalogues/2026-2027/01%20Aquarea/01%20EU%20INTRO-AQUAREA%20GEN%2026%20LR.pdf",
       "cuaFile": "ComputerUse截图/A01-p71.jpg",
       "pdfFile": "PDF/A01_Panasonic_Aquarea_2026_2027英文目录.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "A01",
+        "pages": [
+          71
+        ],
+        "sourceUrl": "https://www.panasonicproclub.com/uploads/UA/catalogues/2026-2027/01%20Aquarea/01%20EU%20INTRO-AQUAREA%20GEN%2026%20LR.pdf",
+        "pdf": "PDF/A01_Panasonic_Aquarea_2026_2027英文目录.pdf",
+        "note": "平均气候：9/12/16kW为A+++/A++，20/25/30kW为A++/A++。同页暖气候两项均A+++；“暖气候双A+++”单独标注，不能作为平均气候双A+++。",
+        "warmDual": true,
+        "checked": "2026-12-09"
+      },
       "id": "H044",
       "values": {
         "A": "Panasonic",
@@ -2774,6 +3447,22 @@
       "sourceUrl": "https://www.panasonicproclub.com/uploads/UA/catalogues/2026-2027/01%20Aquarea/01%20EU%20INTRO-AQUAREA%20GEN%2026%20LR.pdf",
       "cuaFile": "ComputerUse截图/A01-p71.jpg",
       "pdfFile": "PDF/A01_Panasonic_Aquarea_2026_2027英文目录.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "A01",
+        "pages": [
+          71
+        ],
+        "sourceUrl": "https://www.panasonicproclub.com/uploads/UA/catalogues/2026-2027/01%20Aquarea/01%20EU%20INTRO-AQUAREA%20GEN%2026%20LR.pdf",
+        "pdf": "PDF/A01_Panasonic_Aquarea_2026_2027英文目录.pdf",
+        "note": "平均气候：9/12/16kW为A+++/A++，20/25/30kW为A++/A++。同页暖气候两项均A+++；“暖气候双A+++”单独标注，不能作为平均气候双A+++。",
+        "warmDual": true,
+        "checked": "2026-12-09"
+      },
       "id": "H045",
       "values": {
         "A": "Panasonic",
@@ -2828,6 +3517,22 @@
       "sourceUrl": "https://www.panasonicproclub.com/uploads/UA/catalogues/2026-2027/01%20Aquarea/01%20EU%20INTRO-AQUAREA%20GEN%2026%20LR.pdf",
       "cuaFile": "ComputerUse截图/A01-p71.jpg",
       "pdfFile": "PDF/A01_Panasonic_Aquarea_2026_2027英文目录.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "A01",
+        "pages": [
+          71
+        ],
+        "sourceUrl": "https://www.panasonicproclub.com/uploads/UA/catalogues/2026-2027/01%20Aquarea/01%20EU%20INTRO-AQUAREA%20GEN%2026%20LR.pdf",
+        "pdf": "PDF/A01_Panasonic_Aquarea_2026_2027英文目录.pdf",
+        "note": "平均气候：9/12/16kW为A+++/A++，20/25/30kW为A++/A++。同页暖气候两项均A+++；“暖气候双A+++”单独标注，不能作为平均气候双A+++。",
+        "warmDual": true,
+        "checked": "2026-12-09"
+      },
       "id": "H046",
       "values": {
         "A": "Panasonic",
@@ -2882,6 +3587,22 @@
       "sourceUrl": "https://www.panasonicproclub.com/uploads/IT/catalogues/Leaflet_Aquarea_2026.pdf",
       "cuaFile": "ComputerUse截图/A02-p9.jpg",
       "pdfFile": "PDF/A02_Panasonic_Aquarea_2026意文单册.pdf",
+      "energy": {
+        "grade35": "A++",
+        "grade55": "A++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "A02",
+        "pages": [
+          9
+        ],
+        "sourceUrl": "https://www.panasonicproclub.com/uploads/IT/catalogues/Leaflet_Aquarea_2026.pdf",
+        "pdf": "PDF/A02_Panasonic_Aquarea_2026意文单册.pdf",
+        "note": "平均气候：9/12/16kW为A+++/A++，20/25/30kW为A++/A++。同页暖气候两项均A+++；“暖气候双A+++”单独标注，不能作为平均气候双A+++。",
+        "warmDual": true,
+        "checked": "2026-12-09"
+      },
       "id": "H047",
       "values": {
         "A": "Panasonic",
@@ -2936,6 +3657,22 @@
       "sourceUrl": "https://www.panasonicproclub.com/uploads/IT/catalogues/Leaflet_Aquarea_2026.pdf",
       "cuaFile": "ComputerUse截图/A02-p9.jpg",
       "pdfFile": "PDF/A02_Panasonic_Aquarea_2026意文单册.pdf",
+      "energy": {
+        "grade35": "A++",
+        "grade55": "A++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "A02",
+        "pages": [
+          9
+        ],
+        "sourceUrl": "https://www.panasonicproclub.com/uploads/IT/catalogues/Leaflet_Aquarea_2026.pdf",
+        "pdf": "PDF/A02_Panasonic_Aquarea_2026意文单册.pdf",
+        "note": "平均气候：9/12/16kW为A+++/A++，20/25/30kW为A++/A++。同页暖气候两项均A+++；“暖气候双A+++”单独标注，不能作为平均气候双A+++。",
+        "warmDual": true,
+        "checked": "2026-12-09"
+      },
       "id": "H048",
       "values": {
         "A": "Panasonic",
@@ -2990,6 +3727,22 @@
       "sourceUrl": "https://www.panasonicproclub.com/uploads/IT/catalogues/Leaflet_Aquarea_2026.pdf",
       "cuaFile": "ComputerUse截图/A02-p9.jpg",
       "pdfFile": "PDF/A02_Panasonic_Aquarea_2026意文单册.pdf",
+      "energy": {
+        "grade35": "A++",
+        "grade55": "A++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "A02",
+        "pages": [
+          9
+        ],
+        "sourceUrl": "https://www.panasonicproclub.com/uploads/IT/catalogues/Leaflet_Aquarea_2026.pdf",
+        "pdf": "PDF/A02_Panasonic_Aquarea_2026意文单册.pdf",
+        "note": "平均气候：9/12/16kW为A+++/A++，20/25/30kW为A++/A++。同页暖气候两项均A+++；“暖气候双A+++”单独标注，不能作为平均气候双A+++。",
+        "warmDual": true,
+        "checked": "2026-12-09"
+      },
       "id": "H049",
       "values": {
         "A": "Panasonic",
@@ -3047,6 +3800,22 @@
       "sourceUrl": "https://www.daikin.eu/content/dam/document-library/catalogues/heat/air-to-water-heat-pump-high-temperature/epsk06-10av3/Daikin%20Altherma%204%20-%20Installer_Product%20catalogue_ECPIT26-721A_Italian.pdf",
       "cuaFile": "ComputerUse截图/D01-p19.jpg",
       "pdfFile": "PDF/D01_Daikin_Altherma4H_2026安装商目录.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "厂家匹配内机的热泵配置",
+        "source": "D01",
+        "pages": [
+          19
+        ],
+        "sourceUrl": "https://www.daikin.eu/content/dam/document-library/catalogues/heat/air-to-water-heat-pump-high-temperature/epsk06-10av3/Daikin%20Altherma%204%20-%20Installer_Product%20catalogue_ECPIT26-721A_Italian.pdf",
+        "pdf": "PDF/D01_Daikin_Altherma4H_2026安装商目录.pdf",
+        "note": "2026厂家安装商目录第19页，EPBX10-14A4V/9W + EPSK06-14AV3/W1配置，平均气候35℃/55℃等级均A+++。须使用厂家匹配内机；不是任意附件组合的承诺。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H050",
       "values": {
         "A": "DAIKIN",
@@ -3104,6 +3873,22 @@
       "sourceUrl": "https://www.daikin.eu/content/dam/document-library/catalogues/heat/air-to-water-heat-pump-high-temperature/epsk06-10av3/Daikin%20Altherma%204%20-%20Installer_Product%20catalogue_ECPIT26-721A_Italian.pdf",
       "cuaFile": "ComputerUse截图/D01-p19.jpg",
       "pdfFile": "PDF/D01_Daikin_Altherma4H_2026安装商目录.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "厂家匹配内机的热泵配置",
+        "source": "D01",
+        "pages": [
+          19
+        ],
+        "sourceUrl": "https://www.daikin.eu/content/dam/document-library/catalogues/heat/air-to-water-heat-pump-high-temperature/epsk06-10av3/Daikin%20Altherma%204%20-%20Installer_Product%20catalogue_ECPIT26-721A_Italian.pdf",
+        "pdf": "PDF/D01_Daikin_Altherma4H_2026安装商目录.pdf",
+        "note": "2026厂家安装商目录第19页，EPBX10-14A4V/9W + EPSK06-14AV3/W1配置，平均气候35℃/55℃等级均A+++。须使用厂家匹配内机；不是任意附件组合的承诺。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H051",
       "values": {
         "A": "DAIKIN",
@@ -3161,6 +3946,22 @@
       "sourceUrl": "https://www.daikin.eu/content/dam/document-library/catalogues/heat/air-to-water-heat-pump-high-temperature/epsk06-10av3/Daikin%20Altherma%204%20-%20Installer_Product%20catalogue_ECPIT26-721A_Italian.pdf",
       "cuaFile": "ComputerUse截图/D01-p19.jpg",
       "pdfFile": "PDF/D01_Daikin_Altherma4H_2026安装商目录.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "厂家匹配内机的热泵配置",
+        "source": "D01",
+        "pages": [
+          19
+        ],
+        "sourceUrl": "https://www.daikin.eu/content/dam/document-library/catalogues/heat/air-to-water-heat-pump-high-temperature/epsk06-10av3/Daikin%20Altherma%204%20-%20Installer_Product%20catalogue_ECPIT26-721A_Italian.pdf",
+        "pdf": "PDF/D01_Daikin_Altherma4H_2026安装商目录.pdf",
+        "note": "2026厂家安装商目录第19页，EPBX10-14A4V/9W + EPSK06-14AV3/W1配置，平均气候35℃/55℃等级均A+++。须使用厂家匹配内机；不是任意附件组合的承诺。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H052",
       "values": {
         "A": "DAIKIN",
@@ -3218,6 +4019,22 @@
       "sourceUrl": "https://www.daikin.eu/content/dam/document-library/catalogues/heat/air-to-water-heat-pump-high-temperature/epsk06-10av3/Daikin%20Altherma%204%20-%20Installer_Product%20catalogue_ECPIT26-721A_Italian.pdf",
       "cuaFile": "ComputerUse截图/D01-p19.jpg",
       "pdfFile": "PDF/D01_Daikin_Altherma4H_2026安装商目录.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "厂家匹配内机的热泵配置",
+        "source": "D01",
+        "pages": [
+          19
+        ],
+        "sourceUrl": "https://www.daikin.eu/content/dam/document-library/catalogues/heat/air-to-water-heat-pump-high-temperature/epsk06-10av3/Daikin%20Altherma%204%20-%20Installer_Product%20catalogue_ECPIT26-721A_Italian.pdf",
+        "pdf": "PDF/D01_Daikin_Altherma4H_2026安装商目录.pdf",
+        "note": "2026厂家安装商目录第19页，EPBX10-14A4V/9W + EPSK06-14AV3/W1配置，平均气候35℃/55℃等级均A+++。须使用厂家匹配内机；不是任意附件组合的承诺。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H053",
       "values": {
         "A": "DAIKIN",
@@ -3273,6 +4090,22 @@
       "sourceUrl": "https://library.mitsubishielectric.co.uk/pdf/download_full/4927",
       "cuaFile": "ComputerUse截图/T01-p2.jpg",
       "pdfFile": "PDF/T01_Mitsubishi_PUZ_WZ50_产品信息.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "T01",
+        "pages": [
+          2
+        ],
+        "sourceUrl": "https://library.mitsubishielectric.co.uk/pdf/download_full/4927",
+        "pdf": "PDF/T01_Mitsubishi_PUZ_WZ50_产品信息.pdf",
+        "note": "各PUZ-WZ产品单页第2页：HEAT PUMP SPACE HEATER 35℃A+++，55℃A++。原表未给完整VAA/YAA后缀，按该容量系列原文标注。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H054",
       "values": {
         "A": "MITSUBISHI",
@@ -3330,6 +4163,22 @@
       "sourceUrl": "https://library.mitsubishielectric.co.uk/pdf/download_full/4928",
       "cuaFile": "ComputerUse截图/T02-p2.jpg",
       "pdfFile": "PDF/T02_Mitsubishi_PUZ_WZ60_产品信息.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "T02",
+        "pages": [
+          2
+        ],
+        "sourceUrl": "https://library.mitsubishielectric.co.uk/pdf/download_full/4928",
+        "pdf": "PDF/T02_Mitsubishi_PUZ_WZ60_产品信息.pdf",
+        "note": "各PUZ-WZ产品单页第2页：HEAT PUMP SPACE HEATER 35℃A+++，55℃A++。原表未给完整VAA/YAA后缀，按该容量系列原文标注。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H055",
       "values": {
         "A": "MITSUBISHI",
@@ -3387,6 +4236,22 @@
       "sourceUrl": "https://library.mitsubishielectric.co.uk/pdf/download_full/5456",
       "cuaFile": "ComputerUse截图/T03-p2.jpg",
       "pdfFile": "PDF/T03_Mitsubishi_PUZ_WZ85_100_120_产品信息.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "T03",
+        "pages": [
+          2
+        ],
+        "sourceUrl": "https://library.mitsubishielectric.co.uk/pdf/download_full/5456",
+        "pdf": "PDF/T03_Mitsubishi_PUZ_WZ85_100_120_产品信息.pdf",
+        "note": "各PUZ-WZ产品单页第2页：HEAT PUMP SPACE HEATER 35℃A+++，55℃A++。原表未给完整VAA/YAA后缀，按该容量系列原文标注。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H056",
       "values": {
         "A": "MITSUBISHI",
@@ -3444,6 +4309,22 @@
       "sourceUrl": "https://library.mitsubishielectric.co.uk/pdf/download_full/5456",
       "cuaFile": "ComputerUse截图/T03-p2.jpg",
       "pdfFile": "PDF/T03_Mitsubishi_PUZ_WZ85_100_120_产品信息.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "T03",
+        "pages": [
+          2
+        ],
+        "sourceUrl": "https://library.mitsubishielectric.co.uk/pdf/download_full/5456",
+        "pdf": "PDF/T03_Mitsubishi_PUZ_WZ85_100_120_产品信息.pdf",
+        "note": "各PUZ-WZ产品单页第2页：HEAT PUMP SPACE HEATER 35℃A+++，55℃A++。原表未给完整VAA/YAA后缀，按该容量系列原文标注。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H057",
       "values": {
         "A": "MITSUBISHI",
@@ -3501,6 +4382,22 @@
       "sourceUrl": "https://library.mitsubishielectric.co.uk/pdf/download_full/5456",
       "cuaFile": "ComputerUse截图/T03-p2.jpg",
       "pdfFile": "PDF/T03_Mitsubishi_PUZ_WZ85_100_120_产品信息.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "T03",
+        "pages": [
+          2
+        ],
+        "sourceUrl": "https://library.mitsubishielectric.co.uk/pdf/download_full/5456",
+        "pdf": "PDF/T03_Mitsubishi_PUZ_WZ85_100_120_产品信息.pdf",
+        "note": "各PUZ-WZ产品单页第2页：HEAT PUMP SPACE HEATER 35℃A+++，55℃A++。原表未给完整VAA/YAA后缀，按该容量系列原文标注。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H058",
       "values": {
         "A": "MITSUBISHI",
@@ -3557,6 +4454,22 @@
       "sourceUrl": "https://samsung-climatesolutions.com/content/dam/dtnl-aem-samsung-seace/se/documents/downloads-se/SE-EHS-Mono_R290.pdf",
       "cuaFile": "ComputerUse截图/S01-p14.jpg",
       "pdfFile": "PDF/S01_Samsung_EHS_Mono_R290_技术单册.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "S01",
+        "pages": [
+          14
+        ],
+        "sourceUrl": "https://samsung-climatesolutions.com/content/dam/dtnl-aem-samsung-seace/se/documents/downloads-se/SE-EHS-Mono_R290.pdf",
+        "pdf": "PDF/S01_Samsung_EHS_Mono_R290_技术单册.pdf",
+        "note": "EHS Mono R290厂家技术单册平均气候35℃/55℃标A+++/A++；不把单项A+++当作双A+++。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H059",
       "values": {
         "A": "SAMSUNG",
@@ -3614,6 +4527,22 @@
       "sourceUrl": "https://samsung-climatesolutions.com/content/dam/dtnl-aem-samsung-seace/se/documents/downloads-se/SE-EHS-Mono_R290.pdf",
       "cuaFile": "ComputerUse截图/S01-p14.jpg",
       "pdfFile": "PDF/S01_Samsung_EHS_Mono_R290_技术单册.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "S01",
+        "pages": [
+          14
+        ],
+        "sourceUrl": "https://samsung-climatesolutions.com/content/dam/dtnl-aem-samsung-seace/se/documents/downloads-se/SE-EHS-Mono_R290.pdf",
+        "pdf": "PDF/S01_Samsung_EHS_Mono_R290_技术单册.pdf",
+        "note": "EHS Mono R290厂家技术单册平均气候35℃/55℃标A+++/A++；不把单项A+++当作双A+++。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H060",
       "values": {
         "A": "SAMSUNG",
@@ -3670,6 +4599,22 @@
       "sourceUrl": "https://samsung-climatesolutions.com/content/dam/dtnl-aem-samsung-seace/se/documents/downloads-se/SE-EHS-Mono_R290.pdf",
       "cuaFile": "ComputerUse截图/S01-p14.jpg",
       "pdfFile": "PDF/S01_Samsung_EHS_Mono_R290_技术单册.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "S01",
+        "pages": [
+          14
+        ],
+        "sourceUrl": "https://samsung-climatesolutions.com/content/dam/dtnl-aem-samsung-seace/se/documents/downloads-se/SE-EHS-Mono_R290.pdf",
+        "pdf": "PDF/S01_Samsung_EHS_Mono_R290_技术单册.pdf",
+        "note": "EHS Mono R290厂家技术单册平均气候35℃/55℃标A+++/A++；不把单项A+++当作双A+++。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H061",
       "values": {
         "A": "SAMSUNG",
@@ -3726,6 +4671,22 @@
       "sourceUrl": "https://samsung-climatesolutions.com/content/dam/dtnl-aem-samsung-seace/se/documents/downloads-se/SE-EHS-Mono_R290.pdf",
       "cuaFile": "ComputerUse截图/S01-p14.jpg",
       "pdfFile": "PDF/S01_Samsung_EHS_Mono_R290_技术单册.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "S01",
+        "pages": [
+          14
+        ],
+        "sourceUrl": "https://samsung-climatesolutions.com/content/dam/dtnl-aem-samsung-seace/se/documents/downloads-se/SE-EHS-Mono_R290.pdf",
+        "pdf": "PDF/S01_Samsung_EHS_Mono_R290_技术单册.pdf",
+        "note": "EHS Mono R290厂家技术单册平均气候35℃/55℃标A+++/A++；不把单项A+++当作双A+++。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H062",
       "values": {
         "A": "SAMSUNG",
@@ -3782,6 +4743,22 @@
       "sourceUrl": "https://samsung-climatesolutions.com/content/dam/dtnl-aem-samsung-seace/se/documents/downloads-se/SE-EHS-Mono_R290.pdf",
       "cuaFile": "ComputerUse截图/S01-p14.jpg",
       "pdfFile": "PDF/S01_Samsung_EHS_Mono_R290_技术单册.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "S01",
+        "pages": [
+          14
+        ],
+        "sourceUrl": "https://samsung-climatesolutions.com/content/dam/dtnl-aem-samsung-seace/se/documents/downloads-se/SE-EHS-Mono_R290.pdf",
+        "pdf": "PDF/S01_Samsung_EHS_Mono_R290_技术单册.pdf",
+        "note": "EHS Mono R290厂家技术单册平均气候35℃/55℃标A+++/A++；不把单项A+++当作双A+++。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H063",
       "values": {
         "A": "SAMSUNG",
@@ -3838,6 +4815,22 @@
       "sourceUrl": "https://samsung-climatesolutions.com/content/dam/dtnl-aem-samsung-seace/se/documents/downloads-se/SE-EHS-Mono_R290.pdf",
       "cuaFile": "ComputerUse截图/S01-p14.jpg",
       "pdfFile": "PDF/S01_Samsung_EHS_Mono_R290_技术单册.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "S01",
+        "pages": [
+          14
+        ],
+        "sourceUrl": "https://samsung-climatesolutions.com/content/dam/dtnl-aem-samsung-seace/se/documents/downloads-se/SE-EHS-Mono_R290.pdf",
+        "pdf": "PDF/S01_Samsung_EHS_Mono_R290_技术单册.pdf",
+        "note": "EHS Mono R290厂家技术单册平均气候35℃/55℃标A+++/A++；不把单项A+++当作双A+++。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H064",
       "values": {
         "A": "SAMSUNG",
@@ -3894,6 +4887,22 @@
       "sourceUrl": "https://samsung-climatesolutions.com/content/dam/dtnl-aem-samsung-seace/se/documents/downloads-se/SE-EHS-Mono_R290.pdf",
       "cuaFile": "ComputerUse截图/S01-p14.jpg",
       "pdfFile": "PDF/S01_Samsung_EHS_Mono_R290_技术单册.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "S01",
+        "pages": [
+          14
+        ],
+        "sourceUrl": "https://samsung-climatesolutions.com/content/dam/dtnl-aem-samsung-seace/se/documents/downloads-se/SE-EHS-Mono_R290.pdf",
+        "pdf": "PDF/S01_Samsung_EHS_Mono_R290_技术单册.pdf",
+        "note": "EHS Mono R290厂家技术单册平均气候35℃/55℃标A+++/A++；不把单项A+++当作双A+++。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H065",
       "values": {
         "A": "SAMSUNG",
@@ -3950,6 +4959,22 @@
       "sourceUrl": "https://www.pittisolution.cz/user/documents/upload/LG/Technick%C3%BD%20list%20Monoblok%20Premium%20R290.pdf",
       "cuaFile": "ComputerUse截图/L04-p4.jpg",
       "pdfFile": "PDF/L04_LG_2026资料.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "L04",
+        "pages": [
+          4
+        ],
+        "sourceUrl": "https://www.pittisolution.cz/user/documents/upload/LG/Technick%C3%BD%20list%20Monoblok%20Premium%20R290.pdf",
+        "pdf": "PDF/L04_LG_2026资料.pdf",
+        "note": "2026-10厂家技术单页（经销商镜像）逐型号表35℃、55℃均A+++；HM071/073、091/093、121/123、141/143、161/163对应单相/三相列。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H066",
       "values": {
         "A": "LG",
@@ -4006,6 +5031,22 @@
       "sourceUrl": "https://www.pittisolution.cz/user/documents/upload/LG/Technick%C3%BD%20list%20Monoblok%20Premium%20R290.pdf",
       "cuaFile": "ComputerUse截图/L04-p3.jpg",
       "pdfFile": "PDF/L04_LG_2026资料.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "L04",
+        "pages": [
+          3
+        ],
+        "sourceUrl": "https://www.pittisolution.cz/user/documents/upload/LG/Technick%C3%BD%20list%20Monoblok%20Premium%20R290.pdf",
+        "pdf": "PDF/L04_LG_2026资料.pdf",
+        "note": "2026-10厂家技术单页（经销商镜像）逐型号表35℃、55℃均A+++；HM071/073、091/093、121/123、141/143、161/163对应单相/三相列。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H067",
       "values": {
         "A": "LG",
@@ -4062,6 +5103,22 @@
       "sourceUrl": "https://www.pittisolution.cz/user/documents/upload/LG/Technick%C3%BD%20list%20Monoblok%20Premium%20R290.pdf",
       "cuaFile": "ComputerUse截图/L04-p4.jpg",
       "pdfFile": "PDF/L04_LG_2026资料.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "L04",
+        "pages": [
+          4
+        ],
+        "sourceUrl": "https://www.pittisolution.cz/user/documents/upload/LG/Technick%C3%BD%20list%20Monoblok%20Premium%20R290.pdf",
+        "pdf": "PDF/L04_LG_2026资料.pdf",
+        "note": "2026-10厂家技术单页（经销商镜像）逐型号表35℃、55℃均A+++；HM071/073、091/093、121/123、141/143、161/163对应单相/三相列。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H068",
       "values": {
         "A": "LG",
@@ -4118,6 +5175,22 @@
       "sourceUrl": "https://www.pittisolution.cz/user/documents/upload/LG/Technick%C3%BD%20list%20Monoblok%20Premium%20R290.pdf",
       "cuaFile": "ComputerUse截图/L04-p3.jpg",
       "pdfFile": "PDF/L04_LG_2026资料.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "L04",
+        "pages": [
+          3
+        ],
+        "sourceUrl": "https://www.pittisolution.cz/user/documents/upload/LG/Technick%C3%BD%20list%20Monoblok%20Premium%20R290.pdf",
+        "pdf": "PDF/L04_LG_2026资料.pdf",
+        "note": "2026-10厂家技术单页（经销商镜像）逐型号表35℃、55℃均A+++；HM071/073、091/093、121/123、141/143、161/163对应单相/三相列。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H069",
       "values": {
         "A": "LG",
@@ -4174,6 +5247,22 @@
       "sourceUrl": "https://www.pittisolution.cz/user/documents/upload/LG/Technick%C3%BD%20list%20Monoblok%20Premium%20R290.pdf",
       "cuaFile": "ComputerUse截图/L04-p4.jpg",
       "pdfFile": "PDF/L04_LG_2026资料.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "L04",
+        "pages": [
+          4
+        ],
+        "sourceUrl": "https://www.pittisolution.cz/user/documents/upload/LG/Technick%C3%BD%20list%20Monoblok%20Premium%20R290.pdf",
+        "pdf": "PDF/L04_LG_2026资料.pdf",
+        "note": "2026-10厂家技术单页（经销商镜像）逐型号表35℃、55℃均A+++；HM071/073、091/093、121/123、141/143、161/163对应单相/三相列。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H070",
       "values": {
         "A": "LG",
@@ -4230,6 +5319,22 @@
       "sourceUrl": "https://www.pittisolution.cz/user/documents/upload/LG/Technick%C3%BD%20list%20Monoblok%20Premium%20R290.pdf",
       "cuaFile": "ComputerUse截图/L04-p3.jpg",
       "pdfFile": "PDF/L04_LG_2026资料.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "L04",
+        "pages": [
+          3
+        ],
+        "sourceUrl": "https://www.pittisolution.cz/user/documents/upload/LG/Technick%C3%BD%20list%20Monoblok%20Premium%20R290.pdf",
+        "pdf": "PDF/L04_LG_2026资料.pdf",
+        "note": "2026-10厂家技术单页（经销商镜像）逐型号表35℃、55℃均A+++；HM071/073、091/093、121/123、141/143、161/163对应单相/三相列。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H071",
       "values": {
         "A": "LG",
@@ -4286,6 +5391,22 @@
       "sourceUrl": "https://www.pittisolution.cz/user/documents/upload/LG/Technick%C3%BD%20list%20Monoblok%20Premium%20R290.pdf",
       "cuaFile": "ComputerUse截图/L04-p4.jpg",
       "pdfFile": "PDF/L04_LG_2026资料.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "L04",
+        "pages": [
+          4
+        ],
+        "sourceUrl": "https://www.pittisolution.cz/user/documents/upload/LG/Technick%C3%BD%20list%20Monoblok%20Premium%20R290.pdf",
+        "pdf": "PDF/L04_LG_2026资料.pdf",
+        "note": "2026-10厂家技术单页（经销商镜像）逐型号表35℃、55℃均A+++；HM071/073、091/093、121/123、141/143、161/163对应单相/三相列。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H072",
       "values": {
         "A": "LG",
@@ -4342,6 +5463,22 @@
       "sourceUrl": "https://www.pittisolution.cz/user/documents/upload/LG/Technick%C3%BD%20list%20Monoblok%20Premium%20R290.pdf",
       "cuaFile": "ComputerUse截图/L04-p3.jpg",
       "pdfFile": "PDF/L04_LG_2026资料.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "L04",
+        "pages": [
+          3
+        ],
+        "sourceUrl": "https://www.pittisolution.cz/user/documents/upload/LG/Technick%C3%BD%20list%20Monoblok%20Premium%20R290.pdf",
+        "pdf": "PDF/L04_LG_2026资料.pdf",
+        "note": "2026-10厂家技术单页（经销商镜像）逐型号表35℃、55℃均A+++；HM071/073、091/093、121/123、141/143、161/163对应单相/三相列。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H073",
       "values": {
         "A": "LG",
@@ -4398,6 +5535,22 @@
       "sourceUrl": "https://www.pittisolution.cz/user/documents/upload/LG/Technick%C3%BD%20list%20Monoblok%20Premium%20R290.pdf",
       "cuaFile": "ComputerUse截图/L04-p4.jpg",
       "pdfFile": "PDF/L04_LG_2026资料.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "L04",
+        "pages": [
+          4
+        ],
+        "sourceUrl": "https://www.pittisolution.cz/user/documents/upload/LG/Technick%C3%BD%20list%20Monoblok%20Premium%20R290.pdf",
+        "pdf": "PDF/L04_LG_2026资料.pdf",
+        "note": "2026-10厂家技术单页（经销商镜像）逐型号表35℃、55℃均A+++；HM071/073、091/093、121/123、141/143、161/163对应单相/三相列。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H074",
       "values": {
         "A": "LG",
@@ -4454,6 +5607,22 @@
       "sourceUrl": "https://www.pittisolution.cz/user/documents/upload/LG/Technick%C3%BD%20list%20Monoblok%20Premium%20R290.pdf",
       "cuaFile": "ComputerUse截图/L04-p3.jpg",
       "pdfFile": "PDF/L04_LG_2026资料.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "L04",
+        "pages": [
+          3
+        ],
+        "sourceUrl": "https://www.pittisolution.cz/user/documents/upload/LG/Technick%C3%BD%20list%20Monoblok%20Premium%20R290.pdf",
+        "pdf": "PDF/L04_LG_2026资料.pdf",
+        "note": "2026-10厂家技术单页（经销商镜像）逐型号表35℃、55℃均A+++；HM071/073、091/093、121/123、141/143、161/163对应单相/三相列。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H075",
       "values": {
         "A": "LG",
@@ -4511,6 +5680,23 @@
       "sourceUrl": "https://www.vaillant.com/api/download/document/en/782705.pdf",
       "cuaFile": "ComputerUse截图/V01-p2.jpg",
       "pdfFile": "PDF/V02_Vaillant_8_1_标准版_ErP产品信息.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "V02",
+        "pages": [
+          1,
+          2
+        ],
+        "sourceUrl": "https://www.vaillant.com/api/download/document/en/782705.pdf",
+        "pdf": "PDF/V02_Vaillant_8_1_标准版_ErP产品信息.pdf",
+        "note": "V02/V03 ErP产品信息列本型号55℃等级；35℃等级由V01/V04厂家资料补充。小容量35/55/75及S3 45/65/85为A+++/A++；105/125及大容量S3为A+++/A+++。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H076",
       "values": {
         "A": "Vaillant",
@@ -4566,6 +5752,23 @@
       "sourceUrl": "https://www.vaillant.com/api/download/document/en/782705.pdf",
       "cuaFile": "ComputerUse截图/V01-p2.jpg",
       "pdfFile": "PDF/V02_Vaillant_8_1_标准版_ErP产品信息.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "V02",
+        "pages": [
+          1,
+          2
+        ],
+        "sourceUrl": "https://www.vaillant.com/api/download/document/en/782705.pdf",
+        "pdf": "PDF/V02_Vaillant_8_1_标准版_ErP产品信息.pdf",
+        "note": "V02/V03 ErP产品信息列本型号55℃等级；35℃等级由V01/V04厂家资料补充。小容量35/55/75及S3 45/65/85为A+++/A++；105/125及大容量S3为A+++/A+++。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H077",
       "values": {
         "A": "Vaillant",
@@ -4621,6 +5824,23 @@
       "sourceUrl": "https://www.vaillant.com/api/download/document/en/782705.pdf",
       "cuaFile": "ComputerUse截图/V01-p2.jpg",
       "pdfFile": "PDF/V02_Vaillant_8_1_标准版_ErP产品信息.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "V02",
+        "pages": [
+          1,
+          2
+        ],
+        "sourceUrl": "https://www.vaillant.com/api/download/document/en/782705.pdf",
+        "pdf": "PDF/V02_Vaillant_8_1_标准版_ErP产品信息.pdf",
+        "note": "V02/V03 ErP产品信息列本型号55℃等级；35℃等级由V01/V04厂家资料补充。小容量35/55/75及S3 45/65/85为A+++/A++；105/125及大容量S3为A+++/A+++。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H078",
       "values": {
         "A": "Vaillant",
@@ -4676,6 +5896,23 @@
       "sourceUrl": "https://www.vaillant.com/api/download/document/en/782705.pdf",
       "cuaFile": "ComputerUse截图/V01-p2.jpg",
       "pdfFile": "PDF/V02_Vaillant_8_1_标准版_ErP产品信息.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "V02",
+        "pages": [
+          1,
+          2
+        ],
+        "sourceUrl": "https://www.vaillant.com/api/download/document/en/782705.pdf",
+        "pdf": "PDF/V02_Vaillant_8_1_标准版_ErP产品信息.pdf",
+        "note": "V02/V03 ErP产品信息列本型号55℃等级；35℃等级由V01/V04厂家资料补充。小容量35/55/75及S3 45/65/85为A+++/A++；105/125及大容量S3为A+++/A+++。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H079",
       "values": {
         "A": "Vaillant",
@@ -4731,6 +5968,23 @@
       "sourceUrl": "https://www.vaillant.com/api/download/document/en/782705.pdf",
       "cuaFile": "ComputerUse截图/V01-p2.jpg",
       "pdfFile": "PDF/V02_Vaillant_8_1_标准版_ErP产品信息.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "V02",
+        "pages": [
+          1,
+          2
+        ],
+        "sourceUrl": "https://www.vaillant.com/api/download/document/en/782705.pdf",
+        "pdf": "PDF/V02_Vaillant_8_1_标准版_ErP产品信息.pdf",
+        "note": "V02/V03 ErP产品信息列本型号55℃等级；35℃等级由V01/V04厂家资料补充。小容量35/55/75及S3 45/65/85为A+++/A++；105/125及大容量S3为A+++/A+++。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H080",
       "values": {
         "A": "Vaillant",
@@ -4786,6 +6040,23 @@
       "sourceUrl": "https://www.vaillant.com/api/download/document/en/782701.pdf",
       "cuaFile": "ComputerUse截图/V03-p1.jpg",
       "pdfFile": "PDF/V03_Vaillant_8_1_S3_ErP产品信息.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "V03",
+        "pages": [
+          1,
+          2
+        ],
+        "sourceUrl": "https://www.vaillant.com/api/download/document/en/782701.pdf",
+        "pdf": "PDF/V03_Vaillant_8_1_S3_ErP产品信息.pdf",
+        "note": "V02/V03 ErP产品信息列本型号55℃等级；35℃等级由V01/V04厂家资料补充。小容量35/55/75及S3 45/65/85为A+++/A++；105/125及大容量S3为A+++/A+++。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H081",
       "values": {
         "A": "Vaillant",
@@ -4841,6 +6112,23 @@
       "sourceUrl": "https://www.vaillant.com/api/download/document/en/782701.pdf",
       "cuaFile": "ComputerUse截图/V03-p1.jpg",
       "pdfFile": "PDF/V03_Vaillant_8_1_S3_ErP产品信息.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "V03",
+        "pages": [
+          1,
+          2
+        ],
+        "sourceUrl": "https://www.vaillant.com/api/download/document/en/782701.pdf",
+        "pdf": "PDF/V03_Vaillant_8_1_S3_ErP产品信息.pdf",
+        "note": "V02/V03 ErP产品信息列本型号55℃等级；35℃等级由V01/V04厂家资料补充。小容量35/55/75及S3 45/65/85为A+++/A++；105/125及大容量S3为A+++/A+++。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H082",
       "values": {
         "A": "Vaillant",
@@ -4896,6 +6184,23 @@
       "sourceUrl": "https://www.vaillant.com/api/download/document/en/782701.pdf",
       "cuaFile": "ComputerUse截图/V03-p1.jpg",
       "pdfFile": "PDF/V03_Vaillant_8_1_S3_ErP产品信息.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "V03",
+        "pages": [
+          1,
+          2
+        ],
+        "sourceUrl": "https://www.vaillant.com/api/download/document/en/782701.pdf",
+        "pdf": "PDF/V03_Vaillant_8_1_S3_ErP产品信息.pdf",
+        "note": "V02/V03 ErP产品信息列本型号55℃等级；35℃等级由V01/V04厂家资料补充。小容量35/55/75及S3 45/65/85为A+++/A++；105/125及大容量S3为A+++/A+++。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H083",
       "values": {
         "A": "Vaillant",
@@ -4951,6 +6256,23 @@
       "sourceUrl": "https://www.vaillant.com/api/download/document/en/782701.pdf",
       "cuaFile": "ComputerUse截图/V03-p1.jpg",
       "pdfFile": "PDF/V03_Vaillant_8_1_S3_ErP产品信息.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "V03",
+        "pages": [
+          1,
+          2
+        ],
+        "sourceUrl": "https://www.vaillant.com/api/download/document/en/782701.pdf",
+        "pdf": "PDF/V03_Vaillant_8_1_S3_ErP产品信息.pdf",
+        "note": "V02/V03 ErP产品信息列本型号55℃等级；35℃等级由V01/V04厂家资料补充。小容量35/55/75及S3 45/65/85为A+++/A++；105/125及大容量S3为A+++/A+++。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H084",
       "values": {
         "A": "Vaillant",
@@ -5006,6 +6328,23 @@
       "sourceUrl": "https://www.vaillant.com/api/download/document/en/782701.pdf",
       "cuaFile": "ComputerUse截图/V03-p1.jpg",
       "pdfFile": "PDF/V03_Vaillant_8_1_S3_ErP产品信息.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "V03",
+        "pages": [
+          1,
+          2
+        ],
+        "sourceUrl": "https://www.vaillant.com/api/download/document/en/782701.pdf",
+        "pdf": "PDF/V03_Vaillant_8_1_S3_ErP产品信息.pdf",
+        "note": "V02/V03 ErP产品信息列本型号55℃等级；35℃等级由V01/V04厂家资料补充。小容量35/55/75及S3 45/65/85为A+++/A++；105/125及大容量S3为A+++/A+++。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H085",
       "values": {
         "A": "Vaillant",
@@ -5060,6 +6399,23 @@
       "sourceUrl": "https://www.vaillant.com/api/download/document/en/782701.pdf",
       "cuaFile": "ComputerUse截图/V03-p2.jpg",
       "pdfFile": "PDF/V03_Vaillant_8_1_S3_ErP产品信息.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "V03",
+        "pages": [
+          1,
+          2
+        ],
+        "sourceUrl": "https://www.vaillant.com/api/download/document/en/782701.pdf",
+        "pdf": "PDF/V03_Vaillant_8_1_S3_ErP产品信息.pdf",
+        "note": "V02/V03 ErP产品信息列本型号55℃等级；35℃等级由V01/V04厂家资料补充。小容量35/55/75及S3 45/65/85为A+++/A++；105/125及大容量S3为A+++/A+++。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H086",
       "values": {
         "A": "Vaillant",
@@ -5115,6 +6471,23 @@
       "sourceUrl": "https://www.vaillant.com/api/download/document/en/782701.pdf",
       "cuaFile": "ComputerUse截图/V03-p1.jpg",
       "pdfFile": "PDF/V03_Vaillant_8_1_S3_ErP产品信息.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "V03",
+        "pages": [
+          1,
+          2
+        ],
+        "sourceUrl": "https://www.vaillant.com/api/download/document/en/782701.pdf",
+        "pdf": "PDF/V03_Vaillant_8_1_S3_ErP产品信息.pdf",
+        "note": "V02/V03 ErP产品信息列本型号55℃等级；35℃等级由V01/V04厂家资料补充。小容量35/55/75及S3 45/65/85为A+++/A++；105/125及大容量S3为A+++/A+++。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H087",
       "values": {
         "A": "Vaillant",
@@ -5169,6 +6542,22 @@
       "sourceUrl": "https://www.bosch-homecomfort.com/ocsmedia/optimized/full/o638737v272_Broschuere_Compress_8800i_AW_V7_screen.pdf",
       "cuaFile": "ComputerUse截图/B01-p13.jpg",
       "pdfFile": "PDF/B01_Bosch_Compress8800iAW_2026目录.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "B01",
+        "pages": [
+          13
+        ],
+        "sourceUrl": "https://www.bosch-homecomfort.com/ocsmedia/optimized/full/o638737v272_Broschuere_Compress_8800i_AW_V7_screen.pdf",
+        "pdf": "PDF/B01_Bosch_Compress8800iAW_2026目录.pdf",
+        "note": "2026 Compress8800iAW厂家目录第13页，11/13/15三款明确35℃|55℃为A+++|A+++。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H088",
       "values": {
         "A": "Bosch",
@@ -5223,6 +6612,22 @@
       "sourceUrl": "https://www.bosch-homecomfort.com/ocsmedia/optimized/full/o638737v272_Broschuere_Compress_8800i_AW_V7_screen.pdf",
       "cuaFile": "ComputerUse截图/B01-p13.jpg",
       "pdfFile": "PDF/B01_Bosch_Compress8800iAW_2026目录.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "B01",
+        "pages": [
+          13
+        ],
+        "sourceUrl": "https://www.bosch-homecomfort.com/ocsmedia/optimized/full/o638737v272_Broschuere_Compress_8800i_AW_V7_screen.pdf",
+        "pdf": "PDF/B01_Bosch_Compress8800iAW_2026目录.pdf",
+        "note": "2026 Compress8800iAW厂家目录第13页，11/13/15三款明确35℃|55℃为A+++|A+++。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H089",
       "values": {
         "A": "Bosch",
@@ -5277,6 +6682,22 @@
       "sourceUrl": "https://www.bosch-homecomfort.com/ocsmedia/optimized/full/o638737v272_Broschuere_Compress_8800i_AW_V7_screen.pdf",
       "cuaFile": "ComputerUse截图/B01-p13.jpg",
       "pdfFile": "PDF/B01_Bosch_Compress8800iAW_2026目录.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "B01",
+        "pages": [
+          13
+        ],
+        "sourceUrl": "https://www.bosch-homecomfort.com/ocsmedia/optimized/full/o638737v272_Broschuere_Compress_8800i_AW_V7_screen.pdf",
+        "pdf": "PDF/B01_Bosch_Compress8800iAW_2026目录.pdf",
+        "note": "2026 Compress8800iAW厂家目录第13页，11/13/15三款明确35℃|55℃为A+++|A+++。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H090",
       "values": {
         "A": "Bosch",
@@ -5334,6 +6755,25 @@
       "sourceUrl": "https://www.viessmann.nl/content/dam/public-brands/benelux-master/techdoc/nl/other/Vitocal%20250-A%20AWO-E-AC%20251.Axx%20Planningshandleiding.pdf/_jcr_content/renditions/original./Vitocal%20250-A%20AWO-E-AC%20251.Axx%20Planningshandleiding.pdf",
       "cuaFile": "ComputerUse截图/I03-p18.jpg",
       "pdfFile": "PDF/I03_Viessmann_旧251A_规划手册.pdf",
+      "energy": {
+        "grade35": null,
+        "grade55": null,
+        "status": "unknown",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "I03",
+        "pages": [
+          17,
+          18,
+          19,
+          20
+        ],
+        "sourceUrl": "https://www.viessmann.nl/content/dam/public-brands/benelux-master/techdoc/nl/other/Vitocal%20250-A%20AWO-E-AC%20251.Axx%20Planningshandleiding.pdf/_jcr_content/renditions/original./Vitocal%20250-A%20AWO-E-AC%20251.Axx%20Planningshandleiding.pdf",
+        "pdf": "PDF/I03_Viessmann_旧251A_规划手册.pdf",
+        "note": "原记录缺完整型号、相制或配置；现有不同容量/版本的等级存在差异，不能把系列A+++宣传直接套成双A+++。待明确完整型号并取得对应35℃及55℃等级。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H091",
       "values": {
         "A": "Viessmann",
@@ -5389,6 +6829,23 @@
       "sourceUrl": "https://www.viessmann.dk/content/dam/public-brands/dk/product-brochures/2025/Vitocal%20150-A%202%2C1%20til%2014%2C9%20kW_09-2025_DK.pdf/_jcr_content/renditions/original./Vitocal%20150-A%202%2C1%20til%2014%2C9%20kW_09-2025_DK.pdf",
       "cuaFile": "ComputerUse截图/I04-p8.jpg",
       "pdfFile": "PDF/I04_Viessmann_Vitocal150A_2025单册.pdf",
+      "energy": {
+        "grade35": null,
+        "grade55": null,
+        "status": "unknown",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "I04",
+        "pages": [
+          7,
+          8
+        ],
+        "sourceUrl": "https://www.viessmann.dk/content/dam/public-brands/dk/product-brochures/2025/Vitocal%20150-A%202%2C1%20til%2014%2C9%20kW_09-2025_DK.pdf/_jcr_content/renditions/original./Vitocal%20150-A%202%2C1%20til%2014%2C9%20kW_09-2025_DK.pdf",
+        "pdf": "PDF/I04_Viessmann_Vitocal150A_2025单册.pdf",
+        "note": "原记录缺完整型号、相制或配置；现有不同容量/版本的等级存在差异，不能把系列A+++宣传直接套成双A+++。待明确完整型号并取得对应35℃及55℃等级。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H092",
       "values": {
         "A": "Viessmann",
@@ -5443,6 +6900,22 @@
       "sourceUrl": "https://www.viessmann.fr/content/dam/public-brands/fr/produits/pompes-chaleur/vitocal-252-a/vitocal-252.pdf/_jcr_content/renditions/original./vitocal-252.pdf",
       "cuaFile": "ComputerUse截图/I05-p8.jpg",
       "pdfFile": "PDF/I05_Viessmann_Vitocal252A_旧版单册.pdf",
+      "energy": {
+        "grade35": null,
+        "grade55": null,
+        "status": "unknown",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "I05",
+        "pages": [
+          8
+        ],
+        "sourceUrl": "https://www.viessmann.fr/content/dam/public-brands/fr/produits/pompes-chaleur/vitocal-252-a/vitocal-252.pdf/_jcr_content/renditions/original./vitocal-252.pdf",
+        "pdf": "PDF/I05_Viessmann_Vitocal252A_旧版单册.pdf",
+        "note": "原记录缺完整型号、相制或配置；现有不同容量/版本的等级存在差异，不能把系列A+++宣传直接套成双A+++。待明确完整型号并取得对应35℃及55℃等级。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H093",
       "values": {
         "A": "Viessmann",
@@ -5500,6 +6973,25 @@
       "sourceUrl": "https://www.viessmann.nl/content/dam/public-brands/benelux-master/techdoc/nl/other/Vitocal%20250-A%20AWO-E-AC%20251.Axx%20Planningshandleiding.pdf/_jcr_content/renditions/original./Vitocal%20250-A%20AWO-E-AC%20251.Axx%20Planningshandleiding.pdf",
       "cuaFile": "ComputerUse截图/I03-p12.jpg",
       "pdfFile": "PDF/I03_Viessmann_旧251A_规划手册.pdf",
+      "energy": {
+        "grade35": null,
+        "grade55": null,
+        "status": "unknown",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "I03",
+        "pages": [
+          17,
+          18,
+          19,
+          20
+        ],
+        "sourceUrl": "https://www.viessmann.nl/content/dam/public-brands/benelux-master/techdoc/nl/other/Vitocal%20250-A%20AWO-E-AC%20251.Axx%20Planningshandleiding.pdf/_jcr_content/renditions/original./Vitocal%20250-A%20AWO-E-AC%20251.Axx%20Planningshandleiding.pdf",
+        "pdf": "PDF/I03_Viessmann_旧251A_规划手册.pdf",
+        "note": "原记录缺完整型号、相制或配置；现有不同容量/版本的等级存在差异，不能把系列A+++宣传直接套成双A+++。待明确完整型号并取得对应35℃及55℃等级。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H094",
       "values": {
         "A": "Viessmann",
@@ -5557,6 +7049,22 @@
       "sourceUrl": "https://www.gtaenergy.ro/wp-content/uploads/royal-product-documents/2026/10/SP25E046GB-02-1791982250604.pdf",
       "cuaFile": "ComputerUse截图/C01-p3.jpg",
       "pdfFile": "PDF/C01_Clivet_EDGE_PRO_技术单页.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "C01",
+        "pages": [
+          3
+        ],
+        "sourceUrl": "https://www.gtaenergy.ro/wp-content/uploads/royal-product-documents/2026/10/SP25E046GB-02-1791982250604.pdf",
+        "pdf": "PDF/C01_Clivet_EDGE_PRO_技术单页.pdf",
+        "note": "EDGE PRO厂家技术单页第3页，2.1至8.1各列平均气候35℃和55℃Energy class均A+++；合并单相/三相行仍须按匹配配置使用。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H095",
       "values": {
         "A": "Clivet",
@@ -5614,6 +7122,22 @@
       "sourceUrl": "https://www.gtaenergy.ro/wp-content/uploads/royal-product-documents/2026/10/SP25E046GB-02-1791982250604.pdf",
       "cuaFile": "ComputerUse截图/C01-p3.jpg",
       "pdfFile": "PDF/C01_Clivet_EDGE_PRO_技术单页.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "C01",
+        "pages": [
+          3
+        ],
+        "sourceUrl": "https://www.gtaenergy.ro/wp-content/uploads/royal-product-documents/2026/10/SP25E046GB-02-1791982250604.pdf",
+        "pdf": "PDF/C01_Clivet_EDGE_PRO_技术单页.pdf",
+        "note": "EDGE PRO厂家技术单页第3页，2.1至8.1各列平均气候35℃和55℃Energy class均A+++；合并单相/三相行仍须按匹配配置使用。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H096",
       "values": {
         "A": "Clivet",
@@ -5671,6 +7195,22 @@
       "sourceUrl": "https://www.gtaenergy.ro/wp-content/uploads/royal-product-documents/2026/10/SP25E046GB-02-1791982250604.pdf",
       "cuaFile": "ComputerUse截图/C01-p3.jpg",
       "pdfFile": "PDF/C01_Clivet_EDGE_PRO_技术单页.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "C01",
+        "pages": [
+          3
+        ],
+        "sourceUrl": "https://www.gtaenergy.ro/wp-content/uploads/royal-product-documents/2026/10/SP25E046GB-02-1791982250604.pdf",
+        "pdf": "PDF/C01_Clivet_EDGE_PRO_技术单页.pdf",
+        "note": "EDGE PRO厂家技术单页第3页，2.1至8.1各列平均气候35℃和55℃Energy class均A+++；合并单相/三相行仍须按匹配配置使用。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H097",
       "values": {
         "A": "Clivet",
@@ -5728,6 +7268,22 @@
       "sourceUrl": "https://www.gtaenergy.ro/wp-content/uploads/royal-product-documents/2026/10/SP25E046GB-02-1791982250604.pdf",
       "cuaFile": "ComputerUse截图/C01-p3.jpg",
       "pdfFile": "PDF/C01_Clivet_EDGE_PRO_技术单页.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "C01",
+        "pages": [
+          3
+        ],
+        "sourceUrl": "https://www.gtaenergy.ro/wp-content/uploads/royal-product-documents/2026/10/SP25E046GB-02-1791982250604.pdf",
+        "pdf": "PDF/C01_Clivet_EDGE_PRO_技术单页.pdf",
+        "note": "EDGE PRO厂家技术单页第3页，2.1至8.1各列平均气候35℃和55℃Energy class均A+++；合并单相/三相行仍须按匹配配置使用。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H098",
       "values": {
         "A": "Clivet",
@@ -5785,6 +7341,22 @@
       "sourceUrl": "https://www.gtaenergy.ro/wp-content/uploads/royal-product-documents/2026/10/SP25E046GB-02-1791982250604.pdf",
       "cuaFile": "ComputerUse截图/C01-p3.jpg",
       "pdfFile": "PDF/C01_Clivet_EDGE_PRO_技术单页.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "C01",
+        "pages": [
+          3
+        ],
+        "sourceUrl": "https://www.gtaenergy.ro/wp-content/uploads/royal-product-documents/2026/10/SP25E046GB-02-1791982250604.pdf",
+        "pdf": "PDF/C01_Clivet_EDGE_PRO_技术单页.pdf",
+        "note": "EDGE PRO厂家技术单页第3页，2.1至8.1各列平均气候35℃和55℃Energy class均A+++；合并单相/三相行仍须按匹配配置使用。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H099",
       "values": {
         "A": "Clivet",
@@ -5842,6 +7414,22 @@
       "sourceUrl": "https://www.gtaenergy.ro/wp-content/uploads/royal-product-documents/2026/10/SP25E046GB-02-1791982250604.pdf",
       "cuaFile": "ComputerUse截图/C01-p3.jpg",
       "pdfFile": "PDF/C01_Clivet_EDGE_PRO_技术单页.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "C01",
+        "pages": [
+          3
+        ],
+        "sourceUrl": "https://www.gtaenergy.ro/wp-content/uploads/royal-product-documents/2026/10/SP25E046GB-02-1791982250604.pdf",
+        "pdf": "PDF/C01_Clivet_EDGE_PRO_技术单页.pdf",
+        "note": "EDGE PRO厂家技术单页第3页，2.1至8.1各列平均气候35℃和55℃Energy class均A+++；合并单相/三相行仍须按匹配配置使用。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H100",
       "values": {
         "A": "Clivet",
@@ -5899,6 +7487,22 @@
       "sourceUrl": "https://www.gtaenergy.ro/wp-content/uploads/royal-product-documents/2026/10/SP25E046GB-02-1791982250604.pdf",
       "cuaFile": "ComputerUse截图/C01-p3.jpg",
       "pdfFile": "PDF/C01_Clivet_EDGE_PRO_技术单页.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "C01",
+        "pages": [
+          3
+        ],
+        "sourceUrl": "https://www.gtaenergy.ro/wp-content/uploads/royal-product-documents/2026/10/SP25E046GB-02-1791982250604.pdf",
+        "pdf": "PDF/C01_Clivet_EDGE_PRO_技术单页.pdf",
+        "note": "EDGE PRO厂家技术单页第3页，2.1至8.1各列平均气候35℃和55℃Energy class均A+++；合并单相/三相行仍须按匹配配置使用。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H101",
       "values": {
         "A": "Clivet",
@@ -5955,6 +7559,22 @@
       "sourceUrl": "https://www.nibe.eu/download/18.58d1b92419cc93b1de91b2/1773223265096/Nibe%20S2125-ulotka%20A4-03-02-2026-net.pdf",
       "cuaFile": "ComputerUse截图/N01-p2.jpg",
       "pdfFile": "PDF/N01_NIBE_S2125_2026参数单页.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "N01",
+        "pages": [
+          2
+        ],
+        "sourceUrl": "https://www.nibe.eu/download/18.58d1b92419cc93b1de91b2/1773223265096/Nibe%20S2125-ulotka%20A4-03-02-2026-net.pdf",
+        "pdf": "PDF/N01_NIBE_S2125_2026参数单页.pdf",
+        "note": "2026 NIBE S2125厂家参数页：35℃全部A+++；55℃8/12型号为A++，14/16/20为A+++。整套系统组合等级不能替代该单机等级。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H102",
       "values": {
         "A": "NIBE",
@@ -6011,6 +7631,22 @@
       "sourceUrl": "https://www.nibe.eu/download/18.58d1b92419cc93b1de91b2/1773223265096/Nibe%20S2125-ulotka%20A4-03-02-2026-net.pdf",
       "cuaFile": "ComputerUse截图/N01-p2.jpg",
       "pdfFile": "PDF/N01_NIBE_S2125_2026参数单页.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "N01",
+        "pages": [
+          2
+        ],
+        "sourceUrl": "https://www.nibe.eu/download/18.58d1b92419cc93b1de91b2/1773223265096/Nibe%20S2125-ulotka%20A4-03-02-2026-net.pdf",
+        "pdf": "PDF/N01_NIBE_S2125_2026参数单页.pdf",
+        "note": "2026 NIBE S2125厂家参数页：35℃全部A+++；55℃8/12型号为A++，14/16/20为A+++。整套系统组合等级不能替代该单机等级。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H103",
       "values": {
         "A": "NIBE",
@@ -6067,6 +7703,22 @@
       "sourceUrl": "https://www.nibe.eu/download/18.58d1b92419cc93b1de91b2/1773223265096/Nibe%20S2125-ulotka%20A4-03-02-2026-net.pdf",
       "cuaFile": "ComputerUse截图/N01-p2.jpg",
       "pdfFile": "PDF/N01_NIBE_S2125_2026参数单页.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "N01",
+        "pages": [
+          2
+        ],
+        "sourceUrl": "https://www.nibe.eu/download/18.58d1b92419cc93b1de91b2/1773223265096/Nibe%20S2125-ulotka%20A4-03-02-2026-net.pdf",
+        "pdf": "PDF/N01_NIBE_S2125_2026参数单页.pdf",
+        "note": "2026 NIBE S2125厂家参数页：35℃全部A+++；55℃8/12型号为A++，14/16/20为A+++。整套系统组合等级不能替代该单机等级。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H104",
       "values": {
         "A": "NIBE",
@@ -6123,6 +7775,22 @@
       "sourceUrl": "https://www.nibe.eu/download/18.58d1b92419cc93b1de91b2/1773223265096/Nibe%20S2125-ulotka%20A4-03-02-2026-net.pdf",
       "cuaFile": "ComputerUse截图/N01-p2.jpg",
       "pdfFile": "PDF/N01_NIBE_S2125_2026参数单页.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "N01",
+        "pages": [
+          2
+        ],
+        "sourceUrl": "https://www.nibe.eu/download/18.58d1b92419cc93b1de91b2/1773223265096/Nibe%20S2125-ulotka%20A4-03-02-2026-net.pdf",
+        "pdf": "PDF/N01_NIBE_S2125_2026参数单页.pdf",
+        "note": "2026 NIBE S2125厂家参数页：35℃全部A+++；55℃8/12型号为A++，14/16/20为A+++。整套系统组合等级不能替代该单机等级。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H105",
       "values": {
         "A": "NIBE",
@@ -6179,6 +7847,22 @@
       "sourceUrl": "https://www.nibe.eu/download/18.58d1b92419cc93b1de91b2/1773223265096/Nibe%20S2125-ulotka%20A4-03-02-2026-net.pdf",
       "cuaFile": "ComputerUse截图/N01-p2.jpg",
       "pdfFile": "PDF/N01_NIBE_S2125_2026参数单页.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "N01",
+        "pages": [
+          2
+        ],
+        "sourceUrl": "https://www.nibe.eu/download/18.58d1b92419cc93b1de91b2/1773223265096/Nibe%20S2125-ulotka%20A4-03-02-2026-net.pdf",
+        "pdf": "PDF/N01_NIBE_S2125_2026参数单页.pdf",
+        "note": "2026 NIBE S2125厂家参数页：35℃全部A+++；55℃8/12型号为A++，14/16/20为A+++。整套系统组合等级不能替代该单机等级。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H106",
       "values": {
         "A": "NIBE",
@@ -6235,6 +7919,22 @@
       "sourceUrl": "https://www.nibe.eu/download/18.58d1b92419cc93b1de91b2/1773223265096/Nibe%20S2125-ulotka%20A4-03-02-2026-net.pdf",
       "cuaFile": "ComputerUse截图/N01-p2.jpg",
       "pdfFile": "PDF/N01_NIBE_S2125_2026参数单页.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "N01",
+        "pages": [
+          2
+        ],
+        "sourceUrl": "https://www.nibe.eu/download/18.58d1b92419cc93b1de91b2/1773223265096/Nibe%20S2125-ulotka%20A4-03-02-2026-net.pdf",
+        "pdf": "PDF/N01_NIBE_S2125_2026参数单页.pdf",
+        "note": "2026 NIBE S2125厂家参数页：35℃全部A+++；55℃8/12型号为A++，14/16/20为A+++。整套系统组合等级不能替代该单机等级。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H107",
       "values": {
         "A": "NIBE",
@@ -6291,6 +7991,22 @@
       "sourceUrl": "https://www.nibe.eu/download/18.58d1b92419cc93b1de91b2/1773223265096/Nibe%20S2125-ulotka%20A4-03-02-2026-net.pdf",
       "cuaFile": "ComputerUse截图/N01-p2.jpg",
       "pdfFile": "PDF/N01_NIBE_S2125_2026参数单页.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "N01",
+        "pages": [
+          2
+        ],
+        "sourceUrl": "https://www.nibe.eu/download/18.58d1b92419cc93b1de91b2/1773223265096/Nibe%20S2125-ulotka%20A4-03-02-2026-net.pdf",
+        "pdf": "PDF/N01_NIBE_S2125_2026参数单页.pdf",
+        "note": "2026 NIBE S2125厂家参数页：35℃全部A+++；55℃8/12型号为A++，14/16/20为A+++。整套系统组合等级不能替代该单机等级。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H108",
       "values": {
         "A": "NIBE",
@@ -6345,6 +8061,22 @@
       "sourceUrl": "https://www.amitime.com/products/ecostar-r290-heat-pump-series-pro-m-hb/",
       "cuaFile": "ComputerUse截图/E01-table.jpg",
       "pdfFile": "PDF/E01_AMITIME官网参数截图存档.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "M-HB一体水力模块配置",
+        "source": "E01",
+        "pages": [
+          1
+        ],
+        "sourceUrl": "https://www.amitime.com/products/ecostar-r290-heat-pump-series-pro-m-hb/",
+        "pdf": "PDF/E01_AMITIME官网参数截图存档.pdf",
+        "note": "AMITIME官网Pro M-HB逐型号技术表Energy class - Heating (35℃/55℃)四款均A+++/A+++；E01为官网截图PDF存档。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H109",
       "values": {
         "A": "AMITIME \n/ 爱美泰",
@@ -6400,6 +8132,22 @@
       "sourceUrl": "https://www.amitime.com/products/ecostar-r290-heat-pump-series-pro-m-hb/",
       "cuaFile": "ComputerUse截图/E01-table.jpg",
       "pdfFile": "PDF/E01_AMITIME官网参数截图存档.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "M-HB一体水力模块配置",
+        "source": "E01",
+        "pages": [
+          1
+        ],
+        "sourceUrl": "https://www.amitime.com/products/ecostar-r290-heat-pump-series-pro-m-hb/",
+        "pdf": "PDF/E01_AMITIME官网参数截图存档.pdf",
+        "note": "AMITIME官网Pro M-HB逐型号技术表Energy class - Heating (35℃/55℃)四款均A+++/A+++；E01为官网截图PDF存档。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H110",
       "values": {
         "A": "AMITIME \n/ 爱美泰",
@@ -6455,6 +8203,22 @@
       "sourceUrl": "https://www.amitime.com/products/ecostar-r290-heat-pump-series-pro-m-hb/",
       "cuaFile": "ComputerUse截图/E01-table.jpg",
       "pdfFile": "PDF/E01_AMITIME官网参数截图存档.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "M-HB一体水力模块配置",
+        "source": "E01",
+        "pages": [
+          1
+        ],
+        "sourceUrl": "https://www.amitime.com/products/ecostar-r290-heat-pump-series-pro-m-hb/",
+        "pdf": "PDF/E01_AMITIME官网参数截图存档.pdf",
+        "note": "AMITIME官网Pro M-HB逐型号技术表Energy class - Heating (35℃/55℃)四款均A+++/A+++；E01为官网截图PDF存档。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H111",
       "values": {
         "A": "AMITIME \n/ 爱美泰",
@@ -6510,6 +8274,22 @@
       "sourceUrl": "https://www.amitime.com/products/ecostar-r290-heat-pump-series-pro-m-hb/",
       "cuaFile": "ComputerUse截图/E01-table.jpg",
       "pdfFile": "PDF/E01_AMITIME官网参数截图存档.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A+++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "M-HB一体水力模块配置",
+        "source": "E01",
+        "pages": [
+          1
+        ],
+        "sourceUrl": "https://www.amitime.com/products/ecostar-r290-heat-pump-series-pro-m-hb/",
+        "pdf": "PDF/E01_AMITIME官网参数截图存档.pdf",
+        "note": "AMITIME官网Pro M-HB逐型号技术表Energy class - Heating (35℃/55℃)四款均A+++/A+++；E01为官网截图PDF存档。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "H112",
       "values": {
         "A": "AMITIME \n/ 爱美泰",
@@ -6567,6 +8347,22 @@
       "sourceUrl": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
       "cuaFile": "ComputerUse截图/F05-p4.jpg",
       "pdfFile": "PDF/F05_iGarden_1203最新参数完整存档.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A++",
+        "status": "internal",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "F05",
+        "pages": [
+          4
+        ],
+        "sourceUrl": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
+        "pdf": "PDF/F05_iGarden_1203最新参数完整存档.pdf",
+        "note": "用户12.03内部估算表X5页F28:L29：35℃A+++，55℃A++，不属于双A+++。原文件约8%估算误差。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "M003",
       "values": {
         "A": "Fairland",
@@ -6674,6 +8470,22 @@
       "sourceUrl": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
       "cuaFile": "ComputerUse截图/F05-p4.jpg",
       "pdfFile": "PDF/F05_iGarden_1203最新参数完整存档.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A++",
+        "status": "internal",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "F05",
+        "pages": [
+          4
+        ],
+        "sourceUrl": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
+        "pdf": "PDF/F05_iGarden_1203最新参数完整存档.pdf",
+        "note": "用户12.03内部估算表X5页F28:L29：35℃A+++，55℃A++，不属于双A+++。原文件约8%估算误差。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "M004",
       "values": {
         "A": "Fairland",
@@ -6781,6 +8593,22 @@
       "sourceUrl": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
       "cuaFile": "ComputerUse截图/F05-p4.jpg",
       "pdfFile": "PDF/F05_iGarden_1203最新参数完整存档.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A++",
+        "status": "internal",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "F05",
+        "pages": [
+          4
+        ],
+        "sourceUrl": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
+        "pdf": "PDF/F05_iGarden_1203最新参数完整存档.pdf",
+        "note": "用户12.03内部估算表X5页F28:L29：35℃A+++，55℃A++，不属于双A+++。原文件约8%估算误差。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "M005",
       "values": {
         "A": "Fairland",
@@ -6888,6 +8716,22 @@
       "sourceUrl": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
       "cuaFile": "ComputerUse截图/F05-p4.jpg",
       "pdfFile": "PDF/F05_iGarden_1203最新参数完整存档.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A++",
+        "status": "internal",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "F05",
+        "pages": [
+          4
+        ],
+        "sourceUrl": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
+        "pdf": "PDF/F05_iGarden_1203最新参数完整存档.pdf",
+        "note": "用户12.03内部估算表X5页F28:L29：35℃A+++，55℃A++，不属于双A+++。原文件约8%估算误差。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "M006",
       "values": {
         "A": "Fairland",
@@ -6995,6 +8839,22 @@
       "sourceUrl": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
       "cuaFile": "ComputerUse截图/F05-p4.jpg",
       "pdfFile": "PDF/F05_iGarden_1203最新参数完整存档.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A++",
+        "status": "internal",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "F05",
+        "pages": [
+          4
+        ],
+        "sourceUrl": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
+        "pdf": "PDF/F05_iGarden_1203最新参数完整存档.pdf",
+        "note": "用户12.03内部估算表X5页F28:L29：35℃A+++，55℃A++，不属于双A+++。原文件约8%估算误差。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "M007",
       "values": {
         "A": "Fairland",
@@ -7114,6 +8974,31 @@
       "sourceUrl": "https://www.midea.com/content/dam/midea-aem/de/hvac/luft-wasser-w%C3%A4rmepumpen/r290-m-thermal-arctic-mono/16125300003562-MD23IU-049D-EN.pdf",
       "cuaFile": "ComputerUse截图/M04-p21.jpg",
       "pdfFile": "PDF/M04_Midea_Arctic_HT_技术手册.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "M05",
+        "pages": [
+          1,
+          3,
+          5,
+          7,
+          9,
+          11,
+          13,
+          15,
+          17,
+          19
+        ],
+        "sourceUrl": "https://www.midea.com/content/dam/midea-aem/de/hvac/luft-wasser-w%C3%A4rmepumpen/r290-m-thermal-arctic-mono/EU-Datenbl%C3%A4tter.pdf",
+        "pdf": "PDF/M05_Midea_Arctic_HT_EU产品信息.pdf",
+        "note": "M05逐型号EU产品信息：低温35℃A+++，中温55℃A++；不能套用Nature Plus等级。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "M008",
       "values": {
         "A": "MIDEA",
@@ -7182,6 +9067,31 @@
       "sourceUrl": "https://www.midea.com/content/dam/midea-aem/de/hvac/luft-wasser-w%C3%A4rmepumpen/r290-m-thermal-arctic-mono/16125300003562-MD23IU-049D-EN.pdf",
       "cuaFile": "ComputerUse截图/M04-p21.jpg",
       "pdfFile": "PDF/M04_Midea_Arctic_HT_技术手册.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "M05",
+        "pages": [
+          1,
+          3,
+          5,
+          7,
+          9,
+          11,
+          13,
+          15,
+          17,
+          19
+        ],
+        "sourceUrl": "https://www.midea.com/content/dam/midea-aem/de/hvac/luft-wasser-w%C3%A4rmepumpen/r290-m-thermal-arctic-mono/EU-Datenbl%C3%A4tter.pdf",
+        "pdf": "PDF/M05_Midea_Arctic_HT_EU产品信息.pdf",
+        "note": "M05逐型号EU产品信息：低温35℃A+++，中温55℃A++；不能套用Nature Plus等级。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "M009",
       "values": {
         "A": "MIDEA",
@@ -7250,6 +9160,31 @@
       "sourceUrl": "https://www.midea.com/content/dam/midea-aem/de/hvac/luft-wasser-w%C3%A4rmepumpen/r290-m-thermal-arctic-mono/16125300003562-MD23IU-049D-EN.pdf",
       "cuaFile": "ComputerUse截图/M04-p21.jpg",
       "pdfFile": "PDF/M04_Midea_Arctic_HT_技术手册.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "M05",
+        "pages": [
+          1,
+          3,
+          5,
+          7,
+          9,
+          11,
+          13,
+          15,
+          17,
+          19
+        ],
+        "sourceUrl": "https://www.midea.com/content/dam/midea-aem/de/hvac/luft-wasser-w%C3%A4rmepumpen/r290-m-thermal-arctic-mono/EU-Datenbl%C3%A4tter.pdf",
+        "pdf": "PDF/M05_Midea_Arctic_HT_EU产品信息.pdf",
+        "note": "M05逐型号EU产品信息：低温35℃A+++，中温55℃A++；不能套用Nature Plus等级。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "M010",
       "values": {
         "A": "MIDEA",
@@ -7318,6 +9253,31 @@
       "sourceUrl": "https://www.midea.com/content/dam/midea-aem/de/hvac/luft-wasser-w%C3%A4rmepumpen/r290-m-thermal-arctic-mono/16125300003562-MD23IU-049D-EN.pdf",
       "cuaFile": "ComputerUse截图/M04-p21.jpg",
       "pdfFile": "PDF/M04_Midea_Arctic_HT_技术手册.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "M05",
+        "pages": [
+          1,
+          3,
+          5,
+          7,
+          9,
+          11,
+          13,
+          15,
+          17,
+          19
+        ],
+        "sourceUrl": "https://www.midea.com/content/dam/midea-aem/de/hvac/luft-wasser-w%C3%A4rmepumpen/r290-m-thermal-arctic-mono/EU-Datenbl%C3%A4tter.pdf",
+        "pdf": "PDF/M05_Midea_Arctic_HT_EU产品信息.pdf",
+        "note": "M05逐型号EU产品信息：低温35℃A+++，中温55℃A++；不能套用Nature Plus等级。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "M011",
       "values": {
         "A": "MIDEA",
@@ -7386,6 +9346,31 @@
       "sourceUrl": "https://www.midea.com/content/dam/midea-aem/de/hvac/luft-wasser-w%C3%A4rmepumpen/r290-m-thermal-arctic-mono/16125300003562-MD23IU-049D-EN.pdf",
       "cuaFile": "ComputerUse截图/M04-p21.jpg",
       "pdfFile": "PDF/M04_Midea_Arctic_HT_技术手册.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "M05",
+        "pages": [
+          1,
+          3,
+          5,
+          7,
+          9,
+          11,
+          13,
+          15,
+          17,
+          19
+        ],
+        "sourceUrl": "https://www.midea.com/content/dam/midea-aem/de/hvac/luft-wasser-w%C3%A4rmepumpen/r290-m-thermal-arctic-mono/EU-Datenbl%C3%A4tter.pdf",
+        "pdf": "PDF/M05_Midea_Arctic_HT_EU产品信息.pdf",
+        "note": "M05逐型号EU产品信息：低温35℃A+++，中温55℃A++；不能套用Nature Plus等级。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "M012",
       "values": {
         "A": "MIDEA",
@@ -7454,6 +9439,31 @@
       "sourceUrl": "https://www.midea.com/content/dam/midea-aem/de/hvac/luft-wasser-w%C3%A4rmepumpen/r290-m-thermal-arctic-mono/16125300003562-MD23IU-049D-EN.pdf",
       "cuaFile": "ComputerUse截图/M04-p21.jpg",
       "pdfFile": "PDF/M04_Midea_Arctic_HT_技术手册.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "M05",
+        "pages": [
+          1,
+          3,
+          5,
+          7,
+          9,
+          11,
+          13,
+          15,
+          17,
+          19
+        ],
+        "sourceUrl": "https://www.midea.com/content/dam/midea-aem/de/hvac/luft-wasser-w%C3%A4rmepumpen/r290-m-thermal-arctic-mono/EU-Datenbl%C3%A4tter.pdf",
+        "pdf": "PDF/M05_Midea_Arctic_HT_EU产品信息.pdf",
+        "note": "M05逐型号EU产品信息：低温35℃A+++，中温55℃A++；不能套用Nature Plus等级。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "M013",
       "values": {
         "A": "MIDEA",
@@ -7522,6 +9532,31 @@
       "sourceUrl": "https://www.midea.com/content/dam/midea-aem/de/hvac/luft-wasser-w%C3%A4rmepumpen/r290-m-thermal-arctic-mono/16125300003562-MD23IU-049D-EN.pdf",
       "cuaFile": "ComputerUse截图/M04-p21.jpg",
       "pdfFile": "PDF/M04_Midea_Arctic_HT_技术手册.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "M05",
+        "pages": [
+          1,
+          3,
+          5,
+          7,
+          9,
+          11,
+          13,
+          15,
+          17,
+          19
+        ],
+        "sourceUrl": "https://www.midea.com/content/dam/midea-aem/de/hvac/luft-wasser-w%C3%A4rmepumpen/r290-m-thermal-arctic-mono/EU-Datenbl%C3%A4tter.pdf",
+        "pdf": "PDF/M05_Midea_Arctic_HT_EU产品信息.pdf",
+        "note": "M05逐型号EU产品信息：低温35℃A+++，中温55℃A++；不能套用Nature Plus等级。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "M014",
       "values": {
         "A": "MIDEA",
@@ -7590,6 +9625,31 @@
       "sourceUrl": "https://www.midea.com/content/dam/midea-aem/de/hvac/luft-wasser-w%C3%A4rmepumpen/r290-m-thermal-arctic-mono/16125300003562-MD23IU-049D-EN.pdf",
       "cuaFile": "ComputerUse截图/M04-p21.jpg",
       "pdfFile": "PDF/M04_Midea_Arctic_HT_技术手册.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "M05",
+        "pages": [
+          1,
+          3,
+          5,
+          7,
+          9,
+          11,
+          13,
+          15,
+          17,
+          19
+        ],
+        "sourceUrl": "https://www.midea.com/content/dam/midea-aem/de/hvac/luft-wasser-w%C3%A4rmepumpen/r290-m-thermal-arctic-mono/EU-Datenbl%C3%A4tter.pdf",
+        "pdf": "PDF/M05_Midea_Arctic_HT_EU产品信息.pdf",
+        "note": "M05逐型号EU产品信息：低温35℃A+++，中温55℃A++；不能套用Nature Plus等级。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "M015",
       "values": {
         "A": "MIDEA",
@@ -7658,6 +9718,31 @@
       "sourceUrl": "https://www.midea.com/content/dam/midea-aem/de/hvac/luft-wasser-w%C3%A4rmepumpen/r290-m-thermal-arctic-mono/16125300003562-MD23IU-049D-EN.pdf",
       "cuaFile": "ComputerUse截图/M04-p21.jpg",
       "pdfFile": "PDF/M04_Midea_Arctic_HT_技术手册.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "M05",
+        "pages": [
+          1,
+          3,
+          5,
+          7,
+          9,
+          11,
+          13,
+          15,
+          17,
+          19
+        ],
+        "sourceUrl": "https://www.midea.com/content/dam/midea-aem/de/hvac/luft-wasser-w%C3%A4rmepumpen/r290-m-thermal-arctic-mono/EU-Datenbl%C3%A4tter.pdf",
+        "pdf": "PDF/M05_Midea_Arctic_HT_EU产品信息.pdf",
+        "note": "M05逐型号EU产品信息：低温35℃A+++，中温55℃A++；不能套用Nature Plus等级。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "M016",
       "values": {
         "A": "MIDEA",
@@ -7726,6 +9811,31 @@
       "sourceUrl": "https://www.midea.com/content/dam/midea-aem/de/hvac/luft-wasser-w%C3%A4rmepumpen/r290-m-thermal-arctic-mono/16125300003562-MD23IU-049D-EN.pdf",
       "cuaFile": "ComputerUse截图/M04-p21.jpg",
       "pdfFile": "PDF/M04_Midea_Arctic_HT_技术手册.pdf",
+      "energy": {
+        "grade35": "A+++",
+        "grade55": "A++",
+        "status": "source",
+        "climate": "平均气候",
+        "scope": "热泵采暖",
+        "source": "M05",
+        "pages": [
+          1,
+          3,
+          5,
+          7,
+          9,
+          11,
+          13,
+          15,
+          17,
+          19
+        ],
+        "sourceUrl": "https://www.midea.com/content/dam/midea-aem/de/hvac/luft-wasser-w%C3%A4rmepumpen/r290-m-thermal-arctic-mono/EU-Datenbl%C3%A4tter.pdf",
+        "pdf": "PDF/M05_Midea_Arctic_HT_EU产品信息.pdf",
+        "note": "M05逐型号EU产品信息：低温35℃A+++，中温55℃A++；不能套用Nature Plus等级。",
+        "warmDual": false,
+        "checked": "2026-12-09"
+      },
       "id": "M017",
       "values": {
         "A": "MIDEA",
