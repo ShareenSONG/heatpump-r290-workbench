@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-10",
+  "records": 127,
+  "originalRecords": 125,
+  "existingModelsWithScalarChanges": 78,
+  "scalarChanges": 310,
+  "allChanges": 394,
+  "energyGroups": {
+    "A+++/A+++": 84,
+    "A+++/A++": 40,
+    "其他等级": 3,
+    "等级待确认": 0
+  },
+  "xlsxSheets": 14,
+  "embeddedPictures": 77,
+  "yellowCells": 376,
+  "roundTrip": "更新127、新增0、跳过0",
+  "columnWidth": "已验证360px",
+  "sourceFilesChecked": 56,
+  "sourcesTotal": 62,
+  "PDFs": 42,
+  "limits": [
+    "iGarden内部估算仍待官宣",
+    "Gree全球英文ηsh与西文双A+++声明冲突",
+    "PHNIX仅P20明确公开SCOP35=5.55，其余未公开；逐型号ErP标签待核",
+    "LG官网PDF直连403，厂家镜像已注明",
+    "三菱A7额定COP未取得所选型号完整证据，历史候选保留详情",
+    "美的Arctic8当前ErP与旧SCOP差异待核",
+    "历史参考价格未重新核价",
+    "链接Excel由AI自动抓取为功能建议，静态站当前尚不支持"
+  ]
+}
