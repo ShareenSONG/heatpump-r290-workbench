@@ -1,0 +1,126 @@
+/* Compact table workspace. Screen-only rules preserve the existing print layout. */
+@media screen {
+ :root{--ink:#202622;--muted:#5c655f;--line:#e1e5e1;--paper:#f7f8f6;--pale:#edf3ee}
+ body{background:var(--paper)}
+ button,.btn,select{min-height:40px;border-radius:6px}
+ button:active,.btn:active{background:#e5ece6}
+ .top{height:64px;padding:0 28px;gap:20px;box-shadow:none}
+ .brand-logo{width:106px;height:25px}
+ .brand-divider{height:24px;width:1px;background:var(--line);flex-shrink:0}
+ .top .title{font-size:16px;font-weight:600;letter-spacing:0;white-space:nowrap}
+ .top .right{align-items:center;gap:8px}
+ .save-status{font-size:12px;color:var(--muted);margin-right:10px;white-space:nowrap}
+ .save-status:before{content:'';display:inline-block;width:6px;height:6px;background:#7e887f;border-radius:50%;margin-right:7px;vertical-align:2px}
+ .global-more{position:relative}
+ .global-more summary{list-style:none;cursor:pointer;min-height:40px;padding:9px 14px;border:1px solid var(--line);border-radius:6px;background:white}
+ .global-more summary::-webkit-details-marker{display:none}
+ .global-more summary:hover{background:#edf2ed}
+ .global-more summary:focus-visible{outline:3px solid #5b9474;outline-offset:2px}
+ .global-more .dropdown{min-width:160px;top:46px}
+ .dropdown{border-radius:8px;padding:6px;box-shadow:0 8px 22px #2034261a}
+ .dropdown button{border:0;min-height:42px}
+ .layout{display:block;min-height:calc(100vh - 64px)}
+ aside{display:flex;align-items:center;gap:6px;position:sticky;top:64px;z-index:20;width:100%;height:54px;padding:5px 28px;border-right:0;border-bottom:1px solid var(--line);background:white;overflow-x:auto;scrollbar-width:none}
+ aside::-webkit-scrollbar{display:none}
+ .nav{width:auto;min-width:max-content;min-height:40px;padding:9px 13px;margin:0;gap:8px;border:0;font-size:14px;color:#5b655d}
+ .nav.active{background:var(--pale);color:#235b3e;font-weight:650}
+ .nav svg{width:17px;height:17px}
+ .nav .count{background:#e3ebe4;color:#46634d;border-radius:4px;padding:1px 5px;margin-left:3px}
+ .nav .count:empty{display:none}
+ main{padding:24px 28px 28px;min-width:0}
+ .heading{align-items:center;margin:0 0 20px;gap:16px;min-height:28px}
+ .heading h1{font-size:21px;font-weight:650;line-height:1.35;letter-spacing:0;margin:0}
+ #pageSub{font-size:13px;margin-top:7px}
+ #pageSub:empty{display:none}
+ .stats{margin:0 0 0 auto;display:flex;align-items:center;justify-content:flex-end;gap:18px;background:none;border:0;border-radius:0;font-size:12px;white-space:nowrap;color:var(--muted)}
+ .stats[hidden]{display:none}
+ .stats span{display:inline-flex;align-items:center;gap:4px}
+ .stats b{font-weight:600;color:#35453a;font-variant-numeric:tabular-nums}
+ .table-tools{display:flex;gap:16px;align-items:center;background:white;border:1px solid var(--line);border-bottom:0;border-radius:8px 8px 0 0;padding:16px 16px 12px}
+ .table-tools .search{width:100%;max-width:520px;min-width:180px;flex:1;min-height:42px;border-color:#ccd6ce;background:#fff;padding:10px 13px}
+ .table-actions{margin-left:auto;display:flex;gap:8px;flex-shrink:0}
+ .table-actions button{min-height:42px;padding:9px 14px}
+ .table-actions #columns{background:white;color:#405044}
+ .filterbar{display:flex;flex-wrap:wrap;gap:8px;background:white;border:1px solid var(--line);border-top:0;border-bottom:0;padding:0 16px 14px}
+ .filterbar select{max-width:185px;min-width:135px;font-size:13px;min-height:38px;padding:8px 30px 8px 11px;background-color:#fafbf9;border-color:#e1e5e1}
+ .filterbar #brandFilter{min-width:170px}
+ .filterbar #resetFilters{min-height:38px;background:none;border-color:transparent;font-size:13px;padding:7px 10px;color:#5b6a5d}
+ .filterbar #resetFilters:disabled{visibility:hidden}
+ .bar{padding:10px 16px;border-top:1px solid #edf0ec;border-radius:0;min-height:47px}
+ .result-count{font-size:13px;color:var(--muted)}
+ .result-count b{font-size:14px;font-weight:650;color:var(--ink);margin-right:2px}
+ .filter-context{color:#5b6b5c}
+ .view-status{display:flex;align-items:center;gap:12px;font-size:12px;color:var(--muted)}
+ .view-status .mini{border:0;background:transparent;color:#3c654a;padding:4px 0;min-height:30px;font-size:12px}
+ .mode-label:before{content:'';display:inline-block;width:6px;height:6px;border-radius:2px;background:#ddb66c;margin-right:6px;vertical-align:1px}
+ .tablewrap{max-height:calc(100vh - 377px);min-height:270px;border-top:1px solid #dfe5df}
+ th,th.first,th.second{background:#f4f6f3;color:#516056}
+ th button{font-size:12px;padding:12px;min-height:44px}
+ td{padding:12px;font-size:13px}
+ th.second,td.second{min-width:250px;max-width:280px}
+ .productthumb{height:44px;width:57px}
+ .modeltitle{font-size:13px;line-height:1.5}
+ .modelsub{font-size:12px;margin-top:2px;color:#667269}
+ .badge{padding:1px 5px;font-size:11px}
+ .mini{font-size:12px;border-color:#e1e6e1}
+ .changed{background:#fff5df!important;color:#765019}
+ .footer{min-height:52px;border-radius:0 0 8px 8px;padding:9px 16px;font-size:12px}
+ .footer .tabs{align-items:center}
+ .footer select,.footer button{min-height:34px;font-size:12px}
+ .selection{margin:0;border:1px solid var(--line);border-bottom:0;border-radius:0;padding:9px 16px;background:#eef5ee;gap:12px;font-size:13px}
+ .selection button{min-height:34px;font-size:12px;padding:6px 12px}
+ .sourcecards{gap:16px}
+ .toolbar{margin-bottom:16px}
+ .modalhead h2{font-size:18px}
+ .modalfoot{position:sticky;bottom:0;background:white;z-index:2}
+ .field label{font-size:13px}
+ .field input,.field textarea{min-height:40px;font-size:14px}
+ .imageview{border-radius:3px}
+ @media(min-width:1500px){main{padding-left:36px;padding-right:36px}.top,aside{padding-left:36px;padding-right:36px}}
+ @media(max-width:1050px){.stats{gap:12px}.stats span:nth-child(2){display:none}.top{padding:0 20px;gap:14px}aside{padding-left:20px;padding-right:20px}main{padding:22px 20px}.top .title{font-size:15px}.save-status{margin-right:2px}}
+ @media(max-width:760px){
+  .top{height:auto;min-height:60px;padding:12px 16px;gap:10px;flex-wrap:wrap}
+  .brand-logo{width:91px;height:23px}.brand-divider{height:20px}.top .title{font-size:14px;white-space:normal}
+  .top .right{width:100%;margin-left:0;justify-content:flex-end;padding-top:2px;gap:6px}
+  .save-status{margin-right:auto;font-size:11px}.top .right button,.global-more summary{font-size:13px;min-height:40px;padding:9px 12px}
+  aside{position:static;top:auto;height:52px;padding:5px 12px;gap:2px}.nav{padding:9px 11px;font-size:13px}.nav svg{display:none}
+  main{padding:18px 12px}.heading{align-items:flex-start;flex-direction:column;gap:8px;margin-bottom:16px}.heading h1{font-size:20px}
+  .stats{margin:0;gap:16px;flex-wrap:wrap;justify-content:flex-start;font-size:12px}.stats span:nth-child(2){display:none}
+  .table-tools{flex-wrap:wrap;padding:12px;gap:10px}.table-tools .search{min-width:100%;max-width:none;min-height:44px}
+  .table-actions{width:100%;margin:0;justify-content:flex-end}.table-actions button{min-height:40px}
+  .filterbar{padding:0 12px 12px;gap:8px}.filterbar select,.filterbar #brandFilter{min-width:0;max-width:none;width:calc(50% - 4px);min-height:42px;font-size:13px}
+  .filterbar #resetFilters{margin-left:auto}.filterbar #resetFilters:disabled{display:none}
+  .bar{padding:8px 12px;gap:8px}.view-status{gap:8px;font-size:11px}.view-status .mini{font-size:11px}
+  .tablewrap{max-height:58vh;min-height:270px}th.second,td.second{min-width:215px;max-width:230px}.modelcell{gap:8px}.productthumb{width:44px;height:40px}
+  .footer{padding:10px 12px;gap:10px}.footer>span{width:100%;font-size:11px}.footer .tabs{margin-left:auto}.footer select,.footer button{min-height:40px}
+  .selection{padding:10px 12px;gap:8px;flex-wrap:wrap}.selection button{min-height:40px}
+  .fieldgrid{grid-template-columns:1fr}.columnpicker{grid-template-columns:1fr 1fr}
+ }
+ @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+}
+
+@media screen{.energy-badge{display:inline-block;max-width:100%;white-space:normal;border-radius:4px;padding:2px 6px;margin:3px 0 1px;font-size:11px;line-height:1.5;font-weight:600;background:#edf4ee;color:#285b36;border:1px solid #cadccb}.energy-badge.unverified{color:#815a1c;background:#fff5e3;border-color:#e4cfa8}.energy-badge.conditional{color:#405f78;background:#eef3f7;border-color:#cedce5}.energy-panel{margin:0 0 22px;padding:16px 18px;border:1px solid var(--line);border-radius:6px;background:#fafcf9}.energy-panel-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.energy-grades{display:flex;gap:28px;margin:12px 0}.energy-grades span{color:var(--muted)}.energy-grades strong{font-size:18px;margin-left:8px;color:var(--ink)}.energy-panel p{font-size:13px;line-height:1.8;margin:8px 0 12px}#energyFilter{min-width:185px;max-width:230px}@media(max-width:760px){.filterbar #energyFilter{width:100%;max-width:none;min-width:0}.energy-panel{padding:14px}.energy-panel-head{gap:8px}}}
+
+.round-changed{background:#ffff00!important;color:#252820!important}.round-badge{display:inline-flex;font-size:10px;font-weight:600;min-height:22px;padding:1px 6px;background:#ffff00;border:1px solid #c9bd00;margin:3px 5px;color:#393710}.round-strip{display:flex;flex-wrap:wrap;gap:12px;align-items:center;background:white;border:1px solid var(--line);padding:8px 16px;font-size:12px}.round-strip label{display:flex;gap:6px;align-items:center}.round-strip i{display:inline-block;width:11px;height:11px;background:#ffff00;border:1px solid #bcb400}.round-strip button{margin-left:auto}.round-panel{background:#fffef1;padding:16px;border:1px solid #ded78b;margin-bottom:20px;overflow:auto}.round-panel table{width:100%;border-collapse:collapse}.round-panel td,.round-panel th{border:1px solid #d4d6bf;padding:8px}.round-panel td{white-space:normal;word-break:break-word;max-width:300px}.column-widths{border-top:1px solid var(--line);margin-top:20px;padding-top:10px;display:flex;flex-wrap:wrap;gap:10px}.column-widths h3{width:100%;font-size:14px}.column-widths label{display:flex;align-items:center;gap:8px;font-size:12px}.column-widths input{width:85px}.imageview{opacity:1!important;max-width:100%;height:auto}.modelsub{white-space:normal}.energy-panel{display:block!important}
+
+/* Compact table: web uses pale orange; Excel yellow remains in export.js. */
+@media screen{
+.round-changed{background:#fff5df!important;color:#765019!important}
+.round-badge{background:#fff2d9;border-color:#e9cf9b;color:#80521b;margin:1px 4px;min-height:20px}
+.round-strip i{background:#fff2d9;border-color:#e9cf9b}
+.round-panel{background:#fffaf0;border-color:#e9cf9b}
+.table-tools{padding:10px 14px 8px;gap:10px}.table-tools .search{min-height:36px;padding:7px 11px;max-width:460px}.table-actions button{min-height:36px;padding:6px 12px}
+.filterbar{padding:0 14px 9px;gap:6px}.filterbar select{min-height:34px;padding-top:6px;padding-bottom:6px}.filterbar #brandFilter{min-width:135px}.filterbar #resetFilters{min-height:34px}.round-strip{padding:6px 14px;gap:9px}.bar{padding:6px 14px;min-height:37px}
+.tablewrap{max-height:calc(100vh - 325px)}
+table[aria-label="热泵产品参数总表"]{table-layout:fixed;min-width:100%}
+table[aria-label="热泵产品参数总表"] th button{padding:8px;min-height:38px;white-space:normal;line-height:1.35}
+table[aria-label="热泵产品参数总表"] td{padding:7px 8px;font-size:13px;line-height:1.4;white-space:normal;overflow-wrap:anywhere}
+table[aria-label="热泵产品参数总表"] td.num{white-space:nowrap;overflow-wrap:normal}
+table[aria-label="热泵产品参数总表"] .first{width:40px;min-width:40px;max-width:40px;text-align:center}
+table[aria-label="热泵产品参数总表"] .second{left:40px}.modelcell{gap:8px}.productthumb{width:44px;height:42px}.modeltitle{line-height:1.35;max-width:100%;min-height:20px}.modelsub{font-size:11px;line-height:1.4;margin-top:1px}.energy-badge{margin:1px 0;padding:1px 5px;font-size:10px;line-height:1.4}.modelcell>div{min-width:0}.modelsub .badge{font-size:10px;padding:0 4px}.footer{padding:6px 14px;min-height:43px}
+.energy-guide{width:100%;table-layout:auto}.energy-guide th,.energy-guide td{position:static;white-space:normal;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--line)}.energy-guide td:first-child{min-width:170px;font-weight:600}
+}
+
+@media screen{table[aria-label="热泵产品参数总表"]{min-width:0}table[aria-label="热泵产品参数总表"] [data-column="D"]{padding-left:7px;padding-right:7px}table[aria-label="热泵产品参数总表"] [data-column="G"],table[aria-label="热泵产品参数总表"] [data-column="G"] button{text-align:center;justify-content:center}}
+
+.import-summary{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;margin-bottom:14px}.import-actions{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}.import-preview td,.import-preview th{white-space:normal;min-width:80px;max-width:380px;vertical-align:top}.import-preview td:nth-child(4){min-width:240px}.import-preview td div{padding:2px 0}.import-preview a{white-space:normal;overflow-wrap:anywhere}.price-panel{border:1px solid var(--line);border-radius:6px;padding:16px 18px;margin:0 0 20px;background:#fafcf9}.price-amount{display:block;font-size:23px;margin:10px 0}.price-panel p{font-size:13px;line-height:1.7}.price-quotes{overflow:auto}.price-quotes td,.price-quotes th{position:static;white-space:normal;min-width:110px;padding:8px;font-size:12px}.price-value{display:block;white-space:nowrap}.price-scope{display:block;font-size:10px;color:var(--muted);font-weight:400;white-space:normal;line-height:1.45;margin-top:3px}.price-tools{padding:0}.price-tools .filterbar{padding:12px}.price-table{table-layout:fixed;min-width:1400px}.price-table th button{padding:9px}.price-table td{padding:9px;white-space:normal;overflow-wrap:anywhere}.price-table th:nth-child(1){width:230px}.price-table th:nth-child(2){width:230px}.price-table th:nth-child(3){width:120px}.price-footnote{margin-top:8px}

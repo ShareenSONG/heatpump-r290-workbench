@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-14",
+  "records": 127,
+  "priceCoverage": 98,
+  "quotes": 128,
+  "sourceResults": {
+    "unchanged_pdf": 29,
+    "current_page_retrieved": 6,
+    "unavailable": 4,
+    "unexpected_content": 1,
+    "internal_source_retained": 1
+  },
+  "numericFindings": [],
+  "unpriced": [
+    [
+      "Midea",
+      "MHC-V10WD2N7-B2"
+    ],
+    [
+      "Midea",
+      "MHC-V14WD2N7-B2"
+    ],
+    [
+      "Midea",
+      "MHC-V10WD2RN7-B2"
+    ],
+    [
+      "Midea",
+      "MHC-V14WD2RN7-B2"
+    ],
+    [
+      "PHNIX",
+      "P20"
+    ],
+    [
+      "PHNIX",
+      "P40"
+    ],
+    [
+      "PHNIX",
+      "P40S"
+    ],
+    [
+      "PHNIX",
+      "P60"
+    ],
+    [
+      "PHNIX",
+      "P60S"
+    ],
+    [
+      "PHNIX",
+      "P100S"
+    ],
+    [
+      "Vaillant",
+      "VWL 45 / 8.1A 230V S3"
+    ],
+    [
+      "Vaillant",
+      "VWL 65 / 8.1A 230V S3"
+    ],
+    [
+      "Vaillant",
+      "VWL 85 / 8.1A 230V S3"
+    ],
+    [
+      "Vaillant",
+      "VWL 125 / 8.1A 230V S3"
+    ],
+    [
+      "Vaillant",
+      "VWL 125 / 8.1A 400V S3"
+    ],
+    [
+      "Vaillant",
+      "VWL 155 / 8.1A 400V S3"
+    ],
+    [
+      "Vaillant",
+      "VWL 155 / 8.1A 230V S3"
+    ],
+    [
+      "AMITIME",
+      "EcoSTAR Pro 08M-HB"
+    ],
+    [
+      "AMITIME",
+      "EcoSTAR Pro 12M-HB"
+    ],
+    [
+      "AMITIME",
+      "EcoSTAR Pro 15M-HB"
+    ],
+    [
+      "AMITIME",
+      "EcoSTAR Pro 20M-HB"
+    ],
+    [
+      "Fairland",
+      "iGSE06"
+    ],
+    [
+      "Fairland",
+      "iGSE08"
+    ],
+    [
+      "Fairland",
+      "iGSE10"
+    ],
+    [
+      "Fairland",
+      "iGSE12"
+    ],
+    [
+      "Fairland",
+      "iGSE12T"
+    ],
+    [
+      "Midea",
+      "MHC-V4WD2N7"
+    ],
+    [
+      "Midea",
+      "MHC-V14WD2N7"
+    ],
+    [
+      "Midea",
+      "MHC-V16WD2N7"
+    ]
+  ]
+}
