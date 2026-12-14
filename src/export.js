@@ -15,7 +15,8 @@ function exportPrice(r){
  const txt=String(original).trim();if(/^[—–−/\-]$/.test(txt))return {value:null,currency:''};
  const explicit=txt+' '+(r.extra?.['价格币种']||'')+' '+(r.extra?.['价格口径']||'');
  const header=String(rawSheet(r.sheet)?.cells.Y2?.v||'');
- const currency=/USD|US\$|美元/i.test(explicit)?'USD':/GBP|£|英镑/i.test(explicit)?'GBP':/EUR|€|欧元/i.test(explicit)?'EUR':/EUR|€/.test(header)?'EUR':'';
+ const literalCurrency=txt.match(/EUR|USD|GBP|RON|BGN|PLN|CZK|SEK|NOK|DKK|CHF|JPY|CNY|AUD|CAD/i)?.[0].toUpperCase();
+ const currency=literalCurrency||(/USD|US\$|美元/i.test(explicit)?'USD':/GBP|£|英镑/i.test(explicit)?'GBP':/EUR|€|欧元/i.test(explicit)?'EUR':/EUR|€/.test(header)?'EUR':'');
  if(typeof original==='number')return {value:original,currency};
  const match=txt.match(/[-+]?\d[\d.,\s\u00a0\u202f]*/);if(!match)return {value:original,currency:''};
  let amount=match[0].replace(/[\s\u00a0\u202f]/g,'');
