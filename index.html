@@ -540,7 +540,7 @@ function renderReview(){renderReviewLegacy();const box=document.createElement("d
 // Import is a staged transaction: parsing and research never mutate records.
 let pendingImport=null;
 const keepSourceText=/保持原工作台(?:连|链)接|保持原(?:连|链)接|原链接为网页|本地excel表|未公开|询价|待补|^[-—–/]$/i;
-function brandKey(v){return String(v||'').normalize('NFKC').trim().toUpperCase().replace(/\s+/g,'')}
+function brandKey(v){const clean=x=>String(x||'').normalize('NFKC').trim().toUpperCase().replace(/\s+/g,'');const key=clean(v),known=latestRecords.find(r=>clean(r.values.A)===key);return known?clean(known.brand):key}
 function modelKey(v){return importModelKey(v).replace(/[\s.·]/g,'')}
 function importIdentity(row){return brandKey(row.values.A)+'|'+modelKey(row.values.F)}
 function importEquivalent(c,a,b){const clean=v=>{v=excelValue(v,c);return typeof v==='string'?v.normalize('NFKC').trim().replace(/\s*[/／]\s*/g,'/'):v};a=clean(a);b=clean(b);return typeof a==='number'&&typeof b==='number'?Math.abs(a-b)<1e-9:String(a??'')===String(b??'')}
