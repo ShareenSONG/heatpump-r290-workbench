@@ -73,5 +73,13 @@
   },
   "examplesAreRequests": false,
   "targetSheetDoesNotCertifyEnergy": true,
-  "note": "B From是品牌属地，Z From是价格来源；第二页底部能效说明以页签为准。"
+  "note": "B From是品牌属地，Z From是价格来源；第二页底部能效说明以页签为准。",
+  "priceExcludedBrands": [
+    "Fairland",
+    "iGarden"
+  ],
+  "priceExcludedAliases": [
+    "Fairyland",
+    "菲亚兰德"
+  ]
 }

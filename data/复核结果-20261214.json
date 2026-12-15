@@ -1,8 +1,8 @@
 {
   "date": "2026-12-14",
   "records": 127,
-  "priceCoverage": 98,
-  "quotes": 128,
+  "priceCoverage": 91,
+  "quotes": 116,
   "sourceResults": {
     "unchanged_pdf": 29,
     "current_page_retrieved": 6,
@@ -97,26 +97,6 @@
       "EcoSTAR Pro 20M-HB"
     ],
     [
-      "Fairland",
-      "iGSE06"
-    ],
-    [
-      "Fairland",
-      "iGSE08"
-    ],
-    [
-      "Fairland",
-      "iGSE10"
-    ],
-    [
-      "Fairland",
-      "iGSE12"
-    ],
-    [
-      "Fairland",
-      "iGSE12T"
-    ],
-    [
       "Midea",
       "MHC-V4WD2N7"
     ],
@@ -128,5 +108,7 @@
       "Midea",
       "MHC-V16WD2N7"
     ]
-  ]
+  ],
+  "excludedModels": 12,
+  "pricePolicyUpdatedAt": "2026-12-15"
 }

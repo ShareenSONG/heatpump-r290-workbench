@@ -1,6 +1,6 @@
 {
   "schema": "r290-dashboard-v2",
-  "date": "2026-12-14T11:12:31.699Z",
+  "date": "2026-12-15T02:57:39.745Z",
   "state": {
     "overrides": {},
     "rawEdits": {},
@@ -103,8 +103,8 @@
         "V": null,
         "W": null,
         "X": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
-        "Y": 3600,
-        "Z": "https://termomotiv.com/download-view/visokotemperaturna-termopompa-igarden-r290/"
+        "Y": null,
+        "Z": null
       },
       "extra": {
         "额定COP/EER历史候选值（已撤出比较列）": "{\"COP · A7/W35\":4.823,\"COP · A7/W55\":null,\"EER · A35/W7\":null,\"EER · A35/W18\":null}",
@@ -163,10 +163,7 @@
         "原始单元格索引": "{\"12.03｜03 Power Supply / Power Supply\":\"E3\",\"12.03｜04 A7°C/W35°C / Normal capacity\":\"E4\",\"12.03｜05 A7°C/W35°C / Heating capacity\":\"E5\",\"12.03｜06 A7°C/W35°C / Power Input\":\"E6\",\"12.03｜07 A7°C/W35°C / COP range\":\"E7\",\"12.03｜08 A2°C/W35°C / Normal capacity\":\"E8\",\"12.03｜09 A2°C/W35°C / Heating capacity\":\"E9\",\"12.03｜10 A2°C/W35°C / Power Input\":\"E10\",\"12.03｜11 A2°C/W35°C / COP range\":\"E11\",\"12.03｜12 A7°C/W55°C / Normal capacity\":\"E12\",\"12.03｜13 A7°C/W55°C / Heating capacity\":\"E13\",\"12.03｜14 A7°C/W55°C / Power Input\":\"E14\",\"12.03｜15 A7°C/W55°C / COP range\":\"E15\",\"12.03｜20 A35°C/W18 °C / Normal capacity\":\"E20\",\"12.03｜21 A35°C/W18 °C / Cooling capacity\":\"E21\",\"12.03｜22 A35°C/W18 °C / Power Input\":\"E22\",\"12.03｜23 A35°C/W18 °C / EER range\":\"E23\",\"12.03｜28 Energy Rating / Average climate, W35 °C\":\"E28\",\"12.03｜29 Energy Rating / Average climate, W55 °C\":\"E29\",\"12.03｜38 Electrical Data / Max input current\":\"E38\",\"12.03｜39 Electrical Data / Maximum power\":\"E39\",\"12.03｜40 Noise / Sound pressure at 1m dB(A) (7℃/35℃)\":\"E40\",\"12.03｜41 Noise / Sound pressure at 3m dB(A) (7℃/35℃)\":\"E41\",\"12.03｜42 Noise / Sound power level\":\"E42\",\"12.03｜43 Water Setting Temperature Range / Cooling\":\"E43\",\"12.03｜44 Water Setting Temperature Range / Heating\":\"E44\",\"12.03｜45 Water Setting Temperature Range / DHW\":\"E45\",\"12.03｜46 Operating Air Temperature / Operating Air Temperature\":\"E46\",\"12.03｜47 Flow rate / Flow rate\":\"E47\",\"12.03｜48 Water Pipe In-out Spec. / Water Pipe In-out Spec.\":\"E48\",\"12.03｜49 Refrigerant Circuit / Refrigerant\":\"E49\",\"12.03｜50 Refrigerant Circuit / GWP\":\"E50\",\"12.03｜51 Refrigerant Circuit / Refrigerant R-290\":\"E51\",\"12.03｜52 Refrigerant Circuit / Compressor type\":\"E52\",\"12.03｜53 Unit Dimensions / Unit Dimensions\":\"E53\",\"12.03｜54 Packing Dimensions / Packing Dimensions\":\"E54\",\"12.03｜55 Net Weight / Net Weight\":\"E55\",\"12.03｜56 Gross Weight / Gross Weight\":\"E56\",\"12.03｜57 CO2 Equivalent (tonnes) / CO2 Equivalent (tonnes)\":\"E57\",\"12.03｜58 Compressor / Brand\":\"E58\",\"12.03｜59 Condenser / Brand\":\"E59\",\"12.03｜60 Circulation Pump / Brand\":\"E60\",\"12.03｜61 Circulation Pump / Maximum power\":\"E61\",\"12.03｜62 Circulation Pump / Water head\":\"E62\",\"12.03｜63 Bottom heater / Maximum power\":\"E63\",\"12.03｜64 Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product. / Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product.\":\"E64\"}",
         "本轮复核日期": "2026-12-10",
         "官宣复核边界": "12.03为用户内部估算，约8%误差。公开F01等与内部版本不同，不能混成同一套官方参数；该组持续标待核。",
-        "本轮变更说明": "点击型号查看12.10原值、新值、修改理由及资料编号。",
-        "价格币种": "EUR",
-        "价格时点": "2026-12-14检索公开报价；非锁价承诺，以商家确认为准。",
-        "价格口径": "商家零售报价；含税（页面注明含VAT）；外机单机（安装另计或未列）；"
+        "本轮变更说明": "点击型号查看12.10原值、新值、修改理由及资料编号。"
       },
       "audit": {
         "date": "2026-12-10",
@@ -180,45 +177,10 @@
       },
       "energyTier": "A+++/A+++",
       "priceAudit": {
-        "status": "已取得匹配报价",
-        "checkedAt": "2026-12-14",
-        "selected": {
-          "recordId": "H003",
-          "model": "iGXC08",
-          "amount": 3600,
-          "currency": "EUR",
-          "tax": "含税（页面注明含VAT）",
-          "scope": "外机单机（安装另计或未列）",
-          "kind": "商家零售报价",
-          "market": "保加利亚",
-          "checkedAt": "2026-12-14",
-          "url": "https://termomotiv.com/download-view/visokotemperaturna-termopompa-igarden-r290/",
-          "match": "exact",
-          "verified": "逐型号原文核对",
-          "note": ""
-        },
-        "quotes": [
-          {
-            "recordId": "H003",
-            "model": "iGXC08",
-            "amount": 3600,
-            "currency": "EUR",
-            "tax": "含税（页面注明含VAT）",
-            "scope": "外机单机（安装另计或未列）",
-            "kind": "商家零售报价",
-            "market": "保加利亚",
-            "checkedAt": "2026-12-14",
-            "url": "https://termomotiv.com/download-view/visokotemperaturna-termopompa-igarden-r290/",
-            "match": "exact",
-            "verified": "逐型号原文核对",
-            "note": ""
-          }
-        ],
-        "historical": {
-          "value": null,
-          "source": null
-        },
-        "note": "价格为地区报价，未统一税费、运费、安装与保修条件；请使用价格对比页按口径筛选。"
+        "excluded": true,
+        "status": "不展示价格",
+        "selected": null,
+        "quotes": []
       }
     },
     {
@@ -287,8 +249,8 @@
         "V": null,
         "W": null,
         "X": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
-        "Y": 4800,
-        "Z": "https://termomotiv.com/download-view/visokotemperaturna-termopompa-igarden-r290/"
+        "Y": null,
+        "Z": null
       },
       "extra": {
         "额定COP/EER历史候选值（已撤出比较列）": "{\"COP · A7/W35\":4.589,\"COP · A7/W55\":null,\"EER · A35/W7\":null,\"EER · A35/W18\":null}",
@@ -351,10 +313,7 @@
         "原始单元格索引": "{\"12.03｜03 Power Supply / Power Supply\":\"F3\",\"12.03｜04 A7°C/W35°C / Normal capacity\":\"F4\",\"12.03｜05 A7°C/W35°C / Heating capacity\":\"F5\",\"12.03｜06 A7°C/W35°C / Power Input\":\"F6\",\"12.03｜07 A7°C/W35°C / COP range\":\"F7\",\"12.03｜08 A2°C/W35°C / Normal capacity\":\"F8\",\"12.03｜09 A2°C/W35°C / Heating capacity\":\"F9\",\"12.03｜10 A2°C/W35°C / Power Input\":\"F10\",\"12.03｜11 A2°C/W35°C / COP range\":\"F11\",\"12.03｜12 A7°C/W55°C / Normal capacity\":\"F12\",\"12.03｜13 A7°C/W55°C / Heating capacity\":\"F13\",\"12.03｜14 A7°C/W55°C / Power Input\":\"F14\",\"12.03｜15 A7°C/W55°C / COP range\":\"F15\",\"12.03｜20 A35°C/W18 °C / Normal capacity\":\"F20\",\"12.03｜21 A35°C/W18 °C / Cooling capacity\":\"F21\",\"12.03｜22 A35°C/W18 °C / Power Input\":\"F22\",\"12.03｜23 A35°C/W18 °C / EER range\":\"F23\",\"12.03｜28 Energy Rating / Average climate, W35 °C\":\"F28\",\"12.03｜29 Energy Rating / Average climate, W55 °C\":\"F29\",\"12.03｜30 SCOP / Average climate, W35 °C\":\"F30\",\"12.03｜31 SCOP / Average climate, W55 °C\":\"F31\",\"12.03｜32 SCOP / Warmer climate, W35 °C\":\"F32\",\"12.03｜33 SCOP / Warmer climate, W55 °C\":\"F33\",\"12.03｜38 Electrical Data / Max input current\":\"F38\",\"12.03｜39 Electrical Data / Maximum power\":\"F39\",\"12.03｜40 Noise / Sound pressure at 1m dB(A) (7℃/35℃)\":\"F40\",\"12.03｜41 Noise / Sound pressure at 3m dB(A) (7℃/35℃)\":\"F41\",\"12.03｜42 Noise / Sound power level\":\"F42\",\"12.03｜43 Water Setting Temperature Range / Cooling\":\"F43\",\"12.03｜44 Water Setting Temperature Range / Heating\":\"F44\",\"12.03｜45 Water Setting Temperature Range / DHW\":\"F45\",\"12.03｜46 Operating Air Temperature / Operating Air Temperature\":\"F46\",\"12.03｜47 Flow rate / Flow rate\":\"F47\",\"12.03｜48 Water Pipe In-out Spec. / Water Pipe In-out Spec.\":\"F48\",\"12.03｜49 Refrigerant Circuit / Refrigerant\":\"F49\",\"12.03｜50 Refrigerant Circuit / GWP\":\"F50\",\"12.03｜51 Refrigerant Circuit / Refrigerant R-290\":\"F51\",\"12.03｜52 Refrigerant Circuit / Compressor type\":\"F52\",\"12.03｜53 Unit Dimensions / Unit Dimensions\":\"F53\",\"12.03｜54 Packing Dimensions / Packing Dimensions\":\"F54\",\"12.03｜55 Net Weight / Net Weight\":\"F55\",\"12.03｜56 Gross Weight / Gross Weight\":\"F56\",\"12.03｜57 CO2 Equivalent (tonnes) / CO2 Equivalent (tonnes)\":\"F57\",\"12.03｜58 Compressor / Brand\":\"F58\",\"12.03｜59 Condenser / Brand\":\"F59\",\"12.03｜60 Circulation Pump / Brand\":\"F60\",\"12.03｜61 Circulation Pump / Maximum power\":\"F61\",\"12.03｜62 Circulation Pump / Water head\":\"F62\",\"12.03｜63 Bottom heater / Maximum power\":\"F63\",\"12.03｜64 Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product. / Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product.\":\"F64\"}",
         "本轮复核日期": "2026-12-10",
         "官宣复核边界": "12.03为用户内部估算，约8%误差。公开F01等与内部版本不同，不能混成同一套官方参数；该组持续标待核。",
-        "本轮变更说明": "点击型号查看12.10原值、新值、修改理由及资料编号。",
-        "价格币种": "EUR",
-        "价格时点": "2026-12-14检索公开报价；非锁价承诺，以商家确认为准。",
-        "价格口径": "商家零售报价；含税（页面注明含VAT）；外机单机（安装另计或未列）；"
+        "本轮变更说明": "点击型号查看12.10原值、新值、修改理由及资料编号。"
       },
       "audit": {
         "date": "2026-12-10",
@@ -368,62 +327,10 @@
       },
       "energyTier": "A+++/A+++",
       "priceAudit": {
-        "status": "已取得匹配报价",
-        "checkedAt": "2026-12-14",
-        "selected": {
-          "recordId": "H004",
-          "model": "iGXC11",
-          "amount": 4800,
-          "currency": "EUR",
-          "tax": "含税（页面注明含VAT）",
-          "scope": "外机单机（安装另计或未列）",
-          "kind": "商家零售报价",
-          "market": "保加利亚",
-          "checkedAt": "2026-12-14",
-          "url": "https://termomotiv.com/download-view/visokotemperaturna-termopompa-igarden-r290/",
-          "match": "exact",
-          "verified": "逐型号原文核对",
-          "note": ""
-        },
-        "quotes": [
-          {
-            "recordId": "H004",
-            "model": "iGXC11",
-            "amount": 4800,
-            "currency": "EUR",
-            "tax": "含税（页面注明含VAT）",
-            "scope": "外机单机（安装另计或未列）",
-            "kind": "商家零售报价",
-            "market": "保加利亚",
-            "checkedAt": "2026-12-14",
-            "url": "https://termomotiv.com/download-view/visokotemperaturna-termopompa-igarden-r290/",
-            "match": "exact",
-            "verified": "逐型号原文核对",
-            "note": ""
-          },
-          {
-            "recordId": "H004",
-            "model": "iGXC11",
-            "amount": 4989,
-            "currency": "EUR",
-            "tax": "未注明（需向商家确认）",
-            "scope": "外机单机（安装另计或未列）",
-            "kind": "商家零售报价",
-            "market": "保加利亚",
-            "checkedAt": "2026-12-14",
-            "url": "https://www.klimatgroup.bg/en/heat-pumps/igarden-igxc11-r290-heat-pump-11-kw",
-            "evidenceKey": "2368aed100999646",
-            "evidenceName": "iGarden iGXC11 R290 Heat Pump - 11 kW Single-Phase   ",
-            "match": "exact",
-            "verified": "原文页面及结构化报价",
-            "availability": "https://schema.org/InStock"
-          }
-        ],
-        "historical": {
-          "value": null,
-          "source": null
-        },
-        "note": "价格为地区报价，未统一税费、运费、安装与保修条件；请使用价格对比页按口径筛选。"
+        "excluded": true,
+        "status": "不展示价格",
+        "selected": null,
+        "quotes": []
       }
     },
     {
@@ -492,8 +399,8 @@
         "V": null,
         "W": null,
         "X": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
-        "Y": 5700,
-        "Z": "https://termomotiv.com/download-view/visokotemperaturna-termopompa-igarden-r290/"
+        "Y": null,
+        "Z": null
       },
       "extra": {
         "额定COP/EER历史候选值（已撤出比较列）": "{\"COP · A7/W35\":4.767,\"COP · A7/W55\":null,\"EER · A35/W7\":null,\"EER · A35/W18\":null}",
@@ -554,10 +461,7 @@
         "原始单元格索引": "{\"12.03｜03 Power Supply / Power Supply\":\"G3\",\"12.03｜04 A7°C/W35°C / Normal capacity\":\"G4\",\"12.03｜05 A7°C/W35°C / Heating capacity\":\"G5\",\"12.03｜06 A7°C/W35°C / Power Input\":\"G6\",\"12.03｜07 A7°C/W35°C / COP range\":\"G7\",\"12.03｜08 A2°C/W35°C / Normal capacity\":\"G8\",\"12.03｜09 A2°C/W35°C / Heating capacity\":\"G9\",\"12.03｜10 A2°C/W35°C / Power Input\":\"G10\",\"12.03｜11 A2°C/W35°C / COP range\":\"G11\",\"12.03｜12 A7°C/W55°C / Normal capacity\":\"G12\",\"12.03｜13 A7°C/W55°C / Heating capacity\":\"G13\",\"12.03｜14 A7°C/W55°C / Power Input\":\"G14\",\"12.03｜15 A7°C/W55°C / COP range\":\"G15\",\"12.03｜20 A35°C/W18 °C / Normal capacity\":\"G20\",\"12.03｜21 A35°C/W18 °C / Cooling capacity\":\"G21\",\"12.03｜22 A35°C/W18 °C / Power Input\":\"G22\",\"12.03｜23 A35°C/W18 °C / EER range\":\"G23\",\"12.03｜28 Energy Rating / Average climate, W35 °C\":\"G28\",\"12.03｜29 Energy Rating / Average climate, W55 °C\":\"G29\",\"12.03｜30 SCOP / Average climate, W35 °C\":\"G30\",\"12.03｜31 SCOP / Average climate, W55 °C\":\"G31\",\"12.03｜38 Electrical Data / Max input current\":\"G38\",\"12.03｜39 Electrical Data / Maximum power\":\"G39\",\"12.03｜40 Noise / Sound pressure at 1m dB(A) (7℃/35℃)\":\"G40\",\"12.03｜41 Noise / Sound pressure at 3m dB(A) (7℃/35℃)\":\"G41\",\"12.03｜42 Noise / Sound power level\":\"G42\",\"12.03｜43 Water Setting Temperature Range / Cooling\":\"G43\",\"12.03｜44 Water Setting Temperature Range / Heating\":\"G44\",\"12.03｜45 Water Setting Temperature Range / DHW\":\"G45\",\"12.03｜46 Operating Air Temperature / Operating Air Temperature\":\"G46\",\"12.03｜47 Flow rate / Flow rate\":\"G47\",\"12.03｜48 Water Pipe In-out Spec. / Water Pipe In-out Spec.\":\"G48\",\"12.03｜49 Refrigerant Circuit / Refrigerant\":\"G49\",\"12.03｜50 Refrigerant Circuit / GWP\":\"G50\",\"12.03｜51 Refrigerant Circuit / Refrigerant R-290\":\"G51\",\"12.03｜52 Refrigerant Circuit / Compressor type\":\"G52\",\"12.03｜53 Unit Dimensions / Unit Dimensions\":\"G53\",\"12.03｜54 Packing Dimensions / Packing Dimensions\":\"G54\",\"12.03｜55 Net Weight / Net Weight\":\"G55\",\"12.03｜56 Gross Weight / Gross Weight\":\"G56\",\"12.03｜57 CO2 Equivalent (tonnes) / CO2 Equivalent (tonnes)\":\"G57\",\"12.03｜58 Compressor / Brand\":\"G58\",\"12.03｜59 Condenser / Brand\":\"G59\",\"12.03｜60 Circulation Pump / Brand\":\"G60\",\"12.03｜61 Circulation Pump / Maximum power\":\"G61\",\"12.03｜62 Circulation Pump / Water head\":\"G62\",\"12.03｜63 Bottom heater / Maximum power\":\"G63\",\"12.03｜64 Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product. / Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product.\":\"G64\"}",
         "本轮复核日期": "2026-12-10",
         "官宣复核边界": "12.03为用户内部估算，约8%误差。公开F01等与内部版本不同，不能混成同一套官方参数；该组持续标待核。",
-        "本轮变更说明": "点击型号查看12.10原值、新值、修改理由及资料编号。",
-        "价格币种": "EUR",
-        "价格时点": "2026-12-14检索公开报价；非锁价承诺，以商家确认为准。",
-        "价格口径": "商家零售报价；含税（页面注明含VAT）；外机单机（安装另计或未列）；"
+        "本轮变更说明": "点击型号查看12.10原值、新值、修改理由及资料编号。"
       },
       "audit": {
         "date": "2026-12-10",
@@ -571,62 +475,10 @@
       },
       "energyTier": "A+++/A+++",
       "priceAudit": {
-        "status": "已取得匹配报价",
-        "checkedAt": "2026-12-14",
-        "selected": {
-          "recordId": "H005",
-          "model": "iGXC13",
-          "amount": 5700,
-          "currency": "EUR",
-          "tax": "含税（页面注明含VAT）",
-          "scope": "外机单机（安装另计或未列）",
-          "kind": "商家零售报价",
-          "market": "保加利亚",
-          "checkedAt": "2026-12-14",
-          "url": "https://termomotiv.com/download-view/visokotemperaturna-termopompa-igarden-r290/",
-          "match": "exact",
-          "verified": "逐型号原文核对",
-          "note": ""
-        },
-        "quotes": [
-          {
-            "recordId": "H005",
-            "model": "iGXC13",
-            "amount": 5700,
-            "currency": "EUR",
-            "tax": "含税（页面注明含VAT）",
-            "scope": "外机单机（安装另计或未列）",
-            "kind": "商家零售报价",
-            "market": "保加利亚",
-            "checkedAt": "2026-12-14",
-            "url": "https://termomotiv.com/download-view/visokotemperaturna-termopompa-igarden-r290/",
-            "match": "exact",
-            "verified": "逐型号原文核对",
-            "note": ""
-          },
-          {
-            "recordId": "H005",
-            "model": "iGXC13",
-            "amount": 5989,
-            "currency": "EUR",
-            "tax": "未注明（需向商家确认）",
-            "scope": "外机单机（安装另计或未列）",
-            "kind": "商家零售报价",
-            "market": "保加利亚",
-            "checkedAt": "2026-12-14",
-            "url": "https://www.klimatgroup.bg/en/heat-pumps/igarden-igxc13-heat-pump-13-kw",
-            "evidenceKey": "fdadba66eefe9ce6",
-            "evidenceName": "iGarden iGXC13 R290 Heat Pump – 13 kW Single-Phase   ",
-            "match": "exact",
-            "verified": "原文页面及结构化报价",
-            "availability": "https://schema.org/InStock"
-          }
-        ],
-        "historical": {
-          "value": null,
-          "source": null
-        },
-        "note": "价格为地区报价，未统一税费、运费、安装与保修条件；请使用价格对比页按口径筛选。"
+        "excluded": true,
+        "status": "不展示价格",
+        "selected": null,
+        "quotes": []
       }
     },
     {
@@ -695,8 +547,8 @@
         "V": null,
         "W": null,
         "X": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
-        "Y": 6900,
-        "Z": "https://termomotiv.com/download-view/visokotemperaturna-termopompa-igarden-r290/"
+        "Y": null,
+        "Z": null
       },
       "extra": {
         "额定COP/EER历史候选值（已撤出比较列）": "{\"COP · A7/W35\":4.761,\"COP · A7/W55\":null,\"EER · A35/W7\":null,\"EER · A35/W18\":null}",
@@ -757,10 +609,7 @@
         "原始单元格索引": "{\"12.03｜03 Power Supply / Power Supply\":\"H3\",\"12.03｜04 A7°C/W35°C / Normal capacity\":\"H4\",\"12.03｜05 A7°C/W35°C / Heating capacity\":\"H5\",\"12.03｜06 A7°C/W35°C / Power Input\":\"H6\",\"12.03｜07 A7°C/W35°C / COP range\":\"H7\",\"12.03｜08 A2°C/W35°C / Normal capacity\":\"H8\",\"12.03｜09 A2°C/W35°C / Heating capacity\":\"H9\",\"12.03｜10 A2°C/W35°C / Power Input\":\"H10\",\"12.03｜11 A2°C/W35°C / COP range\":\"H11\",\"12.03｜12 A7°C/W55°C / Normal capacity\":\"H12\",\"12.03｜13 A7°C/W55°C / Heating capacity\":\"H13\",\"12.03｜14 A7°C/W55°C / Power Input\":\"H14\",\"12.03｜15 A7°C/W55°C / COP range\":\"H15\",\"12.03｜20 A35°C/W18 °C / Normal capacity\":\"H20\",\"12.03｜21 A35°C/W18 °C / Cooling capacity\":\"H21\",\"12.03｜22 A35°C/W18 °C / Power Input\":\"H22\",\"12.03｜23 A35°C/W18 °C / EER range\":\"H23\",\"12.03｜28 Energy Rating / Average climate, W35 °C\":\"H28\",\"12.03｜29 Energy Rating / Average climate, W55 °C\":\"H29\",\"12.03｜30 SCOP / Average climate, W35 °C\":\"H30\",\"12.03｜31 SCOP / Average climate, W55 °C\":\"H31\",\"12.03｜38 Electrical Data / Max input current\":\"H38\",\"12.03｜39 Electrical Data / Maximum power\":\"H39\",\"12.03｜40 Noise / Sound pressure at 1m dB(A) (7℃/35℃)\":\"H40\",\"12.03｜41 Noise / Sound pressure at 3m dB(A) (7℃/35℃)\":\"H41\",\"12.03｜42 Noise / Sound power level\":\"H42\",\"12.03｜43 Water Setting Temperature Range / Cooling\":\"H43\",\"12.03｜44 Water Setting Temperature Range / Heating\":\"H44\",\"12.03｜45 Water Setting Temperature Range / DHW\":\"H45\",\"12.03｜46 Operating Air Temperature / Operating Air Temperature\":\"H46\",\"12.03｜47 Flow rate / Flow rate\":\"H47\",\"12.03｜48 Water Pipe In-out Spec. / Water Pipe In-out Spec.\":\"H48\",\"12.03｜49 Refrigerant Circuit / Refrigerant\":\"H49\",\"12.03｜50 Refrigerant Circuit / GWP\":\"H50\",\"12.03｜51 Refrigerant Circuit / Refrigerant R-290\":\"H51\",\"12.03｜52 Refrigerant Circuit / Compressor type\":\"H52\",\"12.03｜53 Unit Dimensions / Unit Dimensions\":\"H53\",\"12.03｜54 Packing Dimensions / Packing Dimensions\":\"H54\",\"12.03｜55 Net Weight / Net Weight\":\"H55\",\"12.03｜56 Gross Weight / Gross Weight\":\"H56\",\"12.03｜57 CO2 Equivalent (tonnes) / CO2 Equivalent (tonnes)\":\"H57\",\"12.03｜58 Compressor / Brand\":\"H58\",\"12.03｜59 Condenser / Brand\":\"H59\",\"12.03｜60 Circulation Pump / Brand\":\"H60\",\"12.03｜61 Circulation Pump / Maximum power\":\"H61\",\"12.03｜62 Circulation Pump / Water head\":\"H62\",\"12.03｜63 Bottom heater / Maximum power\":\"H63\",\"12.03｜64 Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product. / Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product.\":\"H64\"}",
         "本轮复核日期": "2026-12-10",
         "官宣复核边界": "12.03为用户内部估算，约8%误差。公开F01等与内部版本不同，不能混成同一套官方参数；该组持续标待核。",
-        "本轮变更说明": "点击型号查看12.10原值、新值、修改理由及资料编号。",
-        "价格币种": "EUR",
-        "价格时点": "2026-12-14检索公开报价；非锁价承诺，以商家确认为准。",
-        "价格口径": "商家零售报价；含税（页面注明含VAT）；外机单机（安装另计或未列）；"
+        "本轮变更说明": "点击型号查看12.10原值、新值、修改理由及资料编号。"
       },
       "audit": {
         "date": "2026-12-10",
@@ -774,62 +623,10 @@
       },
       "energyTier": "A+++/A+++",
       "priceAudit": {
-        "status": "已取得匹配报价",
-        "checkedAt": "2026-12-14",
-        "selected": {
-          "recordId": "H006",
-          "model": "iGXC16",
-          "amount": 6900,
-          "currency": "EUR",
-          "tax": "含税（页面注明含VAT）",
-          "scope": "外机单机（安装另计或未列）",
-          "kind": "商家零售报价",
-          "market": "保加利亚",
-          "checkedAt": "2026-12-14",
-          "url": "https://termomotiv.com/download-view/visokotemperaturna-termopompa-igarden-r290/",
-          "match": "exact",
-          "verified": "逐型号原文核对",
-          "note": ""
-        },
-        "quotes": [
-          {
-            "recordId": "H006",
-            "model": "iGXC16",
-            "amount": 6900,
-            "currency": "EUR",
-            "tax": "含税（页面注明含VAT）",
-            "scope": "外机单机（安装另计或未列）",
-            "kind": "商家零售报价",
-            "market": "保加利亚",
-            "checkedAt": "2026-12-14",
-            "url": "https://termomotiv.com/download-view/visokotemperaturna-termopompa-igarden-r290/",
-            "match": "exact",
-            "verified": "逐型号原文核对",
-            "note": ""
-          },
-          {
-            "recordId": "H006",
-            "model": "iGXC16",
-            "amount": 7189,
-            "currency": "EUR",
-            "tax": "未注明（需向商家确认）",
-            "scope": "外机单机（安装另计或未列）",
-            "kind": "商家零售报价",
-            "market": "保加利亚",
-            "checkedAt": "2026-12-14",
-            "url": "https://www.klimatgroup.bg/en/heat-pumps/igarden-igxc16-heat-pump-16-kw",
-            "evidenceKey": "b11ff60e255057d6",
-            "evidenceName": "iGarden iGXC16 R290 Heat Pump – 16 kW Single-Phase   ",
-            "match": "exact",
-            "verified": "原文页面及结构化报价",
-            "availability": "https://schema.org/InStock"
-          }
-        ],
-        "historical": {
-          "value": null,
-          "source": null
-        },
-        "note": "价格为地区报价，未统一税费、运费、安装与保修条件；请使用价格对比页按口径筛选。"
+        "excluded": true,
+        "status": "不展示价格",
+        "selected": null,
+        "quotes": []
       }
     },
     {
@@ -898,8 +695,8 @@
         "V": null,
         "W": null,
         "X": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
-        "Y": 5100,
-        "Z": "https://termomotiv.com/download-view/visokotemperaturna-termopompa-igarden-r290/"
+        "Y": null,
+        "Z": null
       },
       "extra": {
         "额定COP/EER历史候选值（已撤出比较列）": "{\"COP · A7/W35\":null,\"COP · A7/W55\":null,\"EER · A35/W7\":null,\"EER · A35/W18\":null}",
@@ -962,10 +759,7 @@
         "原始单元格索引": "{\"12.03｜03 Power Supply / Power Supply\":\"I3\",\"12.03｜04 A7°C/W35°C / Normal capacity\":\"I4\",\"12.03｜05 A7°C/W35°C / Heating capacity\":\"I5\",\"12.03｜06 A7°C/W35°C / Power Input\":\"I6\",\"12.03｜07 A7°C/W35°C / COP range\":\"I7\",\"12.03｜08 A2°C/W35°C / Normal capacity\":\"I8\",\"12.03｜09 A2°C/W35°C / Heating capacity\":\"I9\",\"12.03｜10 A2°C/W35°C / Power Input\":\"I10\",\"12.03｜11 A2°C/W35°C / COP range\":\"I11\",\"12.03｜12 A7°C/W55°C / Normal capacity\":\"I12\",\"12.03｜13 A7°C/W55°C / Heating capacity\":\"I13\",\"12.03｜14 A7°C/W55°C / Power Input\":\"I14\",\"12.03｜15 A7°C/W55°C / COP range\":\"I15\",\"12.03｜20 A35°C/W18 °C / Normal capacity\":\"I20\",\"12.03｜21 A35°C/W18 °C / Cooling capacity\":\"I21\",\"12.03｜22 A35°C/W18 °C / Power Input\":\"I22\",\"12.03｜23 A35°C/W18 °C / EER range\":\"I23\",\"12.03｜28 Energy Rating / Average climate, W35 °C\":\"I28\",\"12.03｜29 Energy Rating / Average climate, W55 °C\":\"I29\",\"12.03｜30 SCOP / Average climate, W35 °C\":\"I30\",\"12.03｜31 SCOP / Average climate, W55 °C\":\"I31\",\"12.03｜32 SCOP / Warmer climate, W35 °C\":\"I32\",\"12.03｜33 SCOP / Warmer climate, W55 °C\":\"I33\",\"12.03｜38 Electrical Data / Max input current\":\"I38\",\"12.03｜39 Electrical Data / Maximum power\":\"I39\",\"12.03｜40 Noise / Sound pressure at 1m dB(A) (7℃/35℃)\":\"I40\",\"12.03｜41 Noise / Sound pressure at 3m dB(A) (7℃/35℃)\":\"I41\",\"12.03｜42 Noise / Sound power level\":\"I42\",\"12.03｜43 Water Setting Temperature Range / Cooling\":\"I43\",\"12.03｜44 Water Setting Temperature Range / Heating\":\"I44\",\"12.03｜45 Water Setting Temperature Range / DHW\":\"I45\",\"12.03｜46 Operating Air Temperature / Operating Air Temperature\":\"I46\",\"12.03｜47 Flow rate / Flow rate\":\"I47\",\"12.03｜48 Water Pipe In-out Spec. / Water Pipe In-out Spec.\":\"I48\",\"12.03｜49 Refrigerant Circuit / Refrigerant\":\"I49\",\"12.03｜50 Refrigerant Circuit / GWP\":\"I50\",\"12.03｜51 Refrigerant Circuit / Refrigerant R-290\":\"I51\",\"12.03｜52 Refrigerant Circuit / Compressor type\":\"I52\",\"12.03｜53 Unit Dimensions / Unit Dimensions\":\"I53\",\"12.03｜54 Packing Dimensions / Packing Dimensions\":\"I54\",\"12.03｜55 Net Weight / Net Weight\":\"I55\",\"12.03｜56 Gross Weight / Gross Weight\":\"I56\",\"12.03｜57 CO2 Equivalent (tonnes) / CO2 Equivalent (tonnes)\":\"I57\",\"12.03｜58 Compressor / Brand\":\"I58\",\"12.03｜59 Condenser / Brand\":\"I59\",\"12.03｜60 Circulation Pump / Brand\":\"I60\",\"12.03｜61 Circulation Pump / Maximum power\":\"I61\",\"12.03｜62 Circulation Pump / Water head\":\"I62\",\"12.03｜63 Bottom heater / Maximum power\":\"I63\",\"12.03｜64 Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product. / Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product.\":\"I64\"}",
         "本轮复核日期": "2026-12-10",
         "官宣复核边界": "12.03为用户内部估算，约8%误差。公开F01等与内部版本不同，不能混成同一套官方参数；该组持续标待核。",
-        "本轮变更说明": "点击型号查看12.10原值、新值、修改理由及资料编号。",
-        "价格币种": "EUR",
-        "价格时点": "2026-12-14检索公开报价；非锁价承诺，以商家确认为准。",
-        "价格口径": "商家零售报价；含税（页面注明含VAT）；外机单机（安装另计或未列）；"
+        "本轮变更说明": "点击型号查看12.10原值、新值、修改理由及资料编号。"
       },
       "audit": {
         "date": "2026-12-10",
@@ -979,62 +773,10 @@
       },
       "energyTier": "A+++/A+++",
       "priceAudit": {
-        "status": "已取得匹配报价",
-        "checkedAt": "2026-12-14",
-        "selected": {
-          "recordId": "H007",
-          "model": "iGXC11T",
-          "amount": 5100,
-          "currency": "EUR",
-          "tax": "含税（页面注明含VAT）",
-          "scope": "外机单机（安装另计或未列）",
-          "kind": "商家零售报价",
-          "market": "保加利亚",
-          "checkedAt": "2026-12-14",
-          "url": "https://termomotiv.com/download-view/visokotemperaturna-termopompa-igarden-r290/",
-          "match": "exact",
-          "verified": "逐型号原文核对",
-          "note": ""
-        },
-        "quotes": [
-          {
-            "recordId": "H007",
-            "model": "iGXC11T",
-            "amount": 5100,
-            "currency": "EUR",
-            "tax": "含税（页面注明含VAT）",
-            "scope": "外机单机（安装另计或未列）",
-            "kind": "商家零售报价",
-            "market": "保加利亚",
-            "checkedAt": "2026-12-14",
-            "url": "https://termomotiv.com/download-view/visokotemperaturna-termopompa-igarden-r290/",
-            "match": "exact",
-            "verified": "逐型号原文核对",
-            "note": ""
-          },
-          {
-            "recordId": "H007",
-            "model": "iGXC11T",
-            "amount": 5399,
-            "currency": "EUR",
-            "tax": "未注明（需向商家确认）",
-            "scope": "外机单机（安装另计或未列）",
-            "kind": "商家零售报价",
-            "market": "保加利亚",
-            "checkedAt": "2026-12-14",
-            "url": "https://www.klimatgroup.bg/en/heat-pumps/igarden-igxc11t-heat-pump-11-kw-three-phase",
-            "evidenceKey": "3df3d76e6bd33a84",
-            "evidenceName": "iGarden iGXC11T R290 Heat Pump – 11 kW Three-Phase   ",
-            "match": "exact",
-            "verified": "原文页面及结构化报价",
-            "availability": "https://schema.org/InStock"
-          }
-        ],
-        "historical": {
-          "value": null,
-          "source": null
-        },
-        "note": "价格为地区报价，未统一税费、运费、安装与保修条件；请使用价格对比页按口径筛选。"
+        "excluded": true,
+        "status": "不展示价格",
+        "selected": null,
+        "quotes": []
       }
     },
     {
@@ -1103,8 +845,8 @@
         "V": null,
         "W": null,
         "X": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
-        "Y": 6000,
-        "Z": "https://termomotiv.com/download-view/visokotemperaturna-termopompa-igarden-r290/"
+        "Y": null,
+        "Z": null
       },
       "extra": {
         "额定COP/EER历史候选值（已撤出比较列）": "{\"COP · A7/W35\":null,\"COP · A7/W55\":null,\"EER · A35/W7\":null,\"EER · A35/W18\":null}",
@@ -1167,10 +909,7 @@
         "原始单元格索引": "{\"12.03｜03 Power Supply / Power Supply\":\"J3\",\"12.03｜04 A7°C/W35°C / Normal capacity\":\"J4\",\"12.03｜05 A7°C/W35°C / Heating capacity\":\"J5\",\"12.03｜06 A7°C/W35°C / Power Input\":\"J6\",\"12.03｜07 A7°C/W35°C / COP range\":\"J7\",\"12.03｜08 A2°C/W35°C / Normal capacity\":\"J8\",\"12.03｜09 A2°C/W35°C / Heating capacity\":\"J9\",\"12.03｜10 A2°C/W35°C / Power Input\":\"J10\",\"12.03｜11 A2°C/W35°C / COP range\":\"J11\",\"12.03｜12 A7°C/W55°C / Normal capacity\":\"J12\",\"12.03｜13 A7°C/W55°C / Heating capacity\":\"J13\",\"12.03｜14 A7°C/W55°C / Power Input\":\"J14\",\"12.03｜15 A7°C/W55°C / COP range\":\"J15\",\"12.03｜20 A35°C/W18 °C / Normal capacity\":\"J20\",\"12.03｜21 A35°C/W18 °C / Cooling capacity\":\"J21\",\"12.03｜22 A35°C/W18 °C / Power Input\":\"J22\",\"12.03｜23 A35°C/W18 °C / EER range\":\"J23\",\"12.03｜28 Energy Rating / Average climate, W35 °C\":\"J28\",\"12.03｜29 Energy Rating / Average climate, W55 °C\":\"J29\",\"12.03｜30 SCOP / Average climate, W35 °C\":\"J30\",\"12.03｜31 SCOP / Average climate, W55 °C\":\"J31\",\"12.03｜32 SCOP / Warmer climate, W35 °C\":\"J32\",\"12.03｜33 SCOP / Warmer climate, W55 °C\":\"J33\",\"12.03｜38 Electrical Data / Max input current\":\"J38\",\"12.03｜39 Electrical Data / Maximum power\":\"J39\",\"12.03｜40 Noise / Sound pressure at 1m dB(A) (7℃/35℃)\":\"J40\",\"12.03｜41 Noise / Sound pressure at 3m dB(A) (7℃/35℃)\":\"J41\",\"12.03｜42 Noise / Sound power level\":\"J42\",\"12.03｜43 Water Setting Temperature Range / Cooling\":\"J43\",\"12.03｜44 Water Setting Temperature Range / Heating\":\"J44\",\"12.03｜45 Water Setting Temperature Range / DHW\":\"J45\",\"12.03｜46 Operating Air Temperature / Operating Air Temperature\":\"J46\",\"12.03｜47 Flow rate / Flow rate\":\"J47\",\"12.03｜48 Water Pipe In-out Spec. / Water Pipe In-out Spec.\":\"J48\",\"12.03｜49 Refrigerant Circuit / Refrigerant\":\"J49\",\"12.03｜50 Refrigerant Circuit / GWP\":\"J50\",\"12.03｜51 Refrigerant Circuit / Refrigerant R-290\":\"J51\",\"12.03｜52 Refrigerant Circuit / Compressor type\":\"J52\",\"12.03｜53 Unit Dimensions / Unit Dimensions\":\"J53\",\"12.03｜54 Packing Dimensions / Packing Dimensions\":\"J54\",\"12.03｜55 Net Weight / Net Weight\":\"J55\",\"12.03｜56 Gross Weight / Gross Weight\":\"J56\",\"12.03｜57 CO2 Equivalent (tonnes) / CO2 Equivalent (tonnes)\":\"J57\",\"12.03｜58 Compressor / Brand\":\"J58\",\"12.03｜59 Condenser / Brand\":\"J59\",\"12.03｜60 Circulation Pump / Brand\":\"J60\",\"12.03｜61 Circulation Pump / Maximum power\":\"J61\",\"12.03｜62 Circulation Pump / Water head\":\"J62\",\"12.03｜63 Bottom heater / Maximum power\":\"J63\",\"12.03｜64 Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product. / Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product.\":\"J64\"}",
         "本轮复核日期": "2026-12-10",
         "官宣复核边界": "12.03为用户内部估算，约8%误差。公开F01等与内部版本不同，不能混成同一套官方参数；该组持续标待核。",
-        "本轮变更说明": "点击型号查看12.10原值、新值、修改理由及资料编号。",
-        "价格币种": "EUR",
-        "价格时点": "2026-12-14检索公开报价；非锁价承诺，以商家确认为准。",
-        "价格口径": "商家零售报价；含税（页面注明含VAT）；外机单机（安装另计或未列）；"
+        "本轮变更说明": "点击型号查看12.10原值、新值、修改理由及资料编号。"
       },
       "audit": {
         "date": "2026-12-10",
@@ -1184,62 +923,10 @@
       },
       "energyTier": "A+++/A+++",
       "priceAudit": {
-        "status": "已取得匹配报价",
-        "checkedAt": "2026-12-14",
-        "selected": {
-          "recordId": "H008",
-          "model": "iGXC13T",
-          "amount": 6000,
-          "currency": "EUR",
-          "tax": "含税（页面注明含VAT）",
-          "scope": "外机单机（安装另计或未列）",
-          "kind": "商家零售报价",
-          "market": "保加利亚",
-          "checkedAt": "2026-12-14",
-          "url": "https://termomotiv.com/download-view/visokotemperaturna-termopompa-igarden-r290/",
-          "match": "exact",
-          "verified": "逐型号原文核对",
-          "note": ""
-        },
-        "quotes": [
-          {
-            "recordId": "H008",
-            "model": "iGXC13T",
-            "amount": 6000,
-            "currency": "EUR",
-            "tax": "含税（页面注明含VAT）",
-            "scope": "外机单机（安装另计或未列）",
-            "kind": "商家零售报价",
-            "market": "保加利亚",
-            "checkedAt": "2026-12-14",
-            "url": "https://termomotiv.com/download-view/visokotemperaturna-termopompa-igarden-r290/",
-            "match": "exact",
-            "verified": "逐型号原文核对",
-            "note": ""
-          },
-          {
-            "recordId": "H008",
-            "model": "iGXC13T",
-            "amount": 6299,
-            "currency": "EUR",
-            "tax": "未注明（需向商家确认）",
-            "scope": "外机单机（安装另计或未列）",
-            "kind": "商家零售报价",
-            "market": "保加利亚",
-            "checkedAt": "2026-12-14",
-            "url": "https://www.klimatgroup.bg/en/heat-pumps/igarden-igxc13t-heat-pump-13-kw-three-phase",
-            "evidenceKey": "7e2f2b2c5ec78c19",
-            "evidenceName": "iGarden iGXC13T R290 Heat Pump – 13 kW Three-Phase   ",
-            "match": "exact",
-            "verified": "原文页面及结构化报价",
-            "availability": "https://schema.org/InStock"
-          }
-        ],
-        "historical": {
-          "value": null,
-          "source": null
-        },
-        "note": "价格为地区报价，未统一税费、运费、安装与保修条件；请使用价格对比页按口径筛选。"
+        "excluded": true,
+        "status": "不展示价格",
+        "selected": null,
+        "quotes": []
       }
     },
     {
@@ -1308,8 +995,8 @@
         "V": null,
         "W": null,
         "X": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
-        "Y": 7200,
-        "Z": "https://termomotiv.com/download-view/visokotemperaturna-termopompa-igarden-r290/"
+        "Y": null,
+        "Z": null
       },
       "extra": {
         "额定COP/EER历史候选值（已撤出比较列）": "{\"COP · A7/W35\":null,\"COP · A7/W55\":null,\"EER · A35/W7\":null,\"EER · A35/W18\":null}",
@@ -1370,10 +1057,7 @@
         "原始单元格索引": "{\"12.03｜03 Power Supply / Power Supply\":\"K3\",\"12.03｜04 A7°C/W35°C / Normal capacity\":\"K4\",\"12.03｜05 A7°C/W35°C / Heating capacity\":\"K5\",\"12.03｜06 A7°C/W35°C / Power Input\":\"K6\",\"12.03｜07 A7°C/W35°C / COP range\":\"K7\",\"12.03｜08 A2°C/W35°C / Normal capacity\":\"K8\",\"12.03｜09 A2°C/W35°C / Heating capacity\":\"K9\",\"12.03｜10 A2°C/W35°C / Power Input\":\"K10\",\"12.03｜11 A2°C/W35°C / COP range\":\"K11\",\"12.03｜12 A7°C/W55°C / Normal capacity\":\"K12\",\"12.03｜13 A7°C/W55°C / Heating capacity\":\"K13\",\"12.03｜14 A7°C/W55°C / Power Input\":\"K14\",\"12.03｜15 A7°C/W55°C / COP range\":\"K15\",\"12.03｜20 A35°C/W18 °C / Normal capacity\":\"K20\",\"12.03｜21 A35°C/W18 °C / Cooling capacity\":\"K21\",\"12.03｜22 A35°C/W18 °C / Power Input\":\"K22\",\"12.03｜23 A35°C/W18 °C / EER range\":\"K23\",\"12.03｜28 Energy Rating / Average climate, W35 °C\":\"K28\",\"12.03｜29 Energy Rating / Average climate, W55 °C\":\"K29\",\"12.03｜30 SCOP / Average climate, W35 °C\":\"K30\",\"12.03｜31 SCOP / Average climate, W55 °C\":\"K31\",\"12.03｜38 Electrical Data / Max input current\":\"K38\",\"12.03｜39 Electrical Data / Maximum power\":\"K39\",\"12.03｜40 Noise / Sound pressure at 1m dB(A) (7℃/35℃)\":\"K40\",\"12.03｜41 Noise / Sound pressure at 3m dB(A) (7℃/35℃)\":\"K41\",\"12.03｜42 Noise / Sound power level\":\"K42\",\"12.03｜43 Water Setting Temperature Range / Cooling\":\"K43\",\"12.03｜44 Water Setting Temperature Range / Heating\":\"K44\",\"12.03｜45 Water Setting Temperature Range / DHW\":\"K45\",\"12.03｜46 Operating Air Temperature / Operating Air Temperature\":\"K46\",\"12.03｜47 Flow rate / Flow rate\":\"K47\",\"12.03｜48 Water Pipe In-out Spec. / Water Pipe In-out Spec.\":\"K48\",\"12.03｜49 Refrigerant Circuit / Refrigerant\":\"K49\",\"12.03｜50 Refrigerant Circuit / GWP\":\"K50\",\"12.03｜51 Refrigerant Circuit / Refrigerant R-290\":\"K51\",\"12.03｜52 Refrigerant Circuit / Compressor type\":\"K52\",\"12.03｜53 Unit Dimensions / Unit Dimensions\":\"K53\",\"12.03｜54 Packing Dimensions / Packing Dimensions\":\"K54\",\"12.03｜55 Net Weight / Net Weight\":\"K55\",\"12.03｜56 Gross Weight / Gross Weight\":\"K56\",\"12.03｜57 CO2 Equivalent (tonnes) / CO2 Equivalent (tonnes)\":\"K57\",\"12.03｜58 Compressor / Brand\":\"K58\",\"12.03｜59 Condenser / Brand\":\"K59\",\"12.03｜60 Circulation Pump / Brand\":\"K60\",\"12.03｜61 Circulation Pump / Maximum power\":\"K61\",\"12.03｜62 Circulation Pump / Water head\":\"K62\",\"12.03｜63 Bottom heater / Maximum power\":\"K63\",\"12.03｜64 Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product. / Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product.\":\"K64\"}",
         "本轮复核日期": "2026-12-10",
         "官宣复核边界": "12.03为用户内部估算，约8%误差。公开F01等与内部版本不同，不能混成同一套官方参数；该组持续标待核。",
-        "本轮变更说明": "点击型号查看12.10原值、新值、修改理由及资料编号。",
-        "价格币种": "EUR",
-        "价格时点": "2026-12-14检索公开报价；非锁价承诺，以商家确认为准。",
-        "价格口径": "商家零售报价；含税（页面注明含VAT）；外机单机（安装另计或未列）；"
+        "本轮变更说明": "点击型号查看12.10原值、新值、修改理由及资料编号。"
       },
       "audit": {
         "date": "2026-12-10",
@@ -1387,45 +1071,10 @@
       },
       "energyTier": "A+++/A+++",
       "priceAudit": {
-        "status": "已取得匹配报价",
-        "checkedAt": "2026-12-14",
-        "selected": {
-          "recordId": "H009",
-          "model": "iGXC16T",
-          "amount": 7200,
-          "currency": "EUR",
-          "tax": "含税（页面注明含VAT）",
-          "scope": "外机单机（安装另计或未列）",
-          "kind": "商家零售报价",
-          "market": "保加利亚",
-          "checkedAt": "2026-12-14",
-          "url": "https://termomotiv.com/download-view/visokotemperaturna-termopompa-igarden-r290/",
-          "match": "exact",
-          "verified": "逐型号原文核对",
-          "note": ""
-        },
-        "quotes": [
-          {
-            "recordId": "H009",
-            "model": "iGXC16T",
-            "amount": 7200,
-            "currency": "EUR",
-            "tax": "含税（页面注明含VAT）",
-            "scope": "外机单机（安装另计或未列）",
-            "kind": "商家零售报价",
-            "market": "保加利亚",
-            "checkedAt": "2026-12-14",
-            "url": "https://termomotiv.com/download-view/visokotemperaturna-termopompa-igarden-r290/",
-            "match": "exact",
-            "verified": "逐型号原文核对",
-            "note": ""
-          }
-        ],
-        "historical": {
-          "value": null,
-          "source": null
-        },
-        "note": "价格为地区报价，未统一税费、运费、安装与保修条件；请使用价格对比页按口径筛选。"
+        "excluded": true,
+        "status": "不展示价格",
+        "selected": null,
+        "quotes": []
       }
     },
     {
@@ -17324,10 +16973,7 @@
         "原始单元格索引": "{\"12.03｜03 Power Supply / Power Supply\":\"F3\",\"12.03｜04 A7°C/W35°C / Normal capacity\":\"F4\",\"12.03｜05 A7°C/W35°C / Heating capacity\":\"F5\",\"12.03｜06 A7°C/W35°C / Power Input\":\"F6\",\"12.03｜07 A7°C/W35°C / COP range\":\"F7\",\"12.03｜08 A2°C/W35°C / Normal capacity\":\"F8\",\"12.03｜09 A2°C/W35°C / Heating capacity\":\"F9\",\"12.03｜10 A2°C/W35°C / Power Input\":\"F10\",\"12.03｜11 A2°C/W35°C / COP range\":\"F11\",\"12.03｜12 A7°C/W55°C / Normal capacity\":\"F12\",\"12.03｜13 A7°C/W55°C / Heating capacity\":\"F13\",\"12.03｜14 A7°C/W55°C / Power Input\":\"F14\",\"12.03｜15 A7°C/W55°C / COP range\":\"F15\",\"12.03｜20 A35°C/W18 °C / Normal capacity\":\"F20\",\"12.03｜21 A35°C/W18 °C / Heating capacity range\":\"F21\",\"12.03｜22 A35°C/W18 °C / Power consumption range\":\"F22\",\"12.03｜23 A35°C/W18 °C / COP range\":\"F23\",\"12.03｜28 Energy Rating / Average climate, W35 °C\":\"F28\",\"12.03｜29 Energy Rating / Average climate, W55 °C\":\"F29\",\"12.03｜38 Electrical Data / Rated current\":\"F38\",\"12.03｜39 Electrical Data / Max current\":\"F39\",\"12.03｜40 Electrical Data / Maximum power consumption\":\"F40\",\"12.03｜41 Noise / Sound pressure at 1m dB(A) (7℃/35℃)\":\"F41\",\"12.03｜42 Noise / Sound pressure at 3m dB(A) (7℃/35℃)\":\"F42\",\"12.03｜43 Noise / Sound power level\":\"F43\",\"12.03｜44 Water Setting Temperature Range / Cooling\":\"F44\",\"12.03｜45 Water Setting Temperature Range / Heating\":\"F45\",\"12.03｜46 Water Setting Temperature Range / DHW\":\"F46\",\"12.03｜47 Operating Air Temperature / Operating Air Temperature\":\"F47\",\"12.03｜48 Flow rate / Flow rate\":\"F48\",\"12.03｜49 Water Pipe In-out Spec. / Water Pipe In-out Spec.\":\"F49\",\"12.03｜50 Refrigerant Circuit / Refrigerant\":\"F50\",\"12.03｜51 Refrigerant Circuit / GWP\":\"F51\",\"12.03｜53 Refrigerant Circuit / Compressor type\":\"F53\",\"12.03｜54 Unit Dimensions / Unit Dimensions\":\"F54\",\"12.03｜55 Packing Dimensions / Packing Dimensions\":\"F55\",\"12.03｜56 Net Weight / Net Weight\":\"F56\",\"12.03｜59 Compressor / Brand\":\"F59\",\"12.03｜60 Condenser / Brand\":\"F60\",\"12.03｜61 Circulation Pump / Brand\":\"F61\",\"12.03｜62 Circulation Pump / Maximum power\":\"F62\",\"12.03｜63 Circulation Pump / Water head\":\"F63\",\"12.03｜64 Bottom heater / Maximum power\":\"F64\",\"12.03｜65 Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product. / Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product.\":\"F65\"}",
         "本轮复核日期": "2026-12-10",
         "官宣复核边界": "12.03为用户内部估算，约8%误差。公开F01等与内部版本不同，不能混成同一套官方参数；该组持续标待核。",
-        "本轮变更说明": "点击型号查看12.10原值、新值、修改理由及资料编号。",
-        "价格币种": "待询价",
-        "价格时点": "2026-12-14检索公开报价；非锁价承诺，以商家确认为准。",
-        "价格口径": "未取得匹配公开报价"
+        "本轮变更说明": "点击型号查看12.10原值、新值、修改理由及资料编号。"
       },
       "audit": {
         "date": "2026-12-10",
@@ -17341,15 +16987,10 @@
       },
       "energyTier": "A+++/A++",
       "priceAudit": {
-        "status": "未取得匹配公开报价；需询价",
-        "checkedAt": "2026-12-14",
+        "excluded": true,
+        "status": "不展示价格",
         "selected": null,
-        "quotes": [],
-        "historical": {
-          "value": null,
-          "source": null
-        },
-        "note": "已检索完整型号；未以其他代际、贴牌、不同相制、配件或未确认套装价格代填。"
+        "quotes": []
       }
     },
     {
@@ -17475,10 +17116,7 @@
         "原始单元格索引": "{\"12.03｜03 Power Supply / Power Supply\":\"G3\",\"12.03｜04 A7°C/W35°C / Normal capacity\":\"G4\",\"12.03｜05 A7°C/W35°C / Heating capacity\":\"G5\",\"12.03｜06 A7°C/W35°C / Power Input\":\"G6\",\"12.03｜07 A7°C/W35°C / COP range\":\"G7\",\"12.03｜08 A2°C/W35°C / Normal capacity\":\"G8\",\"12.03｜09 A2°C/W35°C / Heating capacity\":\"G9\",\"12.03｜10 A2°C/W35°C / Power Input\":\"G10\",\"12.03｜11 A2°C/W35°C / COP range\":\"G11\",\"12.03｜12 A7°C/W55°C / Normal capacity\":\"G12\",\"12.03｜13 A7°C/W55°C / Heating capacity\":\"G13\",\"12.03｜14 A7°C/W55°C / Power Input\":\"G14\",\"12.03｜15 A7°C/W55°C / COP range\":\"G15\",\"12.03｜20 A35°C/W18 °C / Normal capacity\":\"G20\",\"12.03｜21 A35°C/W18 °C / Heating capacity range\":\"G21\",\"12.03｜22 A35°C/W18 °C / Power consumption range\":\"G22\",\"12.03｜23 A35°C/W18 °C / COP range\":\"G23\",\"12.03｜28 Energy Rating / Average climate, W35 °C\":\"G28\",\"12.03｜29 Energy Rating / Average climate, W55 °C\":\"G29\",\"12.03｜38 Electrical Data / Rated current\":\"G38\",\"12.03｜39 Electrical Data / Max current\":\"G39\",\"12.03｜40 Electrical Data / Maximum power consumption\":\"G40\",\"12.03｜41 Noise / Sound pressure at 1m dB(A) (7℃/35℃)\":\"G41\",\"12.03｜42 Noise / Sound pressure at 3m dB(A) (7℃/35℃)\":\"G42\",\"12.03｜43 Noise / Sound power level\":\"G43\",\"12.03｜44 Water Setting Temperature Range / Cooling\":\"G44\",\"12.03｜45 Water Setting Temperature Range / Heating\":\"G45\",\"12.03｜46 Water Setting Temperature Range / DHW\":\"G46\",\"12.03｜47 Operating Air Temperature / Operating Air Temperature\":\"G47\",\"12.03｜48 Flow rate / Flow rate\":\"G48\",\"12.03｜49 Water Pipe In-out Spec. / Water Pipe In-out Spec.\":\"G49\",\"12.03｜50 Refrigerant Circuit / Refrigerant\":\"G50\",\"12.03｜51 Refrigerant Circuit / GWP\":\"G51\",\"12.03｜53 Refrigerant Circuit / Compressor type\":\"G53\",\"12.03｜54 Unit Dimensions / Unit Dimensions\":\"G54\",\"12.03｜55 Packing Dimensions / Packing Dimensions\":\"G55\",\"12.03｜56 Net Weight / Net Weight\":\"G56\",\"12.03｜59 Compressor / Brand\":\"G59\",\"12.03｜60 Condenser / Brand\":\"G60\",\"12.03｜61 Circulation Pump / Brand\":\"G61\",\"12.03｜62 Circulation Pump / Maximum power\":\"G62\",\"12.03｜63 Circulation Pump / Water head\":\"G63\",\"12.03｜64 Bottom heater / Maximum power\":\"G64\",\"12.03｜65 Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product. / Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product.\":\"G65\"}",
         "本轮复核日期": "2026-12-10",
         "官宣复核边界": "12.03为用户内部估算，约8%误差。公开F01等与内部版本不同，不能混成同一套官方参数；该组持续标待核。",
-        "本轮变更说明": "点击型号查看12.10原值、新值、修改理由及资料编号。",
-        "价格币种": "待询价",
-        "价格时点": "2026-12-14检索公开报价；非锁价承诺，以商家确认为准。",
-        "价格口径": "未取得匹配公开报价"
+        "本轮变更说明": "点击型号查看12.10原值、新值、修改理由及资料编号。"
       },
       "audit": {
         "date": "2026-12-10",
@@ -17492,15 +17130,10 @@
       },
       "energyTier": "A+++/A++",
       "priceAudit": {
-        "status": "未取得匹配公开报价；需询价",
-        "checkedAt": "2026-12-14",
+        "excluded": true,
+        "status": "不展示价格",
         "selected": null,
-        "quotes": [],
-        "historical": {
-          "value": null,
-          "source": null
-        },
-        "note": "已检索完整型号；未以其他代际、贴牌、不同相制、配件或未确认套装价格代填。"
+        "quotes": []
       }
     },
     {
@@ -17626,10 +17259,7 @@
         "原始单元格索引": "{\"12.03｜03 Power Supply / Power Supply\":\"H3\",\"12.03｜04 A7°C/W35°C / Normal capacity\":\"H4\",\"12.03｜05 A7°C/W35°C / Heating capacity\":\"H5\",\"12.03｜06 A7°C/W35°C / Power Input\":\"H6\",\"12.03｜07 A7°C/W35°C / COP range\":\"H7\",\"12.03｜08 A2°C/W35°C / Normal capacity\":\"H8\",\"12.03｜09 A2°C/W35°C / Heating capacity\":\"H9\",\"12.03｜10 A2°C/W35°C / Power Input\":\"H10\",\"12.03｜11 A2°C/W35°C / COP range\":\"H11\",\"12.03｜12 A7°C/W55°C / Normal capacity\":\"H12\",\"12.03｜13 A7°C/W55°C / Heating capacity\":\"H13\",\"12.03｜14 A7°C/W55°C / Power Input\":\"H14\",\"12.03｜15 A7°C/W55°C / COP range\":\"H15\",\"12.03｜20 A35°C/W18 °C / Normal capacity\":\"H20\",\"12.03｜21 A35°C/W18 °C / Heating capacity range\":\"H21\",\"12.03｜22 A35°C/W18 °C / Power consumption range\":\"H22\",\"12.03｜23 A35°C/W18 °C / COP range\":\"H23\",\"12.03｜28 Energy Rating / Average climate, W35 °C\":\"H28\",\"12.03｜29 Energy Rating / Average climate, W55 °C\":\"H29\",\"12.03｜38 Electrical Data / Rated current\":\"H38\",\"12.03｜39 Electrical Data / Max current\":\"H39\",\"12.03｜40 Electrical Data / Maximum power consumption\":\"H40\",\"12.03｜41 Noise / Sound pressure at 1m dB(A) (7℃/35℃)\":\"H41\",\"12.03｜42 Noise / Sound pressure at 3m dB(A) (7℃/35℃)\":\"H42\",\"12.03｜43 Noise / Sound power level\":\"H43\",\"12.03｜44 Water Setting Temperature Range / Cooling\":\"H44\",\"12.03｜45 Water Setting Temperature Range / Heating\":\"H45\",\"12.03｜46 Water Setting Temperature Range / DHW\":\"H46\",\"12.03｜47 Operating Air Temperature / Operating Air Temperature\":\"H47\",\"12.03｜48 Flow rate / Flow rate\":\"H48\",\"12.03｜49 Water Pipe In-out Spec. / Water Pipe In-out Spec.\":\"H49\",\"12.03｜50 Refrigerant Circuit / Refrigerant\":\"H50\",\"12.03｜51 Refrigerant Circuit / GWP\":\"H51\",\"12.03｜53 Refrigerant Circuit / Compressor type\":\"H53\",\"12.03｜54 Unit Dimensions / Unit Dimensions\":\"H54\",\"12.03｜55 Packing Dimensions / Packing Dimensions\":\"H55\",\"12.03｜56 Net Weight / Net Weight\":\"H56\",\"12.03｜59 Compressor / Brand\":\"H59\",\"12.03｜60 Condenser / Brand\":\"H60\",\"12.03｜61 Circulation Pump / Brand\":\"H61\",\"12.03｜62 Circulation Pump / Maximum power\":\"H62\",\"12.03｜63 Circulation Pump / Water head\":\"H63\",\"12.03｜64 Bottom heater / Maximum power\":\"H64\",\"12.03｜65 Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product. / Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product.\":\"H65\"}",
         "本轮复核日期": "2026-12-10",
         "官宣复核边界": "12.03为用户内部估算，约8%误差。公开F01等与内部版本不同，不能混成同一套官方参数；该组持续标待核。",
-        "本轮变更说明": "点击型号查看12.10原值、新值、修改理由及资料编号。",
-        "价格币种": "待询价",
-        "价格时点": "2026-12-14检索公开报价；非锁价承诺，以商家确认为准。",
-        "价格口径": "未取得匹配公开报价"
+        "本轮变更说明": "点击型号查看12.10原值、新值、修改理由及资料编号。"
       },
       "audit": {
         "date": "2026-12-10",
@@ -17643,15 +17273,10 @@
       },
       "energyTier": "A+++/A++",
       "priceAudit": {
-        "status": "未取得匹配公开报价；需询价",
-        "checkedAt": "2026-12-14",
+        "excluded": true,
+        "status": "不展示价格",
         "selected": null,
-        "quotes": [],
-        "historical": {
-          "value": null,
-          "source": null
-        },
-        "note": "已检索完整型号；未以其他代际、贴牌、不同相制、配件或未确认套装价格代填。"
+        "quotes": []
       }
     },
     {
@@ -17777,10 +17402,7 @@
         "原始单元格索引": "{\"12.03｜03 Power Supply / Power Supply\":\"I3\",\"12.03｜04 A7°C/W35°C / Normal capacity\":\"I4\",\"12.03｜05 A7°C/W35°C / Heating capacity\":\"I5\",\"12.03｜06 A7°C/W35°C / Power Input\":\"I6\",\"12.03｜07 A7°C/W35°C / COP range\":\"I7\",\"12.03｜08 A2°C/W35°C / Normal capacity\":\"I8\",\"12.03｜09 A2°C/W35°C / Heating capacity\":\"I9\",\"12.03｜10 A2°C/W35°C / Power Input\":\"I10\",\"12.03｜11 A2°C/W35°C / COP range\":\"I11\",\"12.03｜12 A7°C/W55°C / Normal capacity\":\"I12\",\"12.03｜13 A7°C/W55°C / Heating capacity\":\"I13\",\"12.03｜14 A7°C/W55°C / Power Input\":\"I14\",\"12.03｜15 A7°C/W55°C / COP range\":\"I15\",\"12.03｜20 A35°C/W18 °C / Normal capacity\":\"I20\",\"12.03｜21 A35°C/W18 °C / Heating capacity range\":\"I21\",\"12.03｜22 A35°C/W18 °C / Power consumption range\":\"I22\",\"12.03｜23 A35°C/W18 °C / COP range\":\"I23\",\"12.03｜28 Energy Rating / Average climate, W35 °C\":\"I28\",\"12.03｜29 Energy Rating / Average climate, W55 °C\":\"I29\",\"12.03｜38 Electrical Data / Rated current\":\"I38\",\"12.03｜39 Electrical Data / Max current\":\"I39\",\"12.03｜40 Electrical Data / Maximum power consumption\":\"I40\",\"12.03｜41 Noise / Sound pressure at 1m dB(A) (7℃/35℃)\":\"I41\",\"12.03｜42 Noise / Sound pressure at 3m dB(A) (7℃/35℃)\":\"I42\",\"12.03｜43 Noise / Sound power level\":\"I43\",\"12.03｜44 Water Setting Temperature Range / Cooling\":\"I44\",\"12.03｜45 Water Setting Temperature Range / Heating\":\"I45\",\"12.03｜46 Water Setting Temperature Range / DHW\":\"I46\",\"12.03｜47 Operating Air Temperature / Operating Air Temperature\":\"I47\",\"12.03｜48 Flow rate / Flow rate\":\"I48\",\"12.03｜49 Water Pipe In-out Spec. / Water Pipe In-out Spec.\":\"I49\",\"12.03｜50 Refrigerant Circuit / Refrigerant\":\"I50\",\"12.03｜51 Refrigerant Circuit / GWP\":\"I51\",\"12.03｜53 Refrigerant Circuit / Compressor type\":\"I53\",\"12.03｜54 Unit Dimensions / Unit Dimensions\":\"I54\",\"12.03｜55 Packing Dimensions / Packing Dimensions\":\"I55\",\"12.03｜56 Net Weight / Net Weight\":\"I56\",\"12.03｜59 Compressor / Brand\":\"I59\",\"12.03｜60 Condenser / Brand\":\"I60\",\"12.03｜61 Circulation Pump / Brand\":\"I61\",\"12.03｜62 Circulation Pump / Maximum power\":\"I62\",\"12.03｜63 Circulation Pump / Water head\":\"I63\",\"12.03｜64 Bottom heater / Maximum power\":\"I64\",\"12.03｜65 Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product. / Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product.\":\"I65\"}",
         "本轮复核日期": "2026-12-10",
         "官宣复核边界": "12.03为用户内部估算，约8%误差。公开F01等与内部版本不同，不能混成同一套官方参数；该组持续标待核。",
-        "本轮变更说明": "点击型号查看12.10原值、新值、修改理由及资料编号。",
-        "价格币种": "待询价",
-        "价格时点": "2026-12-14检索公开报价；非锁价承诺，以商家确认为准。",
-        "价格口径": "未取得匹配公开报价"
+        "本轮变更说明": "点击型号查看12.10原值、新值、修改理由及资料编号。"
       },
       "audit": {
         "date": "2026-12-10",
@@ -17794,15 +17416,10 @@
       },
       "energyTier": "A+++/A++",
       "priceAudit": {
-        "status": "未取得匹配公开报价；需询价",
-        "checkedAt": "2026-12-14",
+        "excluded": true,
+        "status": "不展示价格",
         "selected": null,
-        "quotes": [],
-        "historical": {
-          "value": null,
-          "source": null
-        },
-        "note": "已检索完整型号；未以其他代际、贴牌、不同相制、配件或未确认套装价格代填。"
+        "quotes": []
       }
     },
     {
@@ -17928,10 +17545,7 @@
         "原始单元格索引": "{\"12.03｜03 Power Supply / Power Supply\":\"J3\",\"12.03｜04 A7°C/W35°C / Normal capacity\":\"J4\",\"12.03｜05 A7°C/W35°C / Heating capacity\":\"J5\",\"12.03｜06 A7°C/W35°C / Power Input\":\"J6\",\"12.03｜07 A7°C/W35°C / COP range\":\"J7\",\"12.03｜08 A2°C/W35°C / Normal capacity\":\"J8\",\"12.03｜09 A2°C/W35°C / Heating capacity\":\"J9\",\"12.03｜10 A2°C/W35°C / Power Input\":\"J10\",\"12.03｜11 A2°C/W35°C / COP range\":\"J11\",\"12.03｜12 A7°C/W55°C / Normal capacity\":\"J12\",\"12.03｜13 A7°C/W55°C / Heating capacity\":\"J13\",\"12.03｜14 A7°C/W55°C / Power Input\":\"J14\",\"12.03｜15 A7°C/W55°C / COP range\":\"J15\",\"12.03｜20 A35°C/W18 °C / Normal capacity\":\"J20\",\"12.03｜21 A35°C/W18 °C / Heating capacity range\":\"J21\",\"12.03｜22 A35°C/W18 °C / Power consumption range\":\"J22\",\"12.03｜23 A35°C/W18 °C / COP range\":\"J23\",\"12.03｜28 Energy Rating / Average climate, W35 °C\":\"J28\",\"12.03｜29 Energy Rating / Average climate, W55 °C\":\"J29\",\"12.03｜38 Electrical Data / Rated current\":\"J38\",\"12.03｜39 Electrical Data / Max current\":\"J39\",\"12.03｜40 Electrical Data / Maximum power consumption\":\"J40\",\"12.03｜41 Noise / Sound pressure at 1m dB(A) (7℃/35℃)\":\"J41\",\"12.03｜42 Noise / Sound pressure at 3m dB(A) (7℃/35℃)\":\"J42\",\"12.03｜43 Noise / Sound power level\":\"J43\",\"12.03｜44 Water Setting Temperature Range / Cooling\":\"J44\",\"12.03｜45 Water Setting Temperature Range / Heating\":\"J45\",\"12.03｜46 Water Setting Temperature Range / DHW\":\"J46\",\"12.03｜47 Operating Air Temperature / Operating Air Temperature\":\"J47\",\"12.03｜48 Flow rate / Flow rate\":\"J48\",\"12.03｜49 Water Pipe In-out Spec. / Water Pipe In-out Spec.\":\"J49\",\"12.03｜50 Refrigerant Circuit / Refrigerant\":\"J50\",\"12.03｜51 Refrigerant Circuit / GWP\":\"J51\",\"12.03｜53 Refrigerant Circuit / Compressor type\":\"J53\",\"12.03｜54 Unit Dimensions / Unit Dimensions\":\"J54\",\"12.03｜55 Packing Dimensions / Packing Dimensions\":\"J55\",\"12.03｜56 Net Weight / Net Weight\":\"J56\",\"12.03｜59 Compressor / Brand\":\"J59\",\"12.03｜60 Condenser / Brand\":\"J60\",\"12.03｜61 Circulation Pump / Brand\":\"J61\",\"12.03｜62 Circulation Pump / Maximum power\":\"J62\",\"12.03｜63 Circulation Pump / Water head\":\"J63\",\"12.03｜64 Bottom heater / Maximum power\":\"J64\",\"12.03｜65 Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product. / Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product.\":\"J65\"}",
         "本轮复核日期": "2026-12-10",
         "官宣复核边界": "12.03为用户内部估算，约8%误差。公开F01等与内部版本不同，不能混成同一套官方参数；该组持续标待核。",
-        "本轮变更说明": "点击型号查看12.10原值、新值、修改理由及资料编号。",
-        "价格币种": "待询价",
-        "价格时点": "2026-12-14检索公开报价；非锁价承诺，以商家确认为准。",
-        "价格口径": "未取得匹配公开报价"
+        "本轮变更说明": "点击型号查看12.10原值、新值、修改理由及资料编号。"
       },
       "audit": {
         "date": "2026-12-10",
@@ -17945,15 +17559,10 @@
       },
       "energyTier": "A+++/A++",
       "priceAudit": {
-        "status": "未取得匹配公开报价；需询价",
-        "checkedAt": "2026-12-14",
+        "excluded": true,
+        "status": "不展示价格",
         "selected": null,
-        "quotes": [],
-        "historical": {
-          "value": null,
-          "source": null
-        },
-        "note": "已检索完整型号；未以其他代际、贴牌、不同相制、配件或未确认套装价格代填。"
+        "quotes": []
       }
     },
     {
