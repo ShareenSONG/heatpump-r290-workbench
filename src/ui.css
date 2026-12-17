@@ -128,3 +128,7 @@ table[aria-label="热泵产品参数总表"] .second{left:40px}.modelcell{gap:8p
 /* Center table headings and data consistently, including numeric columns. */
 table th,table td,table th.num,table td.num,table th button,table td button{text-align:center!important}
 table th button,table td button,.modelcell{justify-content:center}
+#langBtn {white-space:nowrap;color:var(--green);font-weight:600}
+.source-note summary{font-size:12px;cursor:pointer;color:#38684f;margin:5px 0}
+html[lang=en] table[aria-label="热泵产品参数总表"] th button{white-space:normal;line-height:1.2;overflow-wrap:normal}
+html[lang=en] .nav button{white-space:nowrap}
