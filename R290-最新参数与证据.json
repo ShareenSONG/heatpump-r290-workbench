@@ -1,6 +1,6 @@
 {
   "schema": "r290-dashboard-v2",
-  "date": "2026-12-15T02:57:39.745Z",
+  "date": "2026-12-15T13:43:33.479Z",
   "state": {
     "overrides": {},
     "rawEdits": {},
@@ -49,8 +49,8 @@
         1,
         2
       ],
-      "status": "用户指定最新内部估算；约8%误差",
-      "note": "按用户12.03最新参数表更新；原文件注明约8%估算误差，非正式认证值。COP/EER范围单独记录；空白不补造。完整资料作为附件，不扩展主表型号。",
+      "status": "KEYMARK 采暖参数已匹配",
+      "note": "KEYMARK 011-1W1368 · 平均气候。采暖等级沿用内部估算。",
       "photo": "产品图片/iGarden-latest-20261209.png",
       "photo_scope": "用户于2026-12-09确认：现有iGarden全部型号使用此最新统一外观图",
       "shot_source": "F05",
@@ -58,7 +58,7 @@
       "screenshot": "ComputerUse截图/F05-p1.jpg",
       "asset": "F05-p1",
       "photoAsset": "iGarden-latest-20261209",
-      "sourceUrl": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
+      "sourceUrl": "https://www.heatpumpkeymark.com/en/?cHash=cf3ef132a0b0ab7eae0bfc7501703540&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8144&type=109126",
       "cuaFile": "ComputerUse截图/F05-p1.jpg",
       "pdfFile": "PDF/F05_iGarden_1203最新参数完整存档.pdf",
       "energy": {
@@ -92,17 +92,17 @@
         "K": "1350*555*780",
         "L": "1411*560*815",
         "M": 51,
-        "N": null,
-        "O": null,
-        "P": null,
-        "Q": null,
+        "N": 200,
+        "O": 154,
+        "P": 5.08,
+        "Q": 3.93,
         "R": null,
         "S": null,
-        "T": null,
-        "U": null,
+        "T": 4.9,
+        "U": 3.25,
         "V": null,
         "W": null,
-        "X": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
+        "X": "https://www.heatpumpkeymark.com/en/?cHash=cf3ef132a0b0ab7eae0bfc7501703540&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8144&type=109126",
         "Y": null,
         "Z": null
       },
@@ -157,23 +157,38 @@
         "A7/W35 COP范围（内部估算）": "4.13~7.00",
         "A7/W55 COP范围（内部估算）": "2.25~4.15",
         "A35/W18 EER范围（内部估算）": "2.21~4.33",
-        "SCOP说明": "12.03表中SCOP空白，不沿用旧值或补造。",
-        "ηs说明": "由当前SCOP按原表公式(SCOP/2.5−0.03)×100推算，非厂家实测值。",
+        "SCOP说明": "EN 14825 平均气候，低温 / 中温",
+        "ηs说明": "采用认证报告直接值",
         "完整资料": "F05附件保留X7、X6 OEM、X5和内机全部资料，主表仅更新现有12款。",
         "原始单元格索引": "{\"12.03｜03 Power Supply / Power Supply\":\"E3\",\"12.03｜04 A7°C/W35°C / Normal capacity\":\"E4\",\"12.03｜05 A7°C/W35°C / Heating capacity\":\"E5\",\"12.03｜06 A7°C/W35°C / Power Input\":\"E6\",\"12.03｜07 A7°C/W35°C / COP range\":\"E7\",\"12.03｜08 A2°C/W35°C / Normal capacity\":\"E8\",\"12.03｜09 A2°C/W35°C / Heating capacity\":\"E9\",\"12.03｜10 A2°C/W35°C / Power Input\":\"E10\",\"12.03｜11 A2°C/W35°C / COP range\":\"E11\",\"12.03｜12 A7°C/W55°C / Normal capacity\":\"E12\",\"12.03｜13 A7°C/W55°C / Heating capacity\":\"E13\",\"12.03｜14 A7°C/W55°C / Power Input\":\"E14\",\"12.03｜15 A7°C/W55°C / COP range\":\"E15\",\"12.03｜20 A35°C/W18 °C / Normal capacity\":\"E20\",\"12.03｜21 A35°C/W18 °C / Cooling capacity\":\"E21\",\"12.03｜22 A35°C/W18 °C / Power Input\":\"E22\",\"12.03｜23 A35°C/W18 °C / EER range\":\"E23\",\"12.03｜28 Energy Rating / Average climate, W35 °C\":\"E28\",\"12.03｜29 Energy Rating / Average climate, W55 °C\":\"E29\",\"12.03｜38 Electrical Data / Max input current\":\"E38\",\"12.03｜39 Electrical Data / Maximum power\":\"E39\",\"12.03｜40 Noise / Sound pressure at 1m dB(A) (7℃/35℃)\":\"E40\",\"12.03｜41 Noise / Sound pressure at 3m dB(A) (7℃/35℃)\":\"E41\",\"12.03｜42 Noise / Sound power level\":\"E42\",\"12.03｜43 Water Setting Temperature Range / Cooling\":\"E43\",\"12.03｜44 Water Setting Temperature Range / Heating\":\"E44\",\"12.03｜45 Water Setting Temperature Range / DHW\":\"E45\",\"12.03｜46 Operating Air Temperature / Operating Air Temperature\":\"E46\",\"12.03｜47 Flow rate / Flow rate\":\"E47\",\"12.03｜48 Water Pipe In-out Spec. / Water Pipe In-out Spec.\":\"E48\",\"12.03｜49 Refrigerant Circuit / Refrigerant\":\"E49\",\"12.03｜50 Refrigerant Circuit / GWP\":\"E50\",\"12.03｜51 Refrigerant Circuit / Refrigerant R-290\":\"E51\",\"12.03｜52 Refrigerant Circuit / Compressor type\":\"E52\",\"12.03｜53 Unit Dimensions / Unit Dimensions\":\"E53\",\"12.03｜54 Packing Dimensions / Packing Dimensions\":\"E54\",\"12.03｜55 Net Weight / Net Weight\":\"E55\",\"12.03｜56 Gross Weight / Gross Weight\":\"E56\",\"12.03｜57 CO2 Equivalent (tonnes) / CO2 Equivalent (tonnes)\":\"E57\",\"12.03｜58 Compressor / Brand\":\"E58\",\"12.03｜59 Condenser / Brand\":\"E59\",\"12.03｜60 Circulation Pump / Brand\":\"E60\",\"12.03｜61 Circulation Pump / Maximum power\":\"E61\",\"12.03｜62 Circulation Pump / Water head\":\"E62\",\"12.03｜63 Bottom heater / Maximum power\":\"E63\",\"12.03｜64 Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product. / Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product.\":\"E64\"}",
         "本轮复核日期": "2026-12-10",
         "官宣复核边界": "12.03为用户内部估算，约8%误差。公开F01等与内部版本不同，不能混成同一套官方参数；该组持续标待核。",
-        "本轮变更说明": "点击型号查看12.10原值、新值、修改理由及资料编号。"
+        "本轮变更说明": "点击型号查看12.10原值、新值、修改理由及资料编号。",
+        "内部估算表": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
+        "KEYMARK": "https://www.heatpumpkeymark.com/en/?cHash=cf3ef132a0b0ab7eae0bfc7501703540&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8144&type=109126",
+        "制热量 kW（EN 14511，低温 / 中温）": "8 / 7",
+        "输入功率 kW（低温 / 中温）": "1.63 / 2.15",
+        "额定功率 Prated kW": "8.04 / 6.83",
+        "认证 R290 充注量 kg": 1,
+        "认证说明": "KEYMARK 011-1W1368 · 平均气候。采暖等级沿用内部估算。"
       },
       "audit": {
-        "date": "2026-12-10",
-        "status": "内部估算待官宣",
+        "date": "2026-12-15",
+        "status": "采暖认证已匹配",
         "sources": [
           "F05",
           "F01"
         ],
-        "note": "用户指定12.03内部资料保留；官网未取得同版本全部字段，不声称官宣已确认。",
-        "changedFields": []
+        "note": "KEYMARK 011-1W1368 · 平均气候。采暖等级沿用内部估算。",
+        "changedFields": [
+          "N",
+          "O",
+          "P",
+          "Q",
+          "T",
+          "U",
+          "X"
+        ]
       },
       "energyTier": "A+++/A+++",
       "priceAudit": {
@@ -181,6 +196,72 @@
         "status": "不展示价格",
         "selected": null,
         "quotes": []
+      },
+      "keymark": {
+        "id": "011-1W1368",
+        "url": "https://www.heatpumpkeymark.com/en/?cHash=cf3ef132a0b0ab7eae0bfc7501703540&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8144&type=109126",
+        "date": "12.10.2026",
+        "phase": "1x230V 50Hz",
+        "M": 51,
+        "eta": [
+          200,
+          154
+        ],
+        "scop": [
+          5.08,
+          3.93
+        ],
+        "cop": [
+          4.9,
+          3.25
+        ],
+        "heat": [
+          8,
+          7
+        ],
+        "input": [
+          1.63,
+          2.15
+        ],
+        "rated": [
+          8.04,
+          6.83
+        ],
+        "kg": 1
+      },
+      "fieldSources": {
+        "M": {
+          "source": "https://www.heatpumpkeymark.com/en/?cHash=cf3ef132a0b0ab7eae0bfc7501703540&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8144&type=109126",
+          "reason": "KEYMARK 011-1W1368 · 平均气候。采暖等级沿用内部估算。"
+        },
+        "N": {
+          "source": "https://www.heatpumpkeymark.com/en/?cHash=cf3ef132a0b0ab7eae0bfc7501703540&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8144&type=109126",
+          "reason": "KEYMARK 011-1W1368 · 平均气候。采暖等级沿用内部估算。"
+        },
+        "O": {
+          "source": "https://www.heatpumpkeymark.com/en/?cHash=cf3ef132a0b0ab7eae0bfc7501703540&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8144&type=109126",
+          "reason": "KEYMARK 011-1W1368 · 平均气候。采暖等级沿用内部估算。"
+        },
+        "P": {
+          "source": "https://www.heatpumpkeymark.com/en/?cHash=cf3ef132a0b0ab7eae0bfc7501703540&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8144&type=109126",
+          "reason": "KEYMARK 011-1W1368 · 平均气候。采暖等级沿用内部估算。"
+        },
+        "Q": {
+          "source": "https://www.heatpumpkeymark.com/en/?cHash=cf3ef132a0b0ab7eae0bfc7501703540&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8144&type=109126",
+          "reason": "KEYMARK 011-1W1368 · 平均气候。采暖等级沿用内部估算。"
+        },
+        "T": {
+          "source": "https://www.heatpumpkeymark.com/en/?cHash=cf3ef132a0b0ab7eae0bfc7501703540&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8144&type=109126",
+          "reason": "KEYMARK 011-1W1368 · 平均气候。采暖等级沿用内部估算。"
+        },
+        "U": {
+          "source": "https://www.heatpumpkeymark.com/en/?cHash=cf3ef132a0b0ab7eae0bfc7501703540&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8144&type=109126",
+          "reason": "KEYMARK 011-1W1368 · 平均气候。采暖等级沿用内部估算。"
+        },
+        "X": {
+          "source": "https://www.heatpumpkeymark.com/en/?cHash=cf3ef132a0b0ab7eae0bfc7501703540&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8144&type=109126",
+          "reason": "KEYMARK 011-1W1368 · 平均气候。采暖等级沿用内部估算。"
+        }
       }
     },
     {
@@ -195,8 +276,8 @@
         1,
         2
       ],
-      "status": "用户指定最新内部估算；约8%误差",
-      "note": "按用户12.03最新参数表更新；原文件注明约8%估算误差，非正式认证值。COP/EER范围单独记录；空白不补造。完整资料作为附件，不扩展主表型号。",
+      "status": "KEYMARK 采暖参数已匹配",
+      "note": "KEYMARK 011-1W1245 · 平均气候。采暖等级沿用内部估算。",
       "photo": "产品图片/iGarden-latest-20261209.png",
       "photo_scope": "用户于2026-12-09确认：现有iGarden全部型号使用此最新统一外观图",
       "shot_source": "F05",
@@ -204,7 +285,7 @@
       "screenshot": "ComputerUse截图/F05-p1.jpg",
       "asset": "F05-p1",
       "photoAsset": "iGarden-latest-20261209",
-      "sourceUrl": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
+      "sourceUrl": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=801d18f845937301e77599b02d994ac5&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7799",
       "cuaFile": "ComputerUse截图/F05-p1.jpg",
       "pdfFile": "PDF/F05_iGarden_1203最新参数完整存档.pdf",
       "energy": {
@@ -238,17 +319,17 @@
         "K": "1430*525*1096",
         "L": "1495*555*1130",
         "M": 51,
-        "N": 210.20000000000005,
-        "O": 157,
-        "P": 5.33,
-        "Q": 4,
+        "N": 205,
+        "O": 154,
+        "P": 5.19,
+        "Q": 3.91,
         "R": null,
         "S": null,
-        "T": null,
-        "U": null,
+        "T": 5.19,
+        "U": 3.19,
         "V": null,
         "W": null,
-        "X": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
+        "X": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=801d18f845937301e77599b02d994ac5&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7799",
         "Y": null,
         "Z": null
       },
@@ -307,23 +388,38 @@
         "A7/W35 COP范围（内部估算）": "4.11~7.00",
         "A7/W55 COP范围（内部估算）": "2.15~4.03",
         "A35/W18 EER范围（内部估算）": "2.10~4.21",
-        "SCOP说明": "采用用户指定12.03表中SCOP；内部估算，未视为认证测试值。",
-        "ηs说明": "由当前SCOP按原表公式(SCOP/2.5−0.03)×100推算，非厂家实测值。",
+        "SCOP说明": "EN 14825 平均气候，低温 / 中温",
+        "ηs说明": "采用认证报告直接值",
         "完整资料": "F05附件保留X7、X6 OEM、X5和内机全部资料，主表仅更新现有12款。",
         "原始单元格索引": "{\"12.03｜03 Power Supply / Power Supply\":\"F3\",\"12.03｜04 A7°C/W35°C / Normal capacity\":\"F4\",\"12.03｜05 A7°C/W35°C / Heating capacity\":\"F5\",\"12.03｜06 A7°C/W35°C / Power Input\":\"F6\",\"12.03｜07 A7°C/W35°C / COP range\":\"F7\",\"12.03｜08 A2°C/W35°C / Normal capacity\":\"F8\",\"12.03｜09 A2°C/W35°C / Heating capacity\":\"F9\",\"12.03｜10 A2°C/W35°C / Power Input\":\"F10\",\"12.03｜11 A2°C/W35°C / COP range\":\"F11\",\"12.03｜12 A7°C/W55°C / Normal capacity\":\"F12\",\"12.03｜13 A7°C/W55°C / Heating capacity\":\"F13\",\"12.03｜14 A7°C/W55°C / Power Input\":\"F14\",\"12.03｜15 A7°C/W55°C / COP range\":\"F15\",\"12.03｜20 A35°C/W18 °C / Normal capacity\":\"F20\",\"12.03｜21 A35°C/W18 °C / Cooling capacity\":\"F21\",\"12.03｜22 A35°C/W18 °C / Power Input\":\"F22\",\"12.03｜23 A35°C/W18 °C / EER range\":\"F23\",\"12.03｜28 Energy Rating / Average climate, W35 °C\":\"F28\",\"12.03｜29 Energy Rating / Average climate, W55 °C\":\"F29\",\"12.03｜30 SCOP / Average climate, W35 °C\":\"F30\",\"12.03｜31 SCOP / Average climate, W55 °C\":\"F31\",\"12.03｜32 SCOP / Warmer climate, W35 °C\":\"F32\",\"12.03｜33 SCOP / Warmer climate, W55 °C\":\"F33\",\"12.03｜38 Electrical Data / Max input current\":\"F38\",\"12.03｜39 Electrical Data / Maximum power\":\"F39\",\"12.03｜40 Noise / Sound pressure at 1m dB(A) (7℃/35℃)\":\"F40\",\"12.03｜41 Noise / Sound pressure at 3m dB(A) (7℃/35℃)\":\"F41\",\"12.03｜42 Noise / Sound power level\":\"F42\",\"12.03｜43 Water Setting Temperature Range / Cooling\":\"F43\",\"12.03｜44 Water Setting Temperature Range / Heating\":\"F44\",\"12.03｜45 Water Setting Temperature Range / DHW\":\"F45\",\"12.03｜46 Operating Air Temperature / Operating Air Temperature\":\"F46\",\"12.03｜47 Flow rate / Flow rate\":\"F47\",\"12.03｜48 Water Pipe In-out Spec. / Water Pipe In-out Spec.\":\"F48\",\"12.03｜49 Refrigerant Circuit / Refrigerant\":\"F49\",\"12.03｜50 Refrigerant Circuit / GWP\":\"F50\",\"12.03｜51 Refrigerant Circuit / Refrigerant R-290\":\"F51\",\"12.03｜52 Refrigerant Circuit / Compressor type\":\"F52\",\"12.03｜53 Unit Dimensions / Unit Dimensions\":\"F53\",\"12.03｜54 Packing Dimensions / Packing Dimensions\":\"F54\",\"12.03｜55 Net Weight / Net Weight\":\"F55\",\"12.03｜56 Gross Weight / Gross Weight\":\"F56\",\"12.03｜57 CO2 Equivalent (tonnes) / CO2 Equivalent (tonnes)\":\"F57\",\"12.03｜58 Compressor / Brand\":\"F58\",\"12.03｜59 Condenser / Brand\":\"F59\",\"12.03｜60 Circulation Pump / Brand\":\"F60\",\"12.03｜61 Circulation Pump / Maximum power\":\"F61\",\"12.03｜62 Circulation Pump / Water head\":\"F62\",\"12.03｜63 Bottom heater / Maximum power\":\"F63\",\"12.03｜64 Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product. / Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product.\":\"F64\"}",
         "本轮复核日期": "2026-12-10",
         "官宣复核边界": "12.03为用户内部估算，约8%误差。公开F01等与内部版本不同，不能混成同一套官方参数；该组持续标待核。",
-        "本轮变更说明": "点击型号查看12.10原值、新值、修改理由及资料编号。"
+        "本轮变更说明": "点击型号查看12.10原值、新值、修改理由及资料编号。",
+        "内部估算表": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
+        "KEYMARK": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=801d18f845937301e77599b02d994ac5&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7799",
+        "制热量 kW（EN 14511，低温 / 中温）": "10.69 / 9.6",
+        "输入功率 kW（低温 / 中温）": "2.06 / 3",
+        "额定功率 Prated kW": "10.69 / 9.6",
+        "认证 R290 充注量 kg": 1.3,
+        "认证说明": "KEYMARK 011-1W1245 · 平均气候。采暖等级沿用内部估算。"
       },
       "audit": {
-        "date": "2026-12-10",
-        "status": "内部估算待官宣",
+        "date": "2026-12-15",
+        "status": "采暖认证已匹配",
         "sources": [
           "F05",
           "F01"
         ],
-        "note": "用户指定12.03内部资料保留；官网未取得同版本全部字段，不声称官宣已确认。",
-        "changedFields": []
+        "note": "KEYMARK 011-1W1245 · 平均气候。采暖等级沿用内部估算。",
+        "changedFields": [
+          "N",
+          "O",
+          "P",
+          "Q",
+          "T",
+          "U",
+          "X"
+        ]
       },
       "energyTier": "A+++/A+++",
       "priceAudit": {
@@ -331,6 +427,72 @@
         "status": "不展示价格",
         "selected": null,
         "quotes": []
+      },
+      "keymark": {
+        "id": "011-1W1245",
+        "url": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=801d18f845937301e77599b02d994ac5&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7799",
+        "date": "14.04.2026",
+        "phase": "1x230V 50Hz",
+        "M": 51,
+        "eta": [
+          205,
+          154
+        ],
+        "scop": [
+          5.19,
+          3.91
+        ],
+        "cop": [
+          5.19,
+          3.19
+        ],
+        "heat": [
+          10.69,
+          9.6
+        ],
+        "input": [
+          2.06,
+          3
+        ],
+        "rated": [
+          10.69,
+          9.6
+        ],
+        "kg": 1.3
+      },
+      "fieldSources": {
+        "M": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=801d18f845937301e77599b02d994ac5&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7799",
+          "reason": "KEYMARK 011-1W1245 · 平均气候。采暖等级沿用内部估算。"
+        },
+        "N": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=801d18f845937301e77599b02d994ac5&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7799",
+          "reason": "KEYMARK 011-1W1245 · 平均气候。采暖等级沿用内部估算。"
+        },
+        "O": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=801d18f845937301e77599b02d994ac5&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7799",
+          "reason": "KEYMARK 011-1W1245 · 平均气候。采暖等级沿用内部估算。"
+        },
+        "P": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=801d18f845937301e77599b02d994ac5&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7799",
+          "reason": "KEYMARK 011-1W1245 · 平均气候。采暖等级沿用内部估算。"
+        },
+        "Q": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=801d18f845937301e77599b02d994ac5&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7799",
+          "reason": "KEYMARK 011-1W1245 · 平均气候。采暖等级沿用内部估算。"
+        },
+        "T": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=801d18f845937301e77599b02d994ac5&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7799",
+          "reason": "KEYMARK 011-1W1245 · 平均气候。采暖等级沿用内部估算。"
+        },
+        "U": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=801d18f845937301e77599b02d994ac5&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7799",
+          "reason": "KEYMARK 011-1W1245 · 平均气候。采暖等级沿用内部估算。"
+        },
+        "X": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=801d18f845937301e77599b02d994ac5&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7799",
+          "reason": "KEYMARK 011-1W1245 · 平均气候。采暖等级沿用内部估算。"
+        }
       }
     },
     {
@@ -345,8 +507,8 @@
         1,
         2
       ],
-      "status": "用户指定最新内部估算；约8%误差",
-      "note": "按用户12.03最新参数表更新；原文件注明约8%估算误差，非正式认证值。COP/EER范围单独记录；空白不补造。完整资料作为附件，不扩展主表型号。",
+      "status": "KEYMARK 采暖参数已匹配",
+      "note": "KEYMARK 011-1W1318 · 平均气候。采暖等级沿用内部估算。",
       "photo": "产品图片/iGarden-latest-20261209.png",
       "photo_scope": "用户于2026-12-09确认：现有iGarden全部型号使用此最新统一外观图",
       "shot_source": "F05",
@@ -354,7 +516,7 @@
       "screenshot": "ComputerUse截图/F05-p1.jpg",
       "asset": "F05-p1",
       "photoAsset": "iGarden-latest-20261209",
-      "sourceUrl": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
+      "sourceUrl": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=c6e76be95915d4b8417929ce81f575d0&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7876",
       "cuaFile": "ComputerUse截图/F05-p1.jpg",
       "pdfFile": "PDF/F05_iGarden_1203最新参数完整存档.pdf",
       "energy": {
@@ -388,17 +550,17 @@
         "K": "1430*525*1096",
         "L": "1495*555*1130",
         "M": 52,
-        "N": 213.00000000000003,
+        "N": 213,
         "O": 161,
-        "P": 5.4,
+        "P": 5.41,
         "Q": 4.1,
         "R": null,
         "S": null,
-        "T": null,
-        "U": null,
+        "T": 4.72,
+        "U": 3.17,
         "V": null,
         "W": null,
-        "X": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
+        "X": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=c6e76be95915d4b8417929ce81f575d0&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7876",
         "Y": null,
         "Z": null
       },
@@ -455,23 +617,35 @@
         "A7/W35 COP范围（内部估算）": "4.09~6.57",
         "A7/W55 COP范围（内部估算）": "2.04~4.01",
         "A35/W18 EER范围（内部估算）": "2.01~4.16",
-        "SCOP说明": "采用用户指定12.03表中SCOP；内部估算，未视为认证测试值。",
-        "ηs说明": "由当前SCOP按原表公式(SCOP/2.5−0.03)×100推算，非厂家实测值。",
+        "SCOP说明": "EN 14825 平均气候，低温 / 中温",
+        "ηs说明": "采用认证报告直接值",
         "完整资料": "F05附件保留X7、X6 OEM、X5和内机全部资料，主表仅更新现有12款。",
         "原始单元格索引": "{\"12.03｜03 Power Supply / Power Supply\":\"G3\",\"12.03｜04 A7°C/W35°C / Normal capacity\":\"G4\",\"12.03｜05 A7°C/W35°C / Heating capacity\":\"G5\",\"12.03｜06 A7°C/W35°C / Power Input\":\"G6\",\"12.03｜07 A7°C/W35°C / COP range\":\"G7\",\"12.03｜08 A2°C/W35°C / Normal capacity\":\"G8\",\"12.03｜09 A2°C/W35°C / Heating capacity\":\"G9\",\"12.03｜10 A2°C/W35°C / Power Input\":\"G10\",\"12.03｜11 A2°C/W35°C / COP range\":\"G11\",\"12.03｜12 A7°C/W55°C / Normal capacity\":\"G12\",\"12.03｜13 A7°C/W55°C / Heating capacity\":\"G13\",\"12.03｜14 A7°C/W55°C / Power Input\":\"G14\",\"12.03｜15 A7°C/W55°C / COP range\":\"G15\",\"12.03｜20 A35°C/W18 °C / Normal capacity\":\"G20\",\"12.03｜21 A35°C/W18 °C / Cooling capacity\":\"G21\",\"12.03｜22 A35°C/W18 °C / Power Input\":\"G22\",\"12.03｜23 A35°C/W18 °C / EER range\":\"G23\",\"12.03｜28 Energy Rating / Average climate, W35 °C\":\"G28\",\"12.03｜29 Energy Rating / Average climate, W55 °C\":\"G29\",\"12.03｜30 SCOP / Average climate, W35 °C\":\"G30\",\"12.03｜31 SCOP / Average climate, W55 °C\":\"G31\",\"12.03｜38 Electrical Data / Max input current\":\"G38\",\"12.03｜39 Electrical Data / Maximum power\":\"G39\",\"12.03｜40 Noise / Sound pressure at 1m dB(A) (7℃/35℃)\":\"G40\",\"12.03｜41 Noise / Sound pressure at 3m dB(A) (7℃/35℃)\":\"G41\",\"12.03｜42 Noise / Sound power level\":\"G42\",\"12.03｜43 Water Setting Temperature Range / Cooling\":\"G43\",\"12.03｜44 Water Setting Temperature Range / Heating\":\"G44\",\"12.03｜45 Water Setting Temperature Range / DHW\":\"G45\",\"12.03｜46 Operating Air Temperature / Operating Air Temperature\":\"G46\",\"12.03｜47 Flow rate / Flow rate\":\"G47\",\"12.03｜48 Water Pipe In-out Spec. / Water Pipe In-out Spec.\":\"G48\",\"12.03｜49 Refrigerant Circuit / Refrigerant\":\"G49\",\"12.03｜50 Refrigerant Circuit / GWP\":\"G50\",\"12.03｜51 Refrigerant Circuit / Refrigerant R-290\":\"G51\",\"12.03｜52 Refrigerant Circuit / Compressor type\":\"G52\",\"12.03｜53 Unit Dimensions / Unit Dimensions\":\"G53\",\"12.03｜54 Packing Dimensions / Packing Dimensions\":\"G54\",\"12.03｜55 Net Weight / Net Weight\":\"G55\",\"12.03｜56 Gross Weight / Gross Weight\":\"G56\",\"12.03｜57 CO2 Equivalent (tonnes) / CO2 Equivalent (tonnes)\":\"G57\",\"12.03｜58 Compressor / Brand\":\"G58\",\"12.03｜59 Condenser / Brand\":\"G59\",\"12.03｜60 Circulation Pump / Brand\":\"G60\",\"12.03｜61 Circulation Pump / Maximum power\":\"G61\",\"12.03｜62 Circulation Pump / Water head\":\"G62\",\"12.03｜63 Bottom heater / Maximum power\":\"G63\",\"12.03｜64 Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product. / Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product.\":\"G64\"}",
         "本轮复核日期": "2026-12-10",
         "官宣复核边界": "12.03为用户内部估算，约8%误差。公开F01等与内部版本不同，不能混成同一套官方参数；该组持续标待核。",
-        "本轮变更说明": "点击型号查看12.10原值、新值、修改理由及资料编号。"
+        "本轮变更说明": "点击型号查看12.10原值、新值、修改理由及资料编号。",
+        "内部估算表": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
+        "KEYMARK": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=c6e76be95915d4b8417929ce81f575d0&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7876",
+        "制热量 kW（EN 14511，低温 / 中温）": "13.05 / 12.57",
+        "输入功率 kW（低温 / 中温）": "2.76 / 3.96",
+        "额定功率 Prated kW": "12.87 / 10.94",
+        "认证 R290 充注量 kg": 1.4,
+        "认证说明": "KEYMARK 011-1W1318 · 平均气候。采暖等级沿用内部估算。"
       },
       "audit": {
-        "date": "2026-12-10",
-        "status": "内部估算待官宣",
+        "date": "2026-12-15",
+        "status": "采暖认证已匹配",
         "sources": [
           "F05",
           "F01"
         ],
-        "note": "用户指定12.03内部资料保留；官网未取得同版本全部字段，不声称官宣已确认。",
-        "changedFields": []
+        "note": "KEYMARK 011-1W1318 · 平均气候。采暖等级沿用内部估算。",
+        "changedFields": [
+          "P",
+          "T",
+          "U",
+          "X"
+        ]
       },
       "energyTier": "A+++/A+++",
       "priceAudit": {
@@ -479,6 +653,72 @@
         "status": "不展示价格",
         "selected": null,
         "quotes": []
+      },
+      "keymark": {
+        "id": "011-1W1318",
+        "url": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=c6e76be95915d4b8417929ce81f575d0&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7876",
+        "date": "28.07.2026",
+        "phase": "1x230V 50Hz",
+        "M": 52,
+        "eta": [
+          213,
+          161
+        ],
+        "scop": [
+          5.41,
+          4.1
+        ],
+        "cop": [
+          4.72,
+          3.17
+        ],
+        "heat": [
+          13.05,
+          12.57
+        ],
+        "input": [
+          2.76,
+          3.96
+        ],
+        "rated": [
+          12.87,
+          10.94
+        ],
+        "kg": 1.4
+      },
+      "fieldSources": {
+        "M": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=c6e76be95915d4b8417929ce81f575d0&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7876",
+          "reason": "KEYMARK 011-1W1318 · 平均气候。采暖等级沿用内部估算。"
+        },
+        "N": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=c6e76be95915d4b8417929ce81f575d0&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7876",
+          "reason": "KEYMARK 011-1W1318 · 平均气候。采暖等级沿用内部估算。"
+        },
+        "O": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=c6e76be95915d4b8417929ce81f575d0&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7876",
+          "reason": "KEYMARK 011-1W1318 · 平均气候。采暖等级沿用内部估算。"
+        },
+        "P": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=c6e76be95915d4b8417929ce81f575d0&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7876",
+          "reason": "KEYMARK 011-1W1318 · 平均气候。采暖等级沿用内部估算。"
+        },
+        "Q": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=c6e76be95915d4b8417929ce81f575d0&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7876",
+          "reason": "KEYMARK 011-1W1318 · 平均气候。采暖等级沿用内部估算。"
+        },
+        "T": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=c6e76be95915d4b8417929ce81f575d0&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7876",
+          "reason": "KEYMARK 011-1W1318 · 平均气候。采暖等级沿用内部估算。"
+        },
+        "U": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=c6e76be95915d4b8417929ce81f575d0&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7876",
+          "reason": "KEYMARK 011-1W1318 · 平均气候。采暖等级沿用内部估算。"
+        },
+        "X": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=c6e76be95915d4b8417929ce81f575d0&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7876",
+          "reason": "KEYMARK 011-1W1318 · 平均气候。采暖等级沿用内部估算。"
+        }
       }
     },
     {
@@ -493,8 +733,8 @@
         1,
         2
       ],
-      "status": "用户指定最新内部估算；约8%误差",
-      "note": "按用户12.03最新参数表更新；原文件注明约8%估算误差，非正式认证值。COP/EER范围单独记录；空白不补造。完整资料作为附件，不扩展主表型号。",
+      "status": "KEYMARK 采暖参数已匹配",
+      "note": "KEYMARK 011-1W1377 · 平均气候。采暖等级沿用内部估算。COP 采用证书列值，反算差异待核实。低温点 16.12 ÷ 3.26 ≈ 4.94，证书列 5.07。中温点 15.22 ÷ 4.72 ≈ 3.22，证书列 3.24。",
       "photo": "产品图片/iGarden-latest-20261209.png",
       "photo_scope": "用户于2026-12-09确认：现有iGarden全部型号使用此最新统一外观图",
       "shot_source": "F05",
@@ -502,7 +742,7 @@
       "screenshot": "ComputerUse截图/F05-p1.jpg",
       "asset": "F05-p1",
       "photoAsset": "iGarden-latest-20261209",
-      "sourceUrl": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
+      "sourceUrl": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=1d30873e46b5e7df82983f6ffdda8cf8&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8171",
       "cuaFile": "ComputerUse截图/F05-p1.jpg",
       "pdfFile": "PDF/F05_iGarden_1203最新参数完整存档.pdf",
       "energy": {
@@ -535,18 +775,18 @@
         "J": 214,
         "K": "1350*555*1450",
         "L": "1411*560*1487",
-        "M": 55,
-        "N": 204.20000000000002,
-        "O": 156.20000000000002,
+        "M": 54,
+        "N": 204,
+        "O": 156,
         "P": 5.18,
         "Q": 3.98,
         "R": null,
         "S": null,
-        "T": null,
-        "U": null,
+        "T": 5.07,
+        "U": 3.24,
         "V": null,
         "W": null,
-        "X": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
+        "X": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=1d30873e46b5e7df82983f6ffdda8cf8&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8171",
         "Y": null,
         "Z": null
       },
@@ -603,23 +843,37 @@
         "A7/W35 COP范围（内部估算）": "4.01~6.32",
         "A7/W55 COP范围（内部估算）": "2.02~3.97",
         "A35/W18 EER范围（内部估算）": "2.08~4.14",
-        "SCOP说明": "采用用户指定12.03表中SCOP；内部估算，未视为认证测试值。",
-        "ηs说明": "由当前SCOP按原表公式(SCOP/2.5−0.03)×100推算，非厂家实测值。",
+        "SCOP说明": "EN 14825 平均气候，低温 / 中温",
+        "ηs说明": "采用认证报告直接值",
         "完整资料": "F05附件保留X7、X6 OEM、X5和内机全部资料，主表仅更新现有12款。",
         "原始单元格索引": "{\"12.03｜03 Power Supply / Power Supply\":\"H3\",\"12.03｜04 A7°C/W35°C / Normal capacity\":\"H4\",\"12.03｜05 A7°C/W35°C / Heating capacity\":\"H5\",\"12.03｜06 A7°C/W35°C / Power Input\":\"H6\",\"12.03｜07 A7°C/W35°C / COP range\":\"H7\",\"12.03｜08 A2°C/W35°C / Normal capacity\":\"H8\",\"12.03｜09 A2°C/W35°C / Heating capacity\":\"H9\",\"12.03｜10 A2°C/W35°C / Power Input\":\"H10\",\"12.03｜11 A2°C/W35°C / COP range\":\"H11\",\"12.03｜12 A7°C/W55°C / Normal capacity\":\"H12\",\"12.03｜13 A7°C/W55°C / Heating capacity\":\"H13\",\"12.03｜14 A7°C/W55°C / Power Input\":\"H14\",\"12.03｜15 A7°C/W55°C / COP range\":\"H15\",\"12.03｜20 A35°C/W18 °C / Normal capacity\":\"H20\",\"12.03｜21 A35°C/W18 °C / Cooling capacity\":\"H21\",\"12.03｜22 A35°C/W18 °C / Power Input\":\"H22\",\"12.03｜23 A35°C/W18 °C / EER range\":\"H23\",\"12.03｜28 Energy Rating / Average climate, W35 °C\":\"H28\",\"12.03｜29 Energy Rating / Average climate, W55 °C\":\"H29\",\"12.03｜30 SCOP / Average climate, W35 °C\":\"H30\",\"12.03｜31 SCOP / Average climate, W55 °C\":\"H31\",\"12.03｜38 Electrical Data / Max input current\":\"H38\",\"12.03｜39 Electrical Data / Maximum power\":\"H39\",\"12.03｜40 Noise / Sound pressure at 1m dB(A) (7℃/35℃)\":\"H40\",\"12.03｜41 Noise / Sound pressure at 3m dB(A) (7℃/35℃)\":\"H41\",\"12.03｜42 Noise / Sound power level\":\"H42\",\"12.03｜43 Water Setting Temperature Range / Cooling\":\"H43\",\"12.03｜44 Water Setting Temperature Range / Heating\":\"H44\",\"12.03｜45 Water Setting Temperature Range / DHW\":\"H45\",\"12.03｜46 Operating Air Temperature / Operating Air Temperature\":\"H46\",\"12.03｜47 Flow rate / Flow rate\":\"H47\",\"12.03｜48 Water Pipe In-out Spec. / Water Pipe In-out Spec.\":\"H48\",\"12.03｜49 Refrigerant Circuit / Refrigerant\":\"H49\",\"12.03｜50 Refrigerant Circuit / GWP\":\"H50\",\"12.03｜51 Refrigerant Circuit / Refrigerant R-290\":\"H51\",\"12.03｜52 Refrigerant Circuit / Compressor type\":\"H52\",\"12.03｜53 Unit Dimensions / Unit Dimensions\":\"H53\",\"12.03｜54 Packing Dimensions / Packing Dimensions\":\"H54\",\"12.03｜55 Net Weight / Net Weight\":\"H55\",\"12.03｜56 Gross Weight / Gross Weight\":\"H56\",\"12.03｜57 CO2 Equivalent (tonnes) / CO2 Equivalent (tonnes)\":\"H57\",\"12.03｜58 Compressor / Brand\":\"H58\",\"12.03｜59 Condenser / Brand\":\"H59\",\"12.03｜60 Circulation Pump / Brand\":\"H60\",\"12.03｜61 Circulation Pump / Maximum power\":\"H61\",\"12.03｜62 Circulation Pump / Water head\":\"H62\",\"12.03｜63 Bottom heater / Maximum power\":\"H63\",\"12.03｜64 Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product. / Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product.\":\"H64\"}",
         "本轮复核日期": "2026-12-10",
         "官宣复核边界": "12.03为用户内部估算，约8%误差。公开F01等与内部版本不同，不能混成同一套官方参数；该组持续标待核。",
-        "本轮变更说明": "点击型号查看12.10原值、新值、修改理由及资料编号。"
+        "本轮变更说明": "点击型号查看12.10原值、新值、修改理由及资料编号。",
+        "内部估算表": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
+        "KEYMARK": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=1d30873e46b5e7df82983f6ffdda8cf8&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8171",
+        "制热量 kW（EN 14511，低温 / 中温）": "16.12 / 15.22",
+        "输入功率 kW（低温 / 中温）": "3.26 / 4.72",
+        "额定功率 Prated kW": "15.63 / 14.7",
+        "认证 R290 充注量 kg": 1.85,
+        "认证说明": "KEYMARK 011-1W1377 · 平均气候。采暖等级沿用内部估算。COP 采用证书列值，反算差异待核实。低温点 16.12 ÷ 3.26 ≈ 4.94，证书列 5.07。中温点 15.22 ÷ 4.72 ≈ 3.22，证书列 3.24。"
       },
       "audit": {
-        "date": "2026-12-10",
-        "status": "内部估算待官宣",
+        "date": "2026-12-15",
+        "status": "采暖认证已匹配",
         "sources": [
           "F05",
           "F01"
         ],
-        "note": "用户指定12.03内部资料保留；官网未取得同版本全部字段，不声称官宣已确认。",
-        "changedFields": []
+        "note": "KEYMARK 011-1W1377 · 平均气候。采暖等级沿用内部估算。COP 采用证书列值，反算差异待核实。低温点 16.12 ÷ 3.26 ≈ 4.94，证书列 5.07。中温点 15.22 ÷ 4.72 ≈ 3.22，证书列 3.24。",
+        "changedFields": [
+          "M",
+          "N",
+          "O",
+          "T",
+          "U",
+          "X"
+        ]
       },
       "energyTier": "A+++/A+++",
       "priceAudit": {
@@ -627,6 +881,72 @@
         "status": "不展示价格",
         "selected": null,
         "quotes": []
+      },
+      "keymark": {
+        "id": "011-1W1377",
+        "url": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=1d30873e46b5e7df82983f6ffdda8cf8&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8171",
+        "date": "27.10.2026",
+        "phase": "1x230V 50Hz",
+        "M": 54,
+        "eta": [
+          204,
+          156
+        ],
+        "scop": [
+          5.18,
+          3.98
+        ],
+        "cop": [
+          5.07,
+          3.24
+        ],
+        "heat": [
+          16.12,
+          15.22
+        ],
+        "input": [
+          3.26,
+          4.72
+        ],
+        "rated": [
+          15.63,
+          14.7
+        ],
+        "kg": 1.85
+      },
+      "fieldSources": {
+        "M": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=1d30873e46b5e7df82983f6ffdda8cf8&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8171",
+          "reason": "KEYMARK 011-1W1377 · 平均气候。采暖等级沿用内部估算。COP 采用证书列值，反算差异待核实。低温点 16.12 ÷ 3.26 ≈ 4.94，证书列 5.07。中温点 15.22 ÷ 4.72 ≈ 3.22，证书列 3.24。"
+        },
+        "N": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=1d30873e46b5e7df82983f6ffdda8cf8&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8171",
+          "reason": "KEYMARK 011-1W1377 · 平均气候。采暖等级沿用内部估算。COP 采用证书列值，反算差异待核实。低温点 16.12 ÷ 3.26 ≈ 4.94，证书列 5.07。中温点 15.22 ÷ 4.72 ≈ 3.22，证书列 3.24。"
+        },
+        "O": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=1d30873e46b5e7df82983f6ffdda8cf8&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8171",
+          "reason": "KEYMARK 011-1W1377 · 平均气候。采暖等级沿用内部估算。COP 采用证书列值，反算差异待核实。低温点 16.12 ÷ 3.26 ≈ 4.94，证书列 5.07。中温点 15.22 ÷ 4.72 ≈ 3.22，证书列 3.24。"
+        },
+        "P": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=1d30873e46b5e7df82983f6ffdda8cf8&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8171",
+          "reason": "KEYMARK 011-1W1377 · 平均气候。采暖等级沿用内部估算。COP 采用证书列值，反算差异待核实。低温点 16.12 ÷ 3.26 ≈ 4.94，证书列 5.07。中温点 15.22 ÷ 4.72 ≈ 3.22，证书列 3.24。"
+        },
+        "Q": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=1d30873e46b5e7df82983f6ffdda8cf8&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8171",
+          "reason": "KEYMARK 011-1W1377 · 平均气候。采暖等级沿用内部估算。COP 采用证书列值，反算差异待核实。低温点 16.12 ÷ 3.26 ≈ 4.94，证书列 5.07。中温点 15.22 ÷ 4.72 ≈ 3.22，证书列 3.24。"
+        },
+        "T": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=1d30873e46b5e7df82983f6ffdda8cf8&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8171",
+          "reason": "KEYMARK 011-1W1377 · 平均气候。采暖等级沿用内部估算。COP 采用证书列值，反算差异待核实。低温点 16.12 ÷ 3.26 ≈ 4.94，证书列 5.07。中温点 15.22 ÷ 4.72 ≈ 3.22，证书列 3.24。"
+        },
+        "U": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=1d30873e46b5e7df82983f6ffdda8cf8&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8171",
+          "reason": "KEYMARK 011-1W1377 · 平均气候。采暖等级沿用内部估算。COP 采用证书列值，反算差异待核实。低温点 16.12 ÷ 3.26 ≈ 4.94，证书列 5.07。中温点 15.22 ÷ 4.72 ≈ 3.22，证书列 3.24。"
+        },
+        "X": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=1d30873e46b5e7df82983f6ffdda8cf8&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8171",
+          "reason": "KEYMARK 011-1W1377 · 平均气候。采暖等级沿用内部估算。COP 采用证书列值，反算差异待核实。低温点 16.12 ÷ 3.26 ≈ 4.94，证书列 5.07。中温点 15.22 ÷ 4.72 ≈ 3.22，证书列 3.24。"
+        }
       }
     },
     {
@@ -641,8 +961,8 @@
         1,
         2
       ],
-      "status": "用户指定最新内部估算；约8%误差",
-      "note": "按用户12.03最新参数表更新；原文件注明约8%估算误差，非正式认证值。COP/EER范围单独记录；空白不补造。完整资料作为附件，不扩展主表型号。",
+      "status": "KEYMARK 采暖参数已匹配",
+      "note": "KEYMARK 011-1W1245 · 平均气候。采暖等级沿用内部估算。",
       "photo": "产品图片/iGarden-latest-20261209.png",
       "photo_scope": "用户于2026-12-09确认：现有iGarden全部型号使用此最新统一外观图",
       "shot_source": "F05",
@@ -650,7 +970,7 @@
       "screenshot": "ComputerUse截图/F05-p1.jpg",
       "asset": "F05-p1",
       "photoAsset": "iGarden-latest-20261209",
-      "sourceUrl": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
+      "sourceUrl": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=801d18f845937301e77599b02d994ac5&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7799",
       "cuaFile": "ComputerUse截图/F05-p1.jpg",
       "pdfFile": "PDF/F05_iGarden_1203最新参数完整存档.pdf",
       "energy": {
@@ -684,17 +1004,17 @@
         "K": "1430*525*1096",
         "L": "1495*555*1130",
         "M": 51,
-        "N": 205.00000000000003,
-        "O": 153,
-        "P": 5.2,
-        "Q": 3.9,
+        "N": 205,
+        "O": 154,
+        "P": 5.19,
+        "Q": 3.91,
         "R": null,
         "S": null,
-        "T": null,
-        "U": null,
+        "T": 5.19,
+        "U": 3.19,
         "V": null,
         "W": null,
-        "X": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
+        "X": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=801d18f845937301e77599b02d994ac5&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7799",
         "Y": null,
         "Z": null
       },
@@ -753,23 +1073,37 @@
         "A7/W35 COP范围（内部估算）": "4.13~6.95",
         "A7/W55 COP范围（内部估算）": "2.15~4.02",
         "A35/W18 EER范围（内部估算）": "2.08~4.20",
-        "SCOP说明": "采用用户指定12.03表中SCOP；内部估算，未视为认证测试值。",
-        "ηs说明": "由当前SCOP按原表公式(SCOP/2.5−0.03)×100推算，非厂家实测值。",
+        "SCOP说明": "EN 14825 平均气候，低温 / 中温",
+        "ηs说明": "采用认证报告直接值",
         "完整资料": "F05附件保留X7、X6 OEM、X5和内机全部资料，主表仅更新现有12款。",
         "原始单元格索引": "{\"12.03｜03 Power Supply / Power Supply\":\"I3\",\"12.03｜04 A7°C/W35°C / Normal capacity\":\"I4\",\"12.03｜05 A7°C/W35°C / Heating capacity\":\"I5\",\"12.03｜06 A7°C/W35°C / Power Input\":\"I6\",\"12.03｜07 A7°C/W35°C / COP range\":\"I7\",\"12.03｜08 A2°C/W35°C / Normal capacity\":\"I8\",\"12.03｜09 A2°C/W35°C / Heating capacity\":\"I9\",\"12.03｜10 A2°C/W35°C / Power Input\":\"I10\",\"12.03｜11 A2°C/W35°C / COP range\":\"I11\",\"12.03｜12 A7°C/W55°C / Normal capacity\":\"I12\",\"12.03｜13 A7°C/W55°C / Heating capacity\":\"I13\",\"12.03｜14 A7°C/W55°C / Power Input\":\"I14\",\"12.03｜15 A7°C/W55°C / COP range\":\"I15\",\"12.03｜20 A35°C/W18 °C / Normal capacity\":\"I20\",\"12.03｜21 A35°C/W18 °C / Cooling capacity\":\"I21\",\"12.03｜22 A35°C/W18 °C / Power Input\":\"I22\",\"12.03｜23 A35°C/W18 °C / EER range\":\"I23\",\"12.03｜28 Energy Rating / Average climate, W35 °C\":\"I28\",\"12.03｜29 Energy Rating / Average climate, W55 °C\":\"I29\",\"12.03｜30 SCOP / Average climate, W35 °C\":\"I30\",\"12.03｜31 SCOP / Average climate, W55 °C\":\"I31\",\"12.03｜32 SCOP / Warmer climate, W35 °C\":\"I32\",\"12.03｜33 SCOP / Warmer climate, W55 °C\":\"I33\",\"12.03｜38 Electrical Data / Max input current\":\"I38\",\"12.03｜39 Electrical Data / Maximum power\":\"I39\",\"12.03｜40 Noise / Sound pressure at 1m dB(A) (7℃/35℃)\":\"I40\",\"12.03｜41 Noise / Sound pressure at 3m dB(A) (7℃/35℃)\":\"I41\",\"12.03｜42 Noise / Sound power level\":\"I42\",\"12.03｜43 Water Setting Temperature Range / Cooling\":\"I43\",\"12.03｜44 Water Setting Temperature Range / Heating\":\"I44\",\"12.03｜45 Water Setting Temperature Range / DHW\":\"I45\",\"12.03｜46 Operating Air Temperature / Operating Air Temperature\":\"I46\",\"12.03｜47 Flow rate / Flow rate\":\"I47\",\"12.03｜48 Water Pipe In-out Spec. / Water Pipe In-out Spec.\":\"I48\",\"12.03｜49 Refrigerant Circuit / Refrigerant\":\"I49\",\"12.03｜50 Refrigerant Circuit / GWP\":\"I50\",\"12.03｜51 Refrigerant Circuit / Refrigerant R-290\":\"I51\",\"12.03｜52 Refrigerant Circuit / Compressor type\":\"I52\",\"12.03｜53 Unit Dimensions / Unit Dimensions\":\"I53\",\"12.03｜54 Packing Dimensions / Packing Dimensions\":\"I54\",\"12.03｜55 Net Weight / Net Weight\":\"I55\",\"12.03｜56 Gross Weight / Gross Weight\":\"I56\",\"12.03｜57 CO2 Equivalent (tonnes) / CO2 Equivalent (tonnes)\":\"I57\",\"12.03｜58 Compressor / Brand\":\"I58\",\"12.03｜59 Condenser / Brand\":\"I59\",\"12.03｜60 Circulation Pump / Brand\":\"I60\",\"12.03｜61 Circulation Pump / Maximum power\":\"I61\",\"12.03｜62 Circulation Pump / Water head\":\"I62\",\"12.03｜63 Bottom heater / Maximum power\":\"I63\",\"12.03｜64 Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product. / Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product.\":\"I64\"}",
         "本轮复核日期": "2026-12-10",
         "官宣复核边界": "12.03为用户内部估算，约8%误差。公开F01等与内部版本不同，不能混成同一套官方参数；该组持续标待核。",
-        "本轮变更说明": "点击型号查看12.10原值、新值、修改理由及资料编号。"
+        "本轮变更说明": "点击型号查看12.10原值、新值、修改理由及资料编号。",
+        "内部估算表": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
+        "KEYMARK": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=801d18f845937301e77599b02d994ac5&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7799",
+        "制热量 kW（EN 14511，低温 / 中温）": "10.69 / 9.6",
+        "输入功率 kW（低温 / 中温）": "2.06 / 3",
+        "额定功率 Prated kW": "10.69 / 9.6",
+        "认证 R290 充注量 kg": 1.3,
+        "认证说明": "KEYMARK 011-1W1245 · 平均气候。采暖等级沿用内部估算。"
       },
       "audit": {
-        "date": "2026-12-10",
-        "status": "内部估算待官宣",
+        "date": "2026-12-15",
+        "status": "采暖认证已匹配",
         "sources": [
           "F05",
           "F01"
         ],
-        "note": "用户指定12.03内部资料保留；官网未取得同版本全部字段，不声称官宣已确认。",
-        "changedFields": []
+        "note": "KEYMARK 011-1W1245 · 平均气候。采暖等级沿用内部估算。",
+        "changedFields": [
+          "O",
+          "P",
+          "Q",
+          "T",
+          "U",
+          "X"
+        ]
       },
       "energyTier": "A+++/A+++",
       "priceAudit": {
@@ -777,6 +1111,72 @@
         "status": "不展示价格",
         "selected": null,
         "quotes": []
+      },
+      "keymark": {
+        "id": "011-1W1245",
+        "url": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=801d18f845937301e77599b02d994ac5&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7799",
+        "date": "14.04.2026",
+        "phase": "3x400V 50Hz",
+        "M": 51,
+        "eta": [
+          205,
+          154
+        ],
+        "scop": [
+          5.19,
+          3.91
+        ],
+        "cop": [
+          5.19,
+          3.19
+        ],
+        "heat": [
+          10.69,
+          9.6
+        ],
+        "input": [
+          2.06,
+          3
+        ],
+        "rated": [
+          10.69,
+          9.6
+        ],
+        "kg": 1.3
+      },
+      "fieldSources": {
+        "M": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=801d18f845937301e77599b02d994ac5&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7799",
+          "reason": "KEYMARK 011-1W1245 · 平均气候。采暖等级沿用内部估算。"
+        },
+        "N": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=801d18f845937301e77599b02d994ac5&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7799",
+          "reason": "KEYMARK 011-1W1245 · 平均气候。采暖等级沿用内部估算。"
+        },
+        "O": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=801d18f845937301e77599b02d994ac5&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7799",
+          "reason": "KEYMARK 011-1W1245 · 平均气候。采暖等级沿用内部估算。"
+        },
+        "P": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=801d18f845937301e77599b02d994ac5&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7799",
+          "reason": "KEYMARK 011-1W1245 · 平均气候。采暖等级沿用内部估算。"
+        },
+        "Q": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=801d18f845937301e77599b02d994ac5&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7799",
+          "reason": "KEYMARK 011-1W1245 · 平均气候。采暖等级沿用内部估算。"
+        },
+        "T": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=801d18f845937301e77599b02d994ac5&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7799",
+          "reason": "KEYMARK 011-1W1245 · 平均气候。采暖等级沿用内部估算。"
+        },
+        "U": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=801d18f845937301e77599b02d994ac5&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7799",
+          "reason": "KEYMARK 011-1W1245 · 平均气候。采暖等级沿用内部估算。"
+        },
+        "X": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=801d18f845937301e77599b02d994ac5&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7799",
+          "reason": "KEYMARK 011-1W1245 · 平均气候。采暖等级沿用内部估算。"
+        }
       }
     },
     {
@@ -791,8 +1191,8 @@
         1,
         2
       ],
-      "status": "用户指定最新内部估算；约8%误差",
-      "note": "按用户12.03最新参数表更新；原文件注明约8%估算误差，非正式认证值。COP/EER范围单独记录；空白不补造。完整资料作为附件，不扩展主表型号。",
+      "status": "KEYMARK 采暖参数已匹配",
+      "note": "KEYMARK 011-1W1318 · 平均气候。采暖等级沿用内部估算。",
       "photo": "产品图片/iGarden-latest-20261209.png",
       "photo_scope": "用户于2026-12-09确认：现有iGarden全部型号使用此最新统一外观图",
       "shot_source": "F05",
@@ -800,7 +1200,7 @@
       "screenshot": "ComputerUse截图/F05-p1.jpg",
       "asset": "F05-p1",
       "photoAsset": "iGarden-latest-20261209",
-      "sourceUrl": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
+      "sourceUrl": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=c6e76be95915d4b8417929ce81f575d0&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7876",
       "cuaFile": "ComputerUse截图/F05-p1.jpg",
       "pdfFile": "PDF/F05_iGarden_1203最新参数完整存档.pdf",
       "energy": {
@@ -834,17 +1234,17 @@
         "K": "1430*525*1096",
         "L": "1495*555*1130",
         "M": 52,
-        "N": 213.00000000000003,
+        "N": 213,
         "O": 161,
-        "P": 5.4,
+        "P": 5.41,
         "Q": 4.1,
         "R": null,
         "S": null,
-        "T": null,
-        "U": null,
+        "T": 4.72,
+        "U": 3.17,
         "V": null,
         "W": null,
-        "X": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
+        "X": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=c6e76be95915d4b8417929ce81f575d0&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7876",
         "Y": null,
         "Z": null
       },
@@ -903,23 +1303,35 @@
         "A7/W35 COP范围（内部估算）": "4.09~6.58",
         "A7/W55 COP范围（内部估算）": "2.04~4.04",
         "A35/W18 EER范围（内部估算）": "2.01~4.20",
-        "SCOP说明": "采用用户指定12.03表中SCOP；内部估算，未视为认证测试值。",
-        "ηs说明": "由当前SCOP按原表公式(SCOP/2.5−0.03)×100推算，非厂家实测值。",
+        "SCOP说明": "EN 14825 平均气候，低温 / 中温",
+        "ηs说明": "采用认证报告直接值",
         "完整资料": "F05附件保留X7、X6 OEM、X5和内机全部资料，主表仅更新现有12款。",
         "原始单元格索引": "{\"12.03｜03 Power Supply / Power Supply\":\"J3\",\"12.03｜04 A7°C/W35°C / Normal capacity\":\"J4\",\"12.03｜05 A7°C/W35°C / Heating capacity\":\"J5\",\"12.03｜06 A7°C/W35°C / Power Input\":\"J6\",\"12.03｜07 A7°C/W35°C / COP range\":\"J7\",\"12.03｜08 A2°C/W35°C / Normal capacity\":\"J8\",\"12.03｜09 A2°C/W35°C / Heating capacity\":\"J9\",\"12.03｜10 A2°C/W35°C / Power Input\":\"J10\",\"12.03｜11 A2°C/W35°C / COP range\":\"J11\",\"12.03｜12 A7°C/W55°C / Normal capacity\":\"J12\",\"12.03｜13 A7°C/W55°C / Heating capacity\":\"J13\",\"12.03｜14 A7°C/W55°C / Power Input\":\"J14\",\"12.03｜15 A7°C/W55°C / COP range\":\"J15\",\"12.03｜20 A35°C/W18 °C / Normal capacity\":\"J20\",\"12.03｜21 A35°C/W18 °C / Cooling capacity\":\"J21\",\"12.03｜22 A35°C/W18 °C / Power Input\":\"J22\",\"12.03｜23 A35°C/W18 °C / EER range\":\"J23\",\"12.03｜28 Energy Rating / Average climate, W35 °C\":\"J28\",\"12.03｜29 Energy Rating / Average climate, W55 °C\":\"J29\",\"12.03｜30 SCOP / Average climate, W35 °C\":\"J30\",\"12.03｜31 SCOP / Average climate, W55 °C\":\"J31\",\"12.03｜32 SCOP / Warmer climate, W35 °C\":\"J32\",\"12.03｜33 SCOP / Warmer climate, W55 °C\":\"J33\",\"12.03｜38 Electrical Data / Max input current\":\"J38\",\"12.03｜39 Electrical Data / Maximum power\":\"J39\",\"12.03｜40 Noise / Sound pressure at 1m dB(A) (7℃/35℃)\":\"J40\",\"12.03｜41 Noise / Sound pressure at 3m dB(A) (7℃/35℃)\":\"J41\",\"12.03｜42 Noise / Sound power level\":\"J42\",\"12.03｜43 Water Setting Temperature Range / Cooling\":\"J43\",\"12.03｜44 Water Setting Temperature Range / Heating\":\"J44\",\"12.03｜45 Water Setting Temperature Range / DHW\":\"J45\",\"12.03｜46 Operating Air Temperature / Operating Air Temperature\":\"J46\",\"12.03｜47 Flow rate / Flow rate\":\"J47\",\"12.03｜48 Water Pipe In-out Spec. / Water Pipe In-out Spec.\":\"J48\",\"12.03｜49 Refrigerant Circuit / Refrigerant\":\"J49\",\"12.03｜50 Refrigerant Circuit / GWP\":\"J50\",\"12.03｜51 Refrigerant Circuit / Refrigerant R-290\":\"J51\",\"12.03｜52 Refrigerant Circuit / Compressor type\":\"J52\",\"12.03｜53 Unit Dimensions / Unit Dimensions\":\"J53\",\"12.03｜54 Packing Dimensions / Packing Dimensions\":\"J54\",\"12.03｜55 Net Weight / Net Weight\":\"J55\",\"12.03｜56 Gross Weight / Gross Weight\":\"J56\",\"12.03｜57 CO2 Equivalent (tonnes) / CO2 Equivalent (tonnes)\":\"J57\",\"12.03｜58 Compressor / Brand\":\"J58\",\"12.03｜59 Condenser / Brand\":\"J59\",\"12.03｜60 Circulation Pump / Brand\":\"J60\",\"12.03｜61 Circulation Pump / Maximum power\":\"J61\",\"12.03｜62 Circulation Pump / Water head\":\"J62\",\"12.03｜63 Bottom heater / Maximum power\":\"J63\",\"12.03｜64 Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product. / Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product.\":\"J64\"}",
         "本轮复核日期": "2026-12-10",
         "官宣复核边界": "12.03为用户内部估算，约8%误差。公开F01等与内部版本不同，不能混成同一套官方参数；该组持续标待核。",
-        "本轮变更说明": "点击型号查看12.10原值、新值、修改理由及资料编号。"
+        "本轮变更说明": "点击型号查看12.10原值、新值、修改理由及资料编号。",
+        "内部估算表": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
+        "KEYMARK": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=c6e76be95915d4b8417929ce81f575d0&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7876",
+        "制热量 kW（EN 14511，低温 / 中温）": "13.05 / 12.57",
+        "输入功率 kW（低温 / 中温）": "2.76 / 3.96",
+        "额定功率 Prated kW": "12.87 / 10.94",
+        "认证 R290 充注量 kg": 1.4,
+        "认证说明": "KEYMARK 011-1W1318 · 平均气候。采暖等级沿用内部估算。"
       },
       "audit": {
-        "date": "2026-12-10",
-        "status": "内部估算待官宣",
+        "date": "2026-12-15",
+        "status": "采暖认证已匹配",
         "sources": [
           "F05",
           "F01"
         ],
-        "note": "用户指定12.03内部资料保留；官网未取得同版本全部字段，不声称官宣已确认。",
-        "changedFields": []
+        "note": "KEYMARK 011-1W1318 · 平均气候。采暖等级沿用内部估算。",
+        "changedFields": [
+          "P",
+          "T",
+          "U",
+          "X"
+        ]
       },
       "energyTier": "A+++/A+++",
       "priceAudit": {
@@ -927,6 +1339,72 @@
         "status": "不展示价格",
         "selected": null,
         "quotes": []
+      },
+      "keymark": {
+        "id": "011-1W1318",
+        "url": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=c6e76be95915d4b8417929ce81f575d0&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7876",
+        "date": "28.07.2026",
+        "phase": "3x400V 50Hz",
+        "M": 52,
+        "eta": [
+          213,
+          161
+        ],
+        "scop": [
+          5.41,
+          4.1
+        ],
+        "cop": [
+          4.72,
+          3.17
+        ],
+        "heat": [
+          13.05,
+          12.57
+        ],
+        "input": [
+          2.76,
+          3.96
+        ],
+        "rated": [
+          12.87,
+          10.94
+        ],
+        "kg": 1.4
+      },
+      "fieldSources": {
+        "M": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=c6e76be95915d4b8417929ce81f575d0&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7876",
+          "reason": "KEYMARK 011-1W1318 · 平均气候。采暖等级沿用内部估算。"
+        },
+        "N": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=c6e76be95915d4b8417929ce81f575d0&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7876",
+          "reason": "KEYMARK 011-1W1318 · 平均气候。采暖等级沿用内部估算。"
+        },
+        "O": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=c6e76be95915d4b8417929ce81f575d0&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7876",
+          "reason": "KEYMARK 011-1W1318 · 平均气候。采暖等级沿用内部估算。"
+        },
+        "P": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=c6e76be95915d4b8417929ce81f575d0&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7876",
+          "reason": "KEYMARK 011-1W1318 · 平均气候。采暖等级沿用内部估算。"
+        },
+        "Q": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=c6e76be95915d4b8417929ce81f575d0&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7876",
+          "reason": "KEYMARK 011-1W1318 · 平均气候。采暖等级沿用内部估算。"
+        },
+        "T": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=c6e76be95915d4b8417929ce81f575d0&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7876",
+          "reason": "KEYMARK 011-1W1318 · 平均气候。采暖等级沿用内部估算。"
+        },
+        "U": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=c6e76be95915d4b8417929ce81f575d0&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7876",
+          "reason": "KEYMARK 011-1W1318 · 平均气候。采暖等级沿用内部估算。"
+        },
+        "X": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=c6e76be95915d4b8417929ce81f575d0&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=7876",
+          "reason": "KEYMARK 011-1W1318 · 平均气候。采暖等级沿用内部估算。"
+        }
       }
     },
     {
@@ -941,8 +1419,8 @@
         1,
         2
       ],
-      "status": "用户指定最新内部估算；约8%误差",
-      "note": "按用户12.03最新参数表更新；原文件注明约8%估算误差，非正式认证值。COP/EER范围单独记录；空白不补造。完整资料作为附件，不扩展主表型号。",
+      "status": "KEYMARK 采暖参数已匹配",
+      "note": "KEYMARK 011-1W1377 · 平均气候。采暖等级沿用内部估算。COP 采用证书列值，反算差异待核实。低温点 16.12 ÷ 3.26 ≈ 4.94，证书列 5.07。中温点 15.22 ÷ 4.72 ≈ 3.22，证书列 3.24。",
       "photo": "产品图片/iGarden-latest-20261209.png",
       "photo_scope": "用户于2026-12-09确认：现有iGarden全部型号使用此最新统一外观图",
       "shot_source": "F05",
@@ -950,7 +1428,7 @@
       "screenshot": "ComputerUse截图/F05-p1.jpg",
       "asset": "F05-p1",
       "photoAsset": "iGarden-latest-20261209",
-      "sourceUrl": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
+      "sourceUrl": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=1d30873e46b5e7df82983f6ffdda8cf8&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8171",
       "cuaFile": "ComputerUse截图/F05-p1.jpg",
       "pdfFile": "PDF/F05_iGarden_1203最新参数完整存档.pdf",
       "energy": {
@@ -983,18 +1461,18 @@
         "J": 230,
         "K": "1350*555*1450",
         "L": "1411*560*1487",
-        "M": 55,
-        "N": 205.00000000000003,
-        "O": 157,
-        "P": 5.2,
-        "Q": 4,
+        "M": 54,
+        "N": 204,
+        "O": 156,
+        "P": 5.18,
+        "Q": 3.98,
         "R": null,
         "S": null,
-        "T": null,
-        "U": null,
+        "T": 5.07,
+        "U": 3.24,
         "V": null,
         "W": null,
-        "X": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
+        "X": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=1d30873e46b5e7df82983f6ffdda8cf8&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8171",
         "Y": null,
         "Z": null
       },
@@ -1051,23 +1529,39 @@
         "A7/W35 COP范围（内部估算）": "4.05~6.36",
         "A7/W55 COP范围（内部估算）": "2.06~4.00",
         "A35/W18 EER范围（内部估算）": "2.05~4.20",
-        "SCOP说明": "采用用户指定12.03表中SCOP；内部估算，未视为认证测试值。",
-        "ηs说明": "由当前SCOP按原表公式(SCOP/2.5−0.03)×100推算，非厂家实测值。",
+        "SCOP说明": "EN 14825 平均气候，低温 / 中温",
+        "ηs说明": "采用认证报告直接值",
         "完整资料": "F05附件保留X7、X6 OEM、X5和内机全部资料，主表仅更新现有12款。",
         "原始单元格索引": "{\"12.03｜03 Power Supply / Power Supply\":\"K3\",\"12.03｜04 A7°C/W35°C / Normal capacity\":\"K4\",\"12.03｜05 A7°C/W35°C / Heating capacity\":\"K5\",\"12.03｜06 A7°C/W35°C / Power Input\":\"K6\",\"12.03｜07 A7°C/W35°C / COP range\":\"K7\",\"12.03｜08 A2°C/W35°C / Normal capacity\":\"K8\",\"12.03｜09 A2°C/W35°C / Heating capacity\":\"K9\",\"12.03｜10 A2°C/W35°C / Power Input\":\"K10\",\"12.03｜11 A2°C/W35°C / COP range\":\"K11\",\"12.03｜12 A7°C/W55°C / Normal capacity\":\"K12\",\"12.03｜13 A7°C/W55°C / Heating capacity\":\"K13\",\"12.03｜14 A7°C/W55°C / Power Input\":\"K14\",\"12.03｜15 A7°C/W55°C / COP range\":\"K15\",\"12.03｜20 A35°C/W18 °C / Normal capacity\":\"K20\",\"12.03｜21 A35°C/W18 °C / Cooling capacity\":\"K21\",\"12.03｜22 A35°C/W18 °C / Power Input\":\"K22\",\"12.03｜23 A35°C/W18 °C / EER range\":\"K23\",\"12.03｜28 Energy Rating / Average climate, W35 °C\":\"K28\",\"12.03｜29 Energy Rating / Average climate, W55 °C\":\"K29\",\"12.03｜30 SCOP / Average climate, W35 °C\":\"K30\",\"12.03｜31 SCOP / Average climate, W55 °C\":\"K31\",\"12.03｜38 Electrical Data / Max input current\":\"K38\",\"12.03｜39 Electrical Data / Maximum power\":\"K39\",\"12.03｜40 Noise / Sound pressure at 1m dB(A) (7℃/35℃)\":\"K40\",\"12.03｜41 Noise / Sound pressure at 3m dB(A) (7℃/35℃)\":\"K41\",\"12.03｜42 Noise / Sound power level\":\"K42\",\"12.03｜43 Water Setting Temperature Range / Cooling\":\"K43\",\"12.03｜44 Water Setting Temperature Range / Heating\":\"K44\",\"12.03｜45 Water Setting Temperature Range / DHW\":\"K45\",\"12.03｜46 Operating Air Temperature / Operating Air Temperature\":\"K46\",\"12.03｜47 Flow rate / Flow rate\":\"K47\",\"12.03｜48 Water Pipe In-out Spec. / Water Pipe In-out Spec.\":\"K48\",\"12.03｜49 Refrigerant Circuit / Refrigerant\":\"K49\",\"12.03｜50 Refrigerant Circuit / GWP\":\"K50\",\"12.03｜51 Refrigerant Circuit / Refrigerant R-290\":\"K51\",\"12.03｜52 Refrigerant Circuit / Compressor type\":\"K52\",\"12.03｜53 Unit Dimensions / Unit Dimensions\":\"K53\",\"12.03｜54 Packing Dimensions / Packing Dimensions\":\"K54\",\"12.03｜55 Net Weight / Net Weight\":\"K55\",\"12.03｜56 Gross Weight / Gross Weight\":\"K56\",\"12.03｜57 CO2 Equivalent (tonnes) / CO2 Equivalent (tonnes)\":\"K57\",\"12.03｜58 Compressor / Brand\":\"K58\",\"12.03｜59 Condenser / Brand\":\"K59\",\"12.03｜60 Circulation Pump / Brand\":\"K60\",\"12.03｜61 Circulation Pump / Maximum power\":\"K61\",\"12.03｜62 Circulation Pump / Water head\":\"K62\",\"12.03｜63 Bottom heater / Maximum power\":\"K63\",\"12.03｜64 Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product. / Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product.\":\"K64\"}",
         "本轮复核日期": "2026-12-10",
         "官宣复核边界": "12.03为用户内部估算，约8%误差。公开F01等与内部版本不同，不能混成同一套官方参数；该组持续标待核。",
-        "本轮变更说明": "点击型号查看12.10原值、新值、修改理由及资料编号。"
+        "本轮变更说明": "点击型号查看12.10原值、新值、修改理由及资料编号。",
+        "内部估算表": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
+        "KEYMARK": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=1d30873e46b5e7df82983f6ffdda8cf8&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8171",
+        "制热量 kW（EN 14511，低温 / 中温）": "16.12 / 15.22",
+        "输入功率 kW（低温 / 中温）": "3.26 / 4.72",
+        "额定功率 Prated kW": "15.63 / 14.7",
+        "认证 R290 充注量 kg": 1.85,
+        "认证说明": "KEYMARK 011-1W1377 · 平均气候。采暖等级沿用内部估算。COP 采用证书列值，反算差异待核实。低温点 16.12 ÷ 3.26 ≈ 4.94，证书列 5.07。中温点 15.22 ÷ 4.72 ≈ 3.22，证书列 3.24。"
       },
       "audit": {
-        "date": "2026-12-10",
-        "status": "内部估算待官宣",
+        "date": "2026-12-15",
+        "status": "采暖认证已匹配",
         "sources": [
           "F05",
           "F01"
         ],
-        "note": "用户指定12.03内部资料保留；官网未取得同版本全部字段，不声称官宣已确认。",
-        "changedFields": []
+        "note": "KEYMARK 011-1W1377 · 平均气候。采暖等级沿用内部估算。COP 采用证书列值，反算差异待核实。低温点 16.12 ÷ 3.26 ≈ 4.94，证书列 5.07。中温点 15.22 ÷ 4.72 ≈ 3.22，证书列 3.24。",
+        "changedFields": [
+          "M",
+          "N",
+          "O",
+          "P",
+          "Q",
+          "T",
+          "U",
+          "X"
+        ]
       },
       "energyTier": "A+++/A+++",
       "priceAudit": {
@@ -1075,6 +1569,72 @@
         "status": "不展示价格",
         "selected": null,
         "quotes": []
+      },
+      "keymark": {
+        "id": "011-1W1377",
+        "url": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=1d30873e46b5e7df82983f6ffdda8cf8&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8171",
+        "date": "27.10.2026",
+        "phase": "3x400V 50Hz",
+        "M": 54,
+        "eta": [
+          204,
+          156
+        ],
+        "scop": [
+          5.18,
+          3.98
+        ],
+        "cop": [
+          5.07,
+          3.24
+        ],
+        "heat": [
+          16.12,
+          15.22
+        ],
+        "input": [
+          3.26,
+          4.72
+        ],
+        "rated": [
+          15.63,
+          14.7
+        ],
+        "kg": 1.85
+      },
+      "fieldSources": {
+        "M": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=1d30873e46b5e7df82983f6ffdda8cf8&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8171",
+          "reason": "KEYMARK 011-1W1377 · 平均气候。采暖等级沿用内部估算。COP 采用证书列值，反算差异待核实。低温点 16.12 ÷ 3.26 ≈ 4.94，证书列 5.07。中温点 15.22 ÷ 4.72 ≈ 3.22，证书列 3.24。"
+        },
+        "N": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=1d30873e46b5e7df82983f6ffdda8cf8&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8171",
+          "reason": "KEYMARK 011-1W1377 · 平均气候。采暖等级沿用内部估算。COP 采用证书列值，反算差异待核实。低温点 16.12 ÷ 3.26 ≈ 4.94，证书列 5.07。中温点 15.22 ÷ 4.72 ≈ 3.22，证书列 3.24。"
+        },
+        "O": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=1d30873e46b5e7df82983f6ffdda8cf8&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8171",
+          "reason": "KEYMARK 011-1W1377 · 平均气候。采暖等级沿用内部估算。COP 采用证书列值，反算差异待核实。低温点 16.12 ÷ 3.26 ≈ 4.94，证书列 5.07。中温点 15.22 ÷ 4.72 ≈ 3.22，证书列 3.24。"
+        },
+        "P": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=1d30873e46b5e7df82983f6ffdda8cf8&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8171",
+          "reason": "KEYMARK 011-1W1377 · 平均气候。采暖等级沿用内部估算。COP 采用证书列值，反算差异待核实。低温点 16.12 ÷ 3.26 ≈ 4.94，证书列 5.07。中温点 15.22 ÷ 4.72 ≈ 3.22，证书列 3.24。"
+        },
+        "Q": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=1d30873e46b5e7df82983f6ffdda8cf8&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8171",
+          "reason": "KEYMARK 011-1W1377 · 平均气候。采暖等级沿用内部估算。COP 采用证书列值，反算差异待核实。低温点 16.12 ÷ 3.26 ≈ 4.94，证书列 5.07。中温点 15.22 ÷ 4.72 ≈ 3.22，证书列 3.24。"
+        },
+        "T": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=1d30873e46b5e7df82983f6ffdda8cf8&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8171",
+          "reason": "KEYMARK 011-1W1377 · 平均气候。采暖等级沿用内部估算。COP 采用证书列值，反算差异待核实。低温点 16.12 ÷ 3.26 ≈ 4.94，证书列 5.07。中温点 15.22 ÷ 4.72 ≈ 3.22，证书列 3.24。"
+        },
+        "U": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=1d30873e46b5e7df82983f6ffdda8cf8&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8171",
+          "reason": "KEYMARK 011-1W1377 · 平均气候。采暖等级沿用内部估算。COP 采用证书列值，反算差异待核实。低温点 16.12 ÷ 3.26 ≈ 4.94，证书列 5.07。中温点 15.22 ÷ 4.72 ≈ 3.22，证书列 3.24。"
+        },
+        "X": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=1d30873e46b5e7df82983f6ffdda8cf8&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8171",
+          "reason": "KEYMARK 011-1W1377 · 平均气候。采暖等级沿用内部估算。COP 采用证书列值，反算差异待核实。低温点 16.12 ÷ 3.26 ≈ 4.94，证书列 5.07。中温点 15.22 ÷ 4.72 ≈ 3.22，证书列 3.24。"
+        }
       }
     },
     {
@@ -16862,7 +17422,7 @@
         4
       ],
       "status": "用户指定最新内部估算；约8%误差",
-      "note": "按用户12.03最新参数表更新；原文件注明约8%估算误差，非正式认证值。COP/EER范围单独记录；空白不补造。完整资料作为附件，不扩展主表型号。",
+      "note": "未在 Fairland iGarden 持证目录匹配到该型号，保留 12.03 内部估算。",
       "photo": "产品图片/iGarden-latest-20261209.png",
       "photo_scope": "用户于2026-12-09确认：现有iGarden全部型号使用此最新统一外观图",
       "shot_source": "F05",
@@ -16976,13 +17536,13 @@
         "本轮变更说明": "点击型号查看12.10原值、新值、修改理由及资料编号。"
       },
       "audit": {
-        "date": "2026-12-10",
-        "status": "内部估算待官宣",
+        "date": "2026-12-15",
+        "status": "待核实",
         "sources": [
           "F05",
           "F04"
         ],
-        "note": "用户指定12.03内部资料保留；官网未取得同版本全部字段，不声称官宣已确认。",
+        "note": "未在 Fairland iGarden 持证目录匹配到该型号，保留 12.03 内部估算。",
         "changedFields": []
       },
       "energyTier": "A+++/A++",
@@ -17005,7 +17565,7 @@
         4
       ],
       "status": "用户指定最新内部估算；约8%误差",
-      "note": "按用户12.03最新参数表更新；原文件注明约8%估算误差，非正式认证值。COP/EER范围单独记录；空白不补造。完整资料作为附件，不扩展主表型号。",
+      "note": "未在 Fairland iGarden 持证目录匹配到该型号，保留 12.03 内部估算。",
       "photo": "产品图片/iGarden-latest-20261209.png",
       "photo_scope": "用户于2026-12-09确认：现有iGarden全部型号使用此最新统一外观图",
       "shot_source": "F05",
@@ -17119,13 +17679,13 @@
         "本轮变更说明": "点击型号查看12.10原值、新值、修改理由及资料编号。"
       },
       "audit": {
-        "date": "2026-12-10",
-        "status": "内部估算待官宣",
+        "date": "2026-12-15",
+        "status": "待核实",
         "sources": [
           "F05",
           "F04"
         ],
-        "note": "用户指定12.03内部资料保留；官网未取得同版本全部字段，不声称官宣已确认。",
+        "note": "未在 Fairland iGarden 持证目录匹配到该型号，保留 12.03 内部估算。",
         "changedFields": []
       },
       "energyTier": "A+++/A++",
@@ -17148,7 +17708,7 @@
         4
       ],
       "status": "用户指定最新内部估算；约8%误差",
-      "note": "按用户12.03最新参数表更新；原文件注明约8%估算误差，非正式认证值。COP/EER范围单独记录；空白不补造。完整资料作为附件，不扩展主表型号。",
+      "note": "未在 Fairland iGarden 持证目录匹配到该型号，保留 12.03 内部估算。",
       "photo": "产品图片/iGarden-latest-20261209.png",
       "photo_scope": "用户于2026-12-09确认：现有iGarden全部型号使用此最新统一外观图",
       "shot_source": "F05",
@@ -17262,13 +17822,13 @@
         "本轮变更说明": "点击型号查看12.10原值、新值、修改理由及资料编号。"
       },
       "audit": {
-        "date": "2026-12-10",
-        "status": "内部估算待官宣",
+        "date": "2026-12-15",
+        "status": "待核实",
         "sources": [
           "F05",
           "F04"
         ],
-        "note": "用户指定12.03内部资料保留；官网未取得同版本全部字段，不声称官宣已确认。",
+        "note": "未在 Fairland iGarden 持证目录匹配到该型号，保留 12.03 内部估算。",
         "changedFields": []
       },
       "energyTier": "A+++/A++",
@@ -17290,8 +17850,8 @@
       "pages": [
         4
       ],
-      "status": "用户指定最新内部估算；约8%误差",
-      "note": "按用户12.03最新参数表更新；原文件注明约8%估算误差，非正式认证值。COP/EER范围单独记录；空白不补造。完整资料作为附件，不扩展主表型号。",
+      "status": "KEYMARK 采暖参数已匹配",
+      "note": "KEYMARK 011-1W1369 · 平均气候。采暖等级沿用内部估算。COP 采用证书列值，反算差异待核实。低温点 12.44 ÷ 2.73 ≈ 4.56，证书列 4.60。室外声功率 52 dB(A)，内部表为 62，测试条件需区分。",
       "photo": "产品图片/iGarden-latest-20261209.png",
       "photo_scope": "用户于2026-12-09确认：现有iGarden全部型号使用此最新统一外观图",
       "shot_source": "F05",
@@ -17299,7 +17859,7 @@
       "screenshot": "ComputerUse截图/F05-p4.jpg",
       "asset": "F05-p4",
       "photoAsset": "iGarden-latest-20261209",
-      "sourceUrl": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
+      "sourceUrl": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=543c5242ee637a007a82f8e8c1c28d78&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8094",
       "cuaFile": "ComputerUse截图/F05-p4.jpg",
       "pdfFile": "PDF/F05_iGarden_1203最新参数完整存档.pdf",
       "energy": {
@@ -17332,18 +17892,18 @@
         "J": null,
         "K": "1335*524*1095",
         "L": "1410*555*1137",
-        "M": 62,
-        "N": null,
-        "O": null,
-        "P": null,
-        "Q": null,
+        "M": 52,
+        "N": 191,
+        "O": 148,
+        "P": 4.85,
+        "Q": 3.77,
         "R": null,
         "S": null,
-        "T": null,
-        "U": null,
+        "T": 4.6,
+        "U": 3.28,
         "V": null,
         "W": null,
-        "X": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
+        "X": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=543c5242ee637a007a82f8e8c1c28d78&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8094",
         "Y": null,
         "Z": null
       },
@@ -17351,7 +17911,7 @@
         "A7/W35 COP范围（内部估算）": "4.35~5.20",
         "A7/W55 COP范围（内部估算）": "2.9~3.07",
         "A35/W18 EER范围（内部估算）": "3.70~4.79",
-        "SCOP说明": "12.03表中SCOP空白，不沿用旧值或补造。",
+        "SCOP说明": "EN 14825 平均气候，低温 / 中温",
         "额定COP/EER历史候选值（已撤出比较列）": "{\"COP · A7/W35\":null,\"COP · A7/W55\":null,\"EER · A35/W7\":null,\"EER · A35/W18\":null}",
         "12.03｜03 Power Supply / Power Supply": "220-240V~/50Hz",
         "12.03｜04 A7°C/W35°C / Normal capacity": "11 kW",
@@ -17397,22 +17957,38 @@
         "12.03｜63 Circulation Pump / Water head": "9 m",
         "12.03｜64 Bottom heater / Maximum power": "60 W",
         "12.03｜65 Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product. / Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product.": "Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product. Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product.",
-        "ηs说明": "由当前SCOP按原表公式(SCOP/2.5−0.03)×100推算，非厂家实测值。",
+        "ηs说明": "采用认证报告直接值",
         "完整资料": "F05附件保留X7、X6 OEM、X5和内机全部资料，主表仅更新现有12款。",
         "原始单元格索引": "{\"12.03｜03 Power Supply / Power Supply\":\"I3\",\"12.03｜04 A7°C/W35°C / Normal capacity\":\"I4\",\"12.03｜05 A7°C/W35°C / Heating capacity\":\"I5\",\"12.03｜06 A7°C/W35°C / Power Input\":\"I6\",\"12.03｜07 A7°C/W35°C / COP range\":\"I7\",\"12.03｜08 A2°C/W35°C / Normal capacity\":\"I8\",\"12.03｜09 A2°C/W35°C / Heating capacity\":\"I9\",\"12.03｜10 A2°C/W35°C / Power Input\":\"I10\",\"12.03｜11 A2°C/W35°C / COP range\":\"I11\",\"12.03｜12 A7°C/W55°C / Normal capacity\":\"I12\",\"12.03｜13 A7°C/W55°C / Heating capacity\":\"I13\",\"12.03｜14 A7°C/W55°C / Power Input\":\"I14\",\"12.03｜15 A7°C/W55°C / COP range\":\"I15\",\"12.03｜20 A35°C/W18 °C / Normal capacity\":\"I20\",\"12.03｜21 A35°C/W18 °C / Heating capacity range\":\"I21\",\"12.03｜22 A35°C/W18 °C / Power consumption range\":\"I22\",\"12.03｜23 A35°C/W18 °C / COP range\":\"I23\",\"12.03｜28 Energy Rating / Average climate, W35 °C\":\"I28\",\"12.03｜29 Energy Rating / Average climate, W55 °C\":\"I29\",\"12.03｜38 Electrical Data / Rated current\":\"I38\",\"12.03｜39 Electrical Data / Max current\":\"I39\",\"12.03｜40 Electrical Data / Maximum power consumption\":\"I40\",\"12.03｜41 Noise / Sound pressure at 1m dB(A) (7℃/35℃)\":\"I41\",\"12.03｜42 Noise / Sound pressure at 3m dB(A) (7℃/35℃)\":\"I42\",\"12.03｜43 Noise / Sound power level\":\"I43\",\"12.03｜44 Water Setting Temperature Range / Cooling\":\"I44\",\"12.03｜45 Water Setting Temperature Range / Heating\":\"I45\",\"12.03｜46 Water Setting Temperature Range / DHW\":\"I46\",\"12.03｜47 Operating Air Temperature / Operating Air Temperature\":\"I47\",\"12.03｜48 Flow rate / Flow rate\":\"I48\",\"12.03｜49 Water Pipe In-out Spec. / Water Pipe In-out Spec.\":\"I49\",\"12.03｜50 Refrigerant Circuit / Refrigerant\":\"I50\",\"12.03｜51 Refrigerant Circuit / GWP\":\"I51\",\"12.03｜53 Refrigerant Circuit / Compressor type\":\"I53\",\"12.03｜54 Unit Dimensions / Unit Dimensions\":\"I54\",\"12.03｜55 Packing Dimensions / Packing Dimensions\":\"I55\",\"12.03｜56 Net Weight / Net Weight\":\"I56\",\"12.03｜59 Compressor / Brand\":\"I59\",\"12.03｜60 Condenser / Brand\":\"I60\",\"12.03｜61 Circulation Pump / Brand\":\"I61\",\"12.03｜62 Circulation Pump / Maximum power\":\"I62\",\"12.03｜63 Circulation Pump / Water head\":\"I63\",\"12.03｜64 Bottom heater / Maximum power\":\"I64\",\"12.03｜65 Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product. / Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product.\":\"I65\"}",
         "本轮复核日期": "2026-12-10",
         "官宣复核边界": "12.03为用户内部估算，约8%误差。公开F01等与内部版本不同，不能混成同一套官方参数；该组持续标待核。",
-        "本轮变更说明": "点击型号查看12.10原值、新值、修改理由及资料编号。"
+        "本轮变更说明": "点击型号查看12.10原值、新值、修改理由及资料编号。",
+        "内部估算表": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
+        "KEYMARK": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=543c5242ee637a007a82f8e8c1c28d78&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8094",
+        "制热量 kW（EN 14511，低温 / 中温）": "12.44 / 11.15",
+        "输入功率 kW（低温 / 中温）": "2.73 / 3.4",
+        "额定功率 Prated kW": "11.95 / 11.08",
+        "认证 R290 充注量 kg": 1.2,
+        "认证说明": "KEYMARK 011-1W1369 · 平均气候。采暖等级沿用内部估算。COP 采用证书列值，反算差异待核实。低温点 12.44 ÷ 2.73 ≈ 4.56，证书列 4.60。室外声功率 52 dB(A)，内部表为 62，测试条件需区分。"
       },
       "audit": {
-        "date": "2026-12-10",
-        "status": "内部估算待官宣",
+        "date": "2026-12-15",
+        "status": "采暖认证已匹配",
         "sources": [
           "F05",
           "F04"
         ],
-        "note": "用户指定12.03内部资料保留；官网未取得同版本全部字段，不声称官宣已确认。",
-        "changedFields": []
+        "note": "KEYMARK 011-1W1369 · 平均气候。采暖等级沿用内部估算。COP 采用证书列值，反算差异待核实。低温点 12.44 ÷ 2.73 ≈ 4.56，证书列 4.60。室外声功率 52 dB(A)，内部表为 62，测试条件需区分。",
+        "changedFields": [
+          "M",
+          "N",
+          "O",
+          "P",
+          "Q",
+          "T",
+          "U",
+          "X"
+        ]
       },
       "energyTier": "A+++/A++",
       "priceAudit": {
@@ -17420,6 +17996,72 @@
         "status": "不展示价格",
         "selected": null,
         "quotes": []
+      },
+      "keymark": {
+        "id": "011-1W1369",
+        "url": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=543c5242ee637a007a82f8e8c1c28d78&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8094",
+        "date": "09.10.2026",
+        "phase": "1x230V 50Hz",
+        "M": 52,
+        "eta": [
+          191,
+          148
+        ],
+        "scop": [
+          4.85,
+          3.77
+        ],
+        "cop": [
+          4.6,
+          3.28
+        ],
+        "heat": [
+          12.44,
+          11.15
+        ],
+        "input": [
+          2.73,
+          3.4
+        ],
+        "rated": [
+          11.95,
+          11.08
+        ],
+        "kg": 1.2
+      },
+      "fieldSources": {
+        "M": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=543c5242ee637a007a82f8e8c1c28d78&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8094",
+          "reason": "KEYMARK 011-1W1369 · 平均气候。采暖等级沿用内部估算。COP 采用证书列值，反算差异待核实。低温点 12.44 ÷ 2.73 ≈ 4.56，证书列 4.60。室外声功率 52 dB(A)，内部表为 62，测试条件需区分。"
+        },
+        "N": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=543c5242ee637a007a82f8e8c1c28d78&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8094",
+          "reason": "KEYMARK 011-1W1369 · 平均气候。采暖等级沿用内部估算。COP 采用证书列值，反算差异待核实。低温点 12.44 ÷ 2.73 ≈ 4.56，证书列 4.60。室外声功率 52 dB(A)，内部表为 62，测试条件需区分。"
+        },
+        "O": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=543c5242ee637a007a82f8e8c1c28d78&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8094",
+          "reason": "KEYMARK 011-1W1369 · 平均气候。采暖等级沿用内部估算。COP 采用证书列值，反算差异待核实。低温点 12.44 ÷ 2.73 ≈ 4.56，证书列 4.60。室外声功率 52 dB(A)，内部表为 62，测试条件需区分。"
+        },
+        "P": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=543c5242ee637a007a82f8e8c1c28d78&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8094",
+          "reason": "KEYMARK 011-1W1369 · 平均气候。采暖等级沿用内部估算。COP 采用证书列值，反算差异待核实。低温点 12.44 ÷ 2.73 ≈ 4.56，证书列 4.60。室外声功率 52 dB(A)，内部表为 62，测试条件需区分。"
+        },
+        "Q": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=543c5242ee637a007a82f8e8c1c28d78&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8094",
+          "reason": "KEYMARK 011-1W1369 · 平均气候。采暖等级沿用内部估算。COP 采用证书列值，反算差异待核实。低温点 12.44 ÷ 2.73 ≈ 4.56，证书列 4.60。室外声功率 52 dB(A)，内部表为 62，测试条件需区分。"
+        },
+        "T": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=543c5242ee637a007a82f8e8c1c28d78&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8094",
+          "reason": "KEYMARK 011-1W1369 · 平均气候。采暖等级沿用内部估算。COP 采用证书列值，反算差异待核实。低温点 12.44 ÷ 2.73 ≈ 4.56，证书列 4.60。室外声功率 52 dB(A)，内部表为 62，测试条件需区分。"
+        },
+        "U": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=543c5242ee637a007a82f8e8c1c28d78&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8094",
+          "reason": "KEYMARK 011-1W1369 · 平均气候。采暖等级沿用内部估算。COP 采用证书列值，反算差异待核实。低温点 12.44 ÷ 2.73 ≈ 4.56，证书列 4.60。室外声功率 52 dB(A)，内部表为 62，测试条件需区分。"
+        },
+        "X": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=543c5242ee637a007a82f8e8c1c28d78&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8094",
+          "reason": "KEYMARK 011-1W1369 · 平均气候。采暖等级沿用内部估算。COP 采用证书列值，反算差异待核实。低温点 12.44 ÷ 2.73 ≈ 4.56，证书列 4.60。室外声功率 52 dB(A)，内部表为 62，测试条件需区分。"
+        }
       }
     },
     {
@@ -17433,8 +18075,8 @@
       "pages": [
         4
       ],
-      "status": "用户指定最新内部估算；约8%误差",
-      "note": "按用户12.03最新参数表更新；原文件注明约8%估算误差，非正式认证值。COP/EER范围单独记录；空白不补造。完整资料作为附件，不扩展主表型号。",
+      "status": "KEYMARK 采暖参数已匹配",
+      "note": "KEYMARK 011-1W1369 · 平均气候。采暖等级沿用内部估算。COP 采用证书列值，反算差异待核实。低温点 12.44 ÷ 2.73 ≈ 4.56，证书列 4.60。室外声功率 52 dB(A)，内部表为 62，测试条件需区分。",
       "photo": "产品图片/iGarden-latest-20261209.png",
       "photo_scope": "用户于2026-12-09确认：现有iGarden全部型号使用此最新统一外观图",
       "shot_source": "F05",
@@ -17442,7 +18084,7 @@
       "screenshot": "ComputerUse截图/F05-p4.jpg",
       "asset": "F05-p4",
       "photoAsset": "iGarden-latest-20261209",
-      "sourceUrl": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
+      "sourceUrl": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=543c5242ee637a007a82f8e8c1c28d78&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8094",
       "cuaFile": "ComputerUse截图/F05-p4.jpg",
       "pdfFile": "PDF/F05_iGarden_1203最新参数完整存档.pdf",
       "energy": {
@@ -17475,18 +18117,18 @@
         "J": null,
         "K": "1335*524*1095",
         "L": "1410*555*1137",
-        "M": 62,
-        "N": null,
-        "O": null,
-        "P": null,
-        "Q": null,
+        "M": 52,
+        "N": 191,
+        "O": 148,
+        "P": 4.85,
+        "Q": 3.77,
         "R": null,
         "S": null,
-        "T": null,
-        "U": null,
+        "T": 4.6,
+        "U": 3.28,
         "V": null,
         "W": null,
-        "X": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
+        "X": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=543c5242ee637a007a82f8e8c1c28d78&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8094",
         "Y": null,
         "Z": null
       },
@@ -17494,7 +18136,7 @@
         "A7/W35 COP范围（内部估算）": "4.35~5.20",
         "A7/W55 COP范围（内部估算）": "2.9~3.07",
         "A35/W18 EER范围（内部估算）": "3.70~4.79",
-        "SCOP说明": "12.03表中SCOP空白，不沿用旧值或补造。",
+        "SCOP说明": "EN 14825 平均气候，低温 / 中温",
         "额定COP/EER历史候选值（已撤出比较列）": "{\"COP · A7/W35\":null,\"COP · A7/W55\":null,\"EER · A35/W7\":null,\"EER · A35/W18\":null}",
         "12.03｜03 Power Supply / Power Supply": "380-415V/3N~/50Hz",
         "12.03｜04 A7°C/W35°C / Normal capacity": "12 kW",
@@ -17540,22 +18182,38 @@
         "12.03｜63 Circulation Pump / Water head": "9 m",
         "12.03｜64 Bottom heater / Maximum power": "60 W",
         "12.03｜65 Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product. / Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product.": "Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product. Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product.",
-        "ηs说明": "由当前SCOP按原表公式(SCOP/2.5−0.03)×100推算，非厂家实测值。",
+        "ηs说明": "采用认证报告直接值",
         "完整资料": "F05附件保留X7、X6 OEM、X5和内机全部资料，主表仅更新现有12款。",
         "原始单元格索引": "{\"12.03｜03 Power Supply / Power Supply\":\"J3\",\"12.03｜04 A7°C/W35°C / Normal capacity\":\"J4\",\"12.03｜05 A7°C/W35°C / Heating capacity\":\"J5\",\"12.03｜06 A7°C/W35°C / Power Input\":\"J6\",\"12.03｜07 A7°C/W35°C / COP range\":\"J7\",\"12.03｜08 A2°C/W35°C / Normal capacity\":\"J8\",\"12.03｜09 A2°C/W35°C / Heating capacity\":\"J9\",\"12.03｜10 A2°C/W35°C / Power Input\":\"J10\",\"12.03｜11 A2°C/W35°C / COP range\":\"J11\",\"12.03｜12 A7°C/W55°C / Normal capacity\":\"J12\",\"12.03｜13 A7°C/W55°C / Heating capacity\":\"J13\",\"12.03｜14 A7°C/W55°C / Power Input\":\"J14\",\"12.03｜15 A7°C/W55°C / COP range\":\"J15\",\"12.03｜20 A35°C/W18 °C / Normal capacity\":\"J20\",\"12.03｜21 A35°C/W18 °C / Heating capacity range\":\"J21\",\"12.03｜22 A35°C/W18 °C / Power consumption range\":\"J22\",\"12.03｜23 A35°C/W18 °C / COP range\":\"J23\",\"12.03｜28 Energy Rating / Average climate, W35 °C\":\"J28\",\"12.03｜29 Energy Rating / Average climate, W55 °C\":\"J29\",\"12.03｜38 Electrical Data / Rated current\":\"J38\",\"12.03｜39 Electrical Data / Max current\":\"J39\",\"12.03｜40 Electrical Data / Maximum power consumption\":\"J40\",\"12.03｜41 Noise / Sound pressure at 1m dB(A) (7℃/35℃)\":\"J41\",\"12.03｜42 Noise / Sound pressure at 3m dB(A) (7℃/35℃)\":\"J42\",\"12.03｜43 Noise / Sound power level\":\"J43\",\"12.03｜44 Water Setting Temperature Range / Cooling\":\"J44\",\"12.03｜45 Water Setting Temperature Range / Heating\":\"J45\",\"12.03｜46 Water Setting Temperature Range / DHW\":\"J46\",\"12.03｜47 Operating Air Temperature / Operating Air Temperature\":\"J47\",\"12.03｜48 Flow rate / Flow rate\":\"J48\",\"12.03｜49 Water Pipe In-out Spec. / Water Pipe In-out Spec.\":\"J49\",\"12.03｜50 Refrigerant Circuit / Refrigerant\":\"J50\",\"12.03｜51 Refrigerant Circuit / GWP\":\"J51\",\"12.03｜53 Refrigerant Circuit / Compressor type\":\"J53\",\"12.03｜54 Unit Dimensions / Unit Dimensions\":\"J54\",\"12.03｜55 Packing Dimensions / Packing Dimensions\":\"J55\",\"12.03｜56 Net Weight / Net Weight\":\"J56\",\"12.03｜59 Compressor / Brand\":\"J59\",\"12.03｜60 Condenser / Brand\":\"J60\",\"12.03｜61 Circulation Pump / Brand\":\"J61\",\"12.03｜62 Circulation Pump / Maximum power\":\"J62\",\"12.03｜63 Circulation Pump / Water head\":\"J63\",\"12.03｜64 Bottom heater / Maximum power\":\"J64\",\"12.03｜65 Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product. / Note: Specifications are subject to change without prior notice. All values shall prevail against the actual product.\":\"J65\"}",
         "本轮复核日期": "2026-12-10",
         "官宣复核边界": "12.03为用户内部估算，约8%误差。公开F01等与内部版本不同，不能混成同一套官方参数；该组持续标待核。",
-        "本轮变更说明": "点击型号查看12.10原值、新值、修改理由及资料编号。"
+        "本轮变更说明": "点击型号查看12.10原值、新值、修改理由及资料编号。",
+        "内部估算表": "资料/iGarden系列机组参数表(主机+内机)-估算数据存在8%左右误差 12.03.xlsx",
+        "KEYMARK": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=543c5242ee637a007a82f8e8c1c28d78&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8094",
+        "制热量 kW（EN 14511，低温 / 中温）": "12.44 / 11.15",
+        "输入功率 kW（低温 / 中温）": "2.73 / 3.4",
+        "额定功率 Prated kW": "11.95 / 11.08",
+        "认证 R290 充注量 kg": 1.2,
+        "认证说明": "KEYMARK 011-1W1369 · 平均气候。采暖等级沿用内部估算。COP 采用证书列值，反算差异待核实。低温点 12.44 ÷ 2.73 ≈ 4.56，证书列 4.60。室外声功率 52 dB(A)，内部表为 62，测试条件需区分。"
       },
       "audit": {
-        "date": "2026-12-10",
-        "status": "内部估算待官宣",
+        "date": "2026-12-15",
+        "status": "采暖认证已匹配",
         "sources": [
           "F05",
           "F04"
         ],
-        "note": "用户指定12.03内部资料保留；官网未取得同版本全部字段，不声称官宣已确认。",
-        "changedFields": []
+        "note": "KEYMARK 011-1W1369 · 平均气候。采暖等级沿用内部估算。COP 采用证书列值，反算差异待核实。低温点 12.44 ÷ 2.73 ≈ 4.56，证书列 4.60。室外声功率 52 dB(A)，内部表为 62，测试条件需区分。",
+        "changedFields": [
+          "M",
+          "N",
+          "O",
+          "P",
+          "Q",
+          "T",
+          "U",
+          "X"
+        ]
       },
       "energyTier": "A+++/A++",
       "priceAudit": {
@@ -17563,6 +18221,72 @@
         "status": "不展示价格",
         "selected": null,
         "quotes": []
+      },
+      "keymark": {
+        "id": "011-1W1369",
+        "url": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=543c5242ee637a007a82f8e8c1c28d78&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8094",
+        "date": "09.10.2026",
+        "phase": "3x400V 50Hz",
+        "M": 52,
+        "eta": [
+          191,
+          148
+        ],
+        "scop": [
+          4.85,
+          3.77
+        ],
+        "cop": [
+          4.6,
+          3.28
+        ],
+        "heat": [
+          12.44,
+          11.15
+        ],
+        "input": [
+          2.73,
+          3.4
+        ],
+        "rated": [
+          11.95,
+          11.08
+        ],
+        "kg": 1.2
+      },
+      "fieldSources": {
+        "M": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=543c5242ee637a007a82f8e8c1c28d78&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8094",
+          "reason": "KEYMARK 011-1W1369 · 平均气候。采暖等级沿用内部估算。COP 采用证书列值，反算差异待核实。低温点 12.44 ÷ 2.73 ≈ 4.56，证书列 4.60。室外声功率 52 dB(A)，内部表为 62，测试条件需区分。"
+        },
+        "N": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=543c5242ee637a007a82f8e8c1c28d78&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8094",
+          "reason": "KEYMARK 011-1W1369 · 平均气候。采暖等级沿用内部估算。COP 采用证书列值，反算差异待核实。低温点 12.44 ÷ 2.73 ≈ 4.56，证书列 4.60。室外声功率 52 dB(A)，内部表为 62，测试条件需区分。"
+        },
+        "O": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=543c5242ee637a007a82f8e8c1c28d78&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8094",
+          "reason": "KEYMARK 011-1W1369 · 平均气候。采暖等级沿用内部估算。COP 采用证书列值，反算差异待核实。低温点 12.44 ÷ 2.73 ≈ 4.56，证书列 4.60。室外声功率 52 dB(A)，内部表为 62，测试条件需区分。"
+        },
+        "P": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=543c5242ee637a007a82f8e8c1c28d78&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8094",
+          "reason": "KEYMARK 011-1W1369 · 平均气候。采暖等级沿用内部估算。COP 采用证书列值，反算差异待核实。低温点 12.44 ÷ 2.73 ≈ 4.56，证书列 4.60。室外声功率 52 dB(A)，内部表为 62，测试条件需区分。"
+        },
+        "Q": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=543c5242ee637a007a82f8e8c1c28d78&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8094",
+          "reason": "KEYMARK 011-1W1369 · 平均气候。采暖等级沿用内部估算。COP 采用证书列值，反算差异待核实。低温点 12.44 ÷ 2.73 ≈ 4.56，证书列 4.60。室外声功率 52 dB(A)，内部表为 62，测试条件需区分。"
+        },
+        "T": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=543c5242ee637a007a82f8e8c1c28d78&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8094",
+          "reason": "KEYMARK 011-1W1369 · 平均气候。采暖等级沿用内部估算。COP 采用证书列值，反算差异待核实。低温点 12.44 ÷ 2.73 ≈ 4.56，证书列 4.60。室外声功率 52 dB(A)，内部表为 62，测试条件需区分。"
+        },
+        "U": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=543c5242ee637a007a82f8e8c1c28d78&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8094",
+          "reason": "KEYMARK 011-1W1369 · 平均气候。采暖等级沿用内部估算。COP 采用证书列值，反算差异待核实。低温点 12.44 ÷ 2.73 ≈ 4.56，证书列 4.60。室外声功率 52 dB(A)，内部表为 62，测试条件需区分。"
+        },
+        "X": {
+          "source": "https://www.heatpumpkeymark.com/en/nc/ps-keymark/certificate-holders/?cHash=543c5242ee637a007a82f8e8c1c28d78&tx_pskeymark_frontend%5Baction%5D=showSubtype&tx_pskeymark_frontend%5Bcontroller%5D=Frontend&tx_pskeymark_frontend%5Bsubtype%5D=8094",
+          "reason": "KEYMARK 011-1W1369 · 平均气候。采暖等级沿用内部估算。COP 采用证书列值，反算差异待核实。低温点 12.44 ÷ 2.73 ≈ 4.56，证书列 4.60。室外声功率 52 dB(A)，内部表为 62，测试条件需区分。"
+        }
       }
     },
     {

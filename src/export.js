@@ -25,7 +25,7 @@ function exportPrice(r){
  else if(/^[+-]?\d{1,3}(?:\.\d{3})+$/.test(amount))amount=amount.replace(/\./g,'');
  return Number.isFinite(Number(amount))?{value:Number(amount),currency}:{value:original,currency:''};
 }
-const exportPriceFormats=[['EUR',166,'€'],['USD',167,'US$'],['GBP',168,'£'],['UNKNOWN',169,'币种待核']];
+const exportPriceFormats=[['EUR',166,'€'],['USD',167,'US$'],['GBP',168,'£'],['UNKNOWN',169,'币种待核实']];
 const exportXfs=[{font:0,fill:0,border:0,align:'center',num:0},{font:1,fill:2,border:1,align:'center',num:0}],exportStyleIds={};
 for(let band=0;band<2;band++)for(let start=0;start<2;start++)for(const type of ['text','brand','weight','capacity','metric','price','EUR','USD','GBP','UNKNOWN','link','param']){
  exportStyleIds[[band,start,type]]=exportXfs.length;exportXfs.push({vertical:type==='param'?'bottom':'center',font:type==='brand'?2:['link','param'].includes(type)?3:0,fill:band+3,border:start?2:1,align:'center',num:type==='weight'||type==='capacity'?164:type==='metric'?165:type==='price'?3:exportPriceFormats.find(f=>f[0]===type)?.[1]||0});
@@ -76,6 +76,7 @@ async function makeXlsx(){
  }
  sheets.push({name:'逐型号来源',rows:[['原工作表','原行号','品牌','型号','资料编号','版本','参数页','数据链接','PDF文件','图片来源','参数截图文件','状态及说明'],...real.map(r=>{let s=Object.values(sourceMap).find(s=>s.url===value(r,'X'))||sourceMap[r.primary];return[r.sheet,r.row,r.brand,value(r,'F'),r.primary,s?.version,r.pages?.join('、'),s?.url||value(r,'X'),r.pdfFile||s?.local,r.photo,r.cuaFile||'',issueText(r)]})],widths:[15,12,18,35,14,55,20,70,48,70,50,90],height:58});
  sheets.push({name:'资料目录',rows:[['编号','名称','级别','版本依据','获取状态','原文链接','本地PDF'],...D.research.sources.map(s=>[s.id,s.title,s.level,s.version,s.status,s.url,s.local])],widths:[12,44,26,55,35,90,60],height:48});
+ if(S.mode==='latest'&&D.keymarkReview)sheets.push({name:'KEYMARK核对',rows:[['型号','位置','原表','字段','原值','新值','类型','证书','依据'],...D.keymarkReview.changes],widths:[18,12,15,22,42,42,12,22,60],height:48});
  sheets.push({name:'本轮核查',rows:[['型号','原表','原行','字段','上版值','当前值','原因','来源','核查日期'],...roundChanges.map(c=>[c.model,c.sheet,c.row,labels[c.col]||c.col,display(c.old),display(c.value),c.reason,sourceMap[c.source]?.url||c.source,c.time])],widths:[42,16,12,22,48,48,90,80,22],height:45});
  sheets.push({name:'逐型号核查状态',rows:[['型号','品牌','能效分组','核查日期','结论','本轮修改字段','资料说明'],...real.map(r=>[r.model,r.brand,energyTier(r),r.audit?.date,r.audit?.status,roundSummary(r),r.audit?.note])],widths:[50,18,20,18,35,65,100],height:48});
  sheets.push({name:'技术支持问题处理',rows:[['序号','问题描述','本轮处理'],...(D.officialReview?.issues||[]).map(i=>[i.id,i.text,i.resolution])],widths:[10,75,105],height:70});
